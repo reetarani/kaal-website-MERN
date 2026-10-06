@@ -1,0 +1,656 @@
+/* =========================================================
+   ENTRY REQUIREMENTS SECTION
+========================================================= */
+
+.entry-requirements-section {
+    width: 100%;
+    padding: 95px 20px 100px;
+    background: #f4f7fa;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.entry-requirements-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.entry-requirements-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    color: #2563d9;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+    line-height: 1;
+
+    text-transform: uppercase;
+}
+
+
+.entry-label-dot {
+    width: 12px;
+    height: 12px;
+
+    flex: 0 0 12px;
+
+    background: #2563d9;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.entry-requirements-title {
+    max-width: 850px;
+
+    margin: 0 0 32px;
+
+    color: #10182d;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 56px;
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing: -1.8px;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.requirements-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #d9e1ea;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.04);
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STUDENT TYPE TABS
+========================================================= */
+
+.student-type-tabs {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    background: #eef3f8;
+}
+
+
+.student-type-tab {
+    position: relative;
+
+    width: 100%;
+    height: 50px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #63738c;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.student-type-tab.active {
+    background: #4895ca;
+
+    color: #ffffff;
+}
+
+
+.student-type-tab.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    background: #3b82f6;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.requirements-header {
+    display: grid;
+
+    grid-template-columns: 45% 55%;
+
+    width: 100%;
+
+    min-height: 70px;
+
+    border-bottom: 1px solid #dce3eb;
+}
+
+
+.requirements-header-left,
+.requirements-header-right {
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 38px;
+
+    color: #6b7b93;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+}
+
+
+.requirements-header-left {
+    border-right: 1px solid #dce3eb;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.requirements-content {
+    display: grid;
+
+    grid-template-columns: 45% 55%;
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   LEFT COLUMN
+========================================================= */
+
+.requirements-left-column {
+    border-right: 1px solid #dce3eb;
+}
+
+
+.requirement-item {
+    padding: 32px;
+
+    border-bottom: 1px solid #dce3eb;
+
+    box-sizing: border-box;
+}
+
+
+.requirement-item:last-child {
+    border-bottom: none;
+}
+
+
+.requirement-item h3 {
+    margin: 0 0 20px;
+
+    color: #2f70b7;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+
+.requirement-item p {
+    max-width: 480px;
+
+    margin: 0;
+
+    color: #53627a;
+
+    font-size: 16px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   RIGHT COLUMN
+========================================================= */
+
+.requirements-right-column {
+    width: 100%;
+}
+
+
+.guidance-item {
+    border-bottom: 1px solid #dce3eb;
+}
+
+
+.guidance-item:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   GUIDANCE HEADER
+========================================================= */
+
+.guidance-header {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 113px;
+
+    padding: 30px;
+
+    border: none;
+
+    background: #ffffff;
+
+    color: #202b40;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 21px;
+    font-weight: 800;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    box-sizing: border-box;
+}
+
+
+.guidance-item.open .guidance-header {
+    min-height: 74px;
+}
+
+
+/* =========================================================
+   PLUS / MINUS ICON
+========================================================= */
+
+.guidance-icon {
+    width: 38px;
+    height: 38px;
+
+    flex: 0 0 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #d5dfe9;
+
+    border-radius: 5px;
+
+    color: #71829a;
+
+    font-size: 23px;
+    font-weight: 400;
+
+    line-height: 1;
+}
+
+
+.guidance-item.open .guidance-icon {
+    border-color: #4895ca;
+
+    background: #4895ca;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   GUIDANCE CONTENT
+========================================================= */
+
+.guidance-content {
+    padding: 0 38px 36px;
+}
+
+
+.guidance-content p {
+    max-width: 720px;
+
+    margin: 0;
+
+    color: #53627a;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .entry-requirements-section {
+        padding: 75px 20px 80px;
+    }
+
+
+    .entry-requirements-title {
+        font-size: 50px;
+    }
+
+
+    .student-type-tab {
+        height: 68px;
+        font-size: 18px;
+    }
+
+
+    .requirements-header-left,
+    .requirements-header-right {
+        padding: 0 25px;
+        font-size: 17px;
+    }
+
+
+    .requirement-item {
+        padding: 32px 25px;
+    }
+
+
+    .requirement-item h3 {
+        font-size: 18px;
+    }
+
+
+    .requirement-item p,
+    .guidance-content p {
+        font-size: 16px;
+    }
+
+
+    .guidance-header {
+        padding: 0 25px;
+        font-size: 18px;
+    }
+
+
+    .guidance-content {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .entry-requirements-section {
+        padding: 55px 14px 60px;
+    }
+
+
+    .entry-requirements-label {
+        gap: 7px;
+
+        margin-bottom: 15px;
+
+        font-size: 10px;
+
+        letter-spacing: 0.8px;
+    }
+
+
+    .entry-label-dot {
+        width: 8px;
+        height: 8px;
+
+        flex-basis: 8px;
+    }
+
+
+    .entry-requirements-title {
+        max-width: 100%;
+
+        margin-bottom: 25px;
+
+        font-size: 34px;
+
+        line-height: 1.08;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    /* =============================================
+       STUDENT TABS
+    ============================================= */
+
+    .student-type-tabs {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .student-type-tab {
+        height: 52px;
+
+        padding: 0 8px;
+
+        font-size: 10px;
+
+        letter-spacing: 0.2px;
+    }
+
+
+    .student-type-tab.active::after {
+        height: 3px;
+    }
+
+
+    /* =============================================
+       TABLE HEADER
+    ============================================= */
+
+    .requirements-header {
+        grid-template-columns: 1fr 1fr;
+
+        min-height: 60px;
+    }
+
+
+    .requirements-header-left,
+    .requirements-header-right {
+        padding: 0 14px;
+
+        font-size: 10px;
+
+        line-height: 1.2;
+    }
+
+
+    /* =============================================
+       CONTENT
+    ============================================= */
+
+    .requirements-content {
+        grid-template-columns: 1fr;
+    }
+
+
+    .requirements-left-column {
+        border-right: none;
+    }
+
+
+    /* =============================================
+       LEFT ITEMS
+    ============================================= */
+
+    .requirement-item {
+        padding: 25px 14px;
+    }
+
+
+    .requirement-item h3 {
+        margin-bottom: 10px;
+
+        font-size: 14px;
+    }
+
+
+    .requirement-item p {
+        font-size: 12px;
+
+        line-height: 1.5;
+    }
+
+
+    /* =============================================
+       RIGHT COLUMN
+    ============================================= */
+
+    .guidance-header {
+        min-height: 68px;
+        padding: 0 14px;
+        font-size: 14px;
+    }
+
+
+    .guidance-item.open .guidance-header {
+        min-height: 60px;
+    }
+
+
+    .guidance-icon {
+        width: 30px;
+        height: 30px;
+
+        flex-basis: 30px;
+
+        font-size: 18px;
+    }
+
+
+    .guidance-content {
+        padding: 0 14px 25px;
+    }
+
+
+    .guidance-content p {
+        font-size: 12px;
+
+        line-height: 1.55;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .entry-requirements-section {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+
+    .entry-requirements-title {
+        font-size: 30px;
+    }
+
+
+    .student-type-tab {
+        font-size: 9px;
+    }
+
+
+    .requirements-header-left,
+    .requirements-header-right {
+        padding-left: 10px;
+        padding-right: 10px;
+
+        font-size: 9px;
+    }
+
+
+    .requirement-item {
+        padding: 22px 10px;
+    }
+
+
+    .guidance-header {
+        padding-left: 10px;
+        padding-right: 10px;
+
+        font-size: 13px;
+    }
+
+
+    .guidance-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}

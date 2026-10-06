@@ -1,0 +1,350 @@
+/* =========================================
+   PARTNERS SECTION
+========================================= */
+
+.partners-section {
+    width: 100%;
+    height: 115px;
+
+    margin: 0;
+    padding: 0;
+
+    background: #4d485e;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+}
+
+
+/* =========================================
+   SLIDER
+========================================= */
+
+.partners-slider {
+    width: 100%;
+    height: 115px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* =========================================
+   MOVING TRACK
+========================================= */
+
+.partners-track {
+    display: flex;
+    align-items: center;
+
+    width: max-content;
+    height: 115px;
+
+    animation: partners-scroll 26s linear infinite;
+
+    will-change: transform;
+}
+
+
+/* =========================================
+   LOGO GROUP
+========================================= */
+
+.partners-group {
+    display: flex;
+    align-items: center;
+
+    height: 115px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   COMMON LOGO
+========================================= */
+
+.partner-logo {
+    height: 115px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    padding: 0 15px;
+}
+
+.partner-logo img {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    max-width: none;
+}
+
+
+/* =========================================
+   GREEN LOGO - logo-12
+========================================= */
+
+.green-logo {
+    width: 125px;
+}
+
+.green-logo img {
+    width: 72px;
+}
+
+
+/* =========================================
+   JBL - logo-8
+========================================= */
+
+.jbl-logo {
+    width: 125px;
+}
+
+.jbl-logo img {
+    width: 70px;
+}
+
+
+/* =========================================
+   SHURE - logo-4
+========================================= */
+
+.shure-logo {
+    width: 165px;
+}
+
+.shure-logo img {
+    width: 135px;
+}
+
+
+/* =========================================
+   d&B - logo-10
+========================================= */
+
+.db-logo {
+    width: 220px;
+}
+
+.db-logo img {
+    width: 155px;
+}
+
+
+/* =========================================
+   ALLEN & HEATH - logo-16
+========================================= */
+
+.allen-logo {
+    width: 280px;
+}
+
+.allen-logo img {
+    width: 235px;
+}
+
+
+/* =========================================
+   DIGICO - logo-11
+========================================= */
+
+.digico-logo {
+    width: 190px;
+}
+
+.digico-logo img {
+    width: 140px;
+}
+
+
+/* =========================================
+   INFINITE SCROLL
+========================================= */
+
+@keyframes partners-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+
+/* =========================================
+   PAUSE ON HOVER
+========================================= */
+
+.partners-section:hover .partners-track {
+    animation-play-state: paused;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .partners-section,
+    .partners-slider,
+    .partners-track,
+    .partners-group,
+    .partner-logo {
+        height: 105px;
+    }
+
+    .green-logo {
+        width: 105px;
+    }
+
+    .green-logo img {
+        width: 60px;
+    }
+
+    .jbl-logo {
+        width: 105px;
+    }
+
+    .jbl-logo img {
+        width: 60px;
+    }
+
+    .shure-logo {
+        width: 145px;
+    }
+
+    .shure-logo img {
+        width: 115px;
+    }
+
+    .db-logo {
+        width: 180px;
+    }
+
+    .db-logo img {
+        width: 135px;
+    }
+
+    .allen-logo {
+        width: 230px;
+    }
+
+    .allen-logo img {
+        width: 195px;
+    }
+
+    .digico-logo {
+        width: 160px;
+    }
+
+    .digico-logo img {
+        width: 120px;
+    }
+
+    .partners-track {
+        animation-duration: 22s;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .partners-section,
+    .partners-slider,
+    .partners-track,
+    .partners-group,
+    .partner-logo {
+        height: 90px;
+    }
+
+    .partner-logo {
+        padding: 0 15px;
+    }
+
+    .green-logo {
+        width: 85px;
+    }
+
+    .green-logo img {
+        width: 50px;
+    }
+
+    .jbl-logo {
+        width: 90px;
+    }
+
+    .jbl-logo img {
+        width: 52px;
+    }
+
+    .shure-logo {
+        width: 120px;
+    }
+
+    .shure-logo img {
+        width: 95px;
+    }
+
+    .db-logo {
+        width: 150px;
+    }
+
+    .db-logo img {
+        width: 110px;
+    }
+
+    .allen-logo {
+        width: 190px;
+    }
+
+    .allen-logo img {
+        width: 160px;
+    }
+
+    .digico-logo {
+        width: 130px;
+    }
+
+    .digico-logo img {
+        width: 100px;
+    }
+
+    .partners-track {
+        animation-duration: 19s;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .partners-track {
+        animation: none;
+    }
+}

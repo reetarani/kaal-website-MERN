@@ -1,0 +1,523 @@
+/* =========================================================
+   INDUSTRY STATS SECTION
+========================================================= */
+
+.industry-stats-section {
+    width: 100%;
+
+    padding: 70px 0;
+
+    background: #f5f4f1;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.industry-stats-card {
+    width: calc(100% - 80px);
+
+    max-width: 1132px;
+
+    margin: 0 auto;
+
+    padding: 31px 55px 31px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce4ec;
+
+    border-radius: 24px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 12px 30px rgba(28, 48, 70, 0.04);
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.industry-stats-heading {
+    width: fit-content;
+
+    min-width: 521px;
+
+    height: 54px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 30px;
+
+    border-radius: 14px;
+
+    background: #f1f5fd;
+
+    color: #202020;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.4px;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STATS GRID
+========================================================= */
+
+.industry-stats-grid {
+    width: 100%;
+
+    margin-top: 32px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INDIVIDUAL STAT
+========================================================= */
+
+.industry-stat {
+    min-width: 0;
+
+    padding: 26px 32px 0;
+
+    text-align: center;
+
+    position: relative;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   VERTICAL DIVIDER
+========================================================= */
+
+.industry-stat-divider {
+    border-right: 1px solid #dce3eb;
+}
+
+
+/* =========================================================
+   STAT NUMBER
+========================================================= */
+
+.industry-stat-value {
+    color: #128b91;
+
+    font-size: 58px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: -1.5px;
+}
+
+
+/* =========================================================
+   HORIZONTAL LINE
+========================================================= */
+
+.industry-stat-line {
+    width: 100%;
+
+    max-width: 285px;
+
+    height: 1px;
+
+    margin: 27px auto 21px;
+
+    background: #dce3eb;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.industry-stat-description {
+    min-height: 58px;
+
+    color: #625f5d;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    letter-spacing: 0.35px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .industry-stats-section {
+        padding: 55px 0;
+    }
+
+    .industry-stats-card {
+        width: calc(100% - 40px);
+
+        padding: 28px 30px;
+    }
+
+    .industry-stats-heading {
+        min-width: 0;
+
+        width: auto;
+
+        max-width: 100%;
+
+        font-size: 14px;
+    }
+
+    .industry-stat {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .industry-stat-value {
+        font-size: 48px;
+    }
+
+    .industry-stat-description {
+        font-size: 10px;
+    }
+}
+
+/* =========================================================
+   MOBILE INDUSTRY STATS
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .industry-stats-section {
+        width: 100%;
+
+        padding: 18px 0;
+
+        background: #f5f4f1;
+    }
+
+
+    /* =====================================================
+       CARD
+    ===================================================== */
+
+    .industry-stats-card {
+        width: calc(100% - 42px);
+        max-width: none;
+        margin: 0 auto;
+        padding: 20px 20px 0;
+        background: #ffffff;
+        border: 1px solid #d8d8d8;
+        border-radius: 20px;
+        box-shadow: none;
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+       HEADING
+    ===================================================== */
+
+    .industry-stats-heading {
+        width: 100%;
+
+        min-width: 0;
+
+        height: 60px;
+
+        padding: 0 18px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        background: #f1f5fd;
+
+        border-radius: 12px;
+
+        color: #202020;
+
+        font-size: 14px;
+
+        font-weight: 800;
+
+        line-height: 1.25;
+
+        letter-spacing: 0.2px;
+
+        text-align: center;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+       STATS
+    ===================================================== */
+
+    .industry-stats-grid {
+        width: 100%;
+
+        margin-top: 18px;
+
+        display: flex;
+
+        flex-direction: column;
+    }
+
+
+    /* =====================================================
+       EACH STAT ROW
+    ===================================================== */
+
+    .industry-stat {
+        width: 100%;
+
+        min-height: 95px;
+
+        padding: 16px 10px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 30px;
+
+        text-align: left;
+
+        border: none;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+       DIVIDERS
+    ===================================================== */
+
+    .industry-stat-divider {
+        border-right: none;
+
+        border-bottom: 1px solid #dce3eb;
+    }
+
+
+    /* =====================================================
+       NUMBER
+    ===================================================== */
+
+    .industry-stat-value {
+        flex: 0 0 auto;
+
+        color: #128b91;
+
+        font-size: 30px;
+
+        font-weight: 800;
+
+        line-height: 1;
+
+        letter-spacing: -0.8px;
+
+        white-space: nowrap;
+    }
+
+
+    /* =====================================================
+       DESCRIPTION
+    ===================================================== */
+
+    .industry-stat-description {
+        flex: 1 1 auto;
+
+        min-height: 0;
+
+        color: #625f5d;
+
+        font-size: 10px;
+
+        font-weight: 600;
+
+        line-height: 1.55;
+
+        letter-spacing: 0.25px;
+
+        text-align: left;
+    }
+
+
+    /* =====================================================
+       REMOVE HORIZONTAL LINE
+    ===================================================== */
+
+    .industry-stat-line {
+        display: none;
+    }
+
+
+    /* =====================================================
+       ROW 1
+       DESCRIPTION LEFT / 44% RIGHT
+    ===================================================== */
+
+    .industry-stat:nth-child(1) {
+        flex-direction: row;
+    }
+
+    .industry-stat:nth-child(1) .industry-stat-description {
+        order: 1;
+
+        flex: 1 1 auto;
+    }
+
+    .industry-stat:nth-child(1) .industry-stat-value {
+        order: 2;
+
+        width: 72px;
+
+        text-align: right;
+    }
+
+
+    /* =====================================================
+       ROW 2
+       34,000+ LEFT / DESCRIPTION RIGHT
+    ===================================================== */
+
+    .industry-stat:nth-child(2) {
+        flex-direction: row;
+    }
+
+    .industry-stat:nth-child(2) .industry-stat-value {
+        order: 1;
+
+        width: 105px;
+
+        text-align: left;
+    }
+
+    .industry-stat:nth-child(2) .industry-stat-description {
+        order: 2;
+
+        flex: 1 1 auto;
+    }
+
+
+    /* =====================================================
+       ROW 3
+       DESCRIPTION LEFT / 2X RIGHT
+    ===================================================== */
+
+    .industry-stat:nth-child(3) {
+        flex-direction: row;
+
+        min-height: 96px;
+    }
+
+    .industry-stat:nth-child(3) .industry-stat-description {
+        order: 1;
+
+        flex: 1 1 auto;
+    }
+
+    .industry-stat:nth-child(3) .industry-stat-value {
+        order: 2;
+
+        width: 45px;
+
+        text-align: right;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .industry-stats-card {
+        width: calc(100% - 30px);
+
+        padding-left: 16px;
+        padding-right: 16px;
+
+        border-radius: 19px;
+    }
+
+
+    .industry-stats-heading {
+        height: 59px;
+
+        padding: 0 12px;
+
+        font-size: 13px;
+    }
+
+
+    .industry-stat {
+        min-height: 94px;
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+
+    .industry-stat-value {
+        font-size: 29px;
+    }
+
+
+    .industry-stat-description {
+        font-size: 9.5px;
+
+        line-height: 1.55;
+    }
+
+
+    .industry-stat:nth-child(1) .industry-stat-value {
+        width: 65px;
+    }
+
+
+    .industry-stat:nth-child(2) .industry-stat-value {
+        width: 98px;
+    }
+
+
+    .industry-stat:nth-child(3) .industry-stat-value {
+        width: 40px;
+    }
+}

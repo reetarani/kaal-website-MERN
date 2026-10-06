@@ -1,0 +1,1063 @@
+/* =========================================
+   HEADER SCROLL BEHAVIOR
+========================================= */
+
+
+/* Header visible */
+
+.site-header.header-visible {
+    transform: translateY(0);
+}
+
+
+/* Header hidden while scrolling down */
+
+.site-header.header-hidden {
+    transform: translateY(-100%);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.site-header {
+    width: 100%;
+    height: 96px;
+    background: #ffffff;
+    border-top: 4px solid #293340;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 10000;
+
+    transition: transform 0.35s ease;
+}
+
+
+/* =========================================
+   HEADER CONTAINER
+========================================= */
+
+.header-container {
+    width: 100%;
+    max-width: 1800px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 32px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+
+.site-logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+
+
+/* =========================================
+   MAIN NAVIGATION
+========================================= */
+
+.main-navigation {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-left: 35px;
+    gap: 15px;
+
+    min-width: 0;
+}
+
+
+.main-navigation > a,
+.courses-link {
+    color: #151c2a;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+
+    white-space: nowrap;
+}
+
+
+.main-navigation > a {
+    display: flex;
+    align-items: center;
+    height: 45px;
+}
+
+
+.main-navigation > a:hover,
+.courses-link:hover {
+    color: #151c2a;
+}
+
+
+/* =========================================
+   COURSES MENU
+========================================= */
+
+.courses-menu {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* Courses link */
+
+.courses-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    height: 45px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   DROPDOWN ARROW
+========================================= */
+
+.dropdown-arrow {
+    width: 7px;
+    height: 7px;
+
+    border-right: 1.5px solid #151c2a;
+    border-bottom: 1.5px solid #151c2a;
+
+    transform: rotate(45deg);
+
+    margin-top: -4px;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Rotate arrow */
+
+.courses-menu:hover .dropdown-arrow {
+    transform: rotate(225deg);
+    margin-top: 4px;
+}
+
+
+/* =========================================
+   COURSES DROPDOWN
+========================================= */
+
+.courses-dropdown {
+    position: absolute;
+
+    top: 48px;
+    left: -18px;
+
+    width: 240px;
+
+    padding: 10px 0;
+
+    background: #ffffff;
+
+    border-radius: 8px;
+    border: 1px solid #eeeeee;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(8px);
+
+    transition:
+        opacity 0.2s ease,
+        visibility 0.2s ease,
+        transform 0.2s ease;
+
+    z-index: 9999;
+}
+
+
+/* Dropdown bridge */
+
+.courses-dropdown::before {
+    content: "";
+
+    position: absolute;
+
+    top: -10px;
+    left: 0;
+
+    width: 100%;
+    height: 10px;
+}
+
+
+/* Show dropdown */
+
+.courses-menu:hover .courses-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* Dropdown links */
+
+.courses-dropdown a {
+    display: block;
+
+    padding: 13px 20px;
+
+    color: #151c2a;
+    text-decoration: none;
+
+    text-transform: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    letter-spacing: 0;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+
+/* Dropdown hover */
+
+.courses-dropdown a:hover {
+    background: #f3f5f7;
+    padding-left: 25px;
+}
+
+
+/* =========================================
+   HEADER RIGHT
+========================================= */
+
+.header-right {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    flex-shrink: 0;
+
+    margin-left: 15px;
+}
+
+
+/* =========================================
+   INTERNATIONAL STUDENTS
+========================================= */
+
+.international-button {
+    width: 245px;
+    height: 45px;
+
+    padding: 0 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    background: #f1f5f9;
+
+    border-radius: 14px;
+
+    color: #172033;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+.international-icon {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+}
+
+
+.international-button strong {
+    flex: 1;
+
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.international-arrow {
+    font-size: 21px;
+    line-height: 1;
+}
+
+
+/* =========================================
+   GOVERNMENT / ACCREDITATION LOGO
+========================================= */
+
+.govt-logo {
+    width: 200px;
+    height: 53px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+
+.govt-logo img {
+    width: 200px;
+    height: 53px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+/*
+   Hidden on desktop.
+   Displayed only on tablet/mobile.
+*/
+
+.mobile-menu-button {
+    display: none;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    flex-shrink: 0;
+
+    position: relative;
+
+    z-index: 10001;
+}
+
+
+.mobile-menu-button span {
+    display: block;
+
+    width: 25px;
+    height: 2.5px;
+
+    background: #202020;
+
+    border-radius: 2px;
+
+    transition:
+        transform 0.25s ease,
+        opacity 0.2s ease;
+}
+
+
+/* =========================================
+   HAMBURGER → X
+========================================= */
+
+.mobile-menu-button.active span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+
+.mobile-menu-button.active span:nth-child(2) {
+    opacity: 0;
+}
+
+
+.mobile-menu-button.active span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1400px) {
+
+    .header-container {
+        padding: 0 25px;
+    }
+
+
+    .site-logo img {
+        width: 100px;
+    }
+
+
+    .main-navigation {
+        margin-left: 35px;
+        gap: 15px;
+    }
+
+
+    .main-navigation > a,
+    .courses-link {
+        font-size: 13px;
+    }
+
+
+    .international-button {
+        width: 220px;
+    }
+}
+
+
+/* =========================================
+   SMALL DESKTOP / TABLET
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .header-container {
+        padding: 0 20px;
+    }
+
+
+    .main-navigation {
+        margin-left: 25px;
+        gap: 12px;
+    }
+
+
+    .main-navigation > a,
+    .courses-link {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+
+    .international-button {
+        width: 200px;
+        font-size: 13px;
+    }
+
+
+    .international-button strong {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   MOBILE / TABLET NAVIGATION
+========================================= */
+
+@media (max-width: 1050px) {
+
+    /* Header */
+
+    .site-header {
+        height: 92px;
+    }
+
+
+    .header-container {
+        height: 88px;
+
+        padding: 0 20px;
+
+        justify-content: space-between;
+    }
+
+
+    /* Hide desktop navigation */
+
+    .main-navigation {
+        display: none;
+    }
+
+
+    /* Right section */
+
+    .header-right {
+        margin-left: auto;
+
+        gap: 10px;
+    }
+
+
+    /* Logo */
+
+    .site-logo img {
+        width: 100px;
+    }
+
+
+    /* Hide government logo */
+
+    .govt-logo {
+        display: none;
+    }
+
+
+    /* International Students */
+
+    .international-button {
+        width: 287px;
+        height: 58px;
+
+        padding: 0 14px;
+
+        border-radius: 12px;
+
+        gap: 8px;
+    }
+
+
+    .international-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+
+    .international-button strong {
+        font-size: 16px;
+    }
+
+
+    .international-arrow {
+        font-size: 20px;
+    }
+
+
+    /* Hamburger */
+
+    .mobile-menu-button {
+        display: flex;
+    }
+
+
+    /* Mobile dropdown */
+
+    .mobile-menu {
+        display: block;
+
+        position: absolute;
+
+        top: 92px;
+        left: 0;
+
+        width: 100%;
+
+        background: #ffffff;
+
+        border-top: 1px solid #eeeeee;
+
+        box-shadow:
+            0 15px 35px rgba(0, 0, 0, 0.12);
+
+        opacity: 0;
+        visibility: hidden;
+
+        transform: translateY(-10px);
+
+        transition:
+            opacity 0.25s ease,
+            transform 0.25s ease,
+            visibility 0.25s ease;
+
+        z-index: 9999;
+    }
+
+
+    /* Open menu */
+
+    .mobile-menu-open {
+        opacity: 1;
+
+        visibility: visible;
+
+        transform: translateY(0);
+    }
+
+
+    /* Menu inner */
+
+    .mobile-menu-inner {
+        padding: 12px 20px 25px;
+    }
+
+
+    /* =====================================
+       MAIN MOBILE LINKS
+    ===================================== */
+
+    .mobile-menu-inner > a {
+        display: block;
+
+        padding: 16px 5px;
+
+        color: #151c2a;
+
+        text-decoration: none;
+
+        text-transform: uppercase;
+
+        font-size: 14px;
+
+        font-weight: 700;
+
+        border-bottom: 1px solid #eeeeee;
+    }
+
+
+    /* Hover */
+
+    .mobile-menu-inner > a:hover {
+        color: #151c2a;
+    }
+
+
+    /* =====================================
+       COURSES ROW
+    ===================================== */
+
+    .mobile-courses {
+        width: 100%;
+    }
+
+
+    .mobile-courses-row {
+        width: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        border-bottom: 1px solid #eeeeee;
+    }
+
+
+    .mobile-courses-title {
+        flex: 1;
+
+        display: block;
+
+        padding: 16px 5px;
+
+        color: #151c2a;
+
+        text-decoration: none;
+
+        text-transform: uppercase;
+
+        font-size: 14px;
+
+        font-weight: 700;
+    }
+
+
+    /* =====================================
+       COURSES ARROW
+    ===================================== */
+
+    .mobile-courses-arrow {
+        width: 44px;
+        height: 45px;
+
+        flex: 0 0 44px;
+
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border: none;
+
+        background: transparent;
+
+        cursor: pointer;
+    }
+
+
+    .mobile-courses-arrow span {
+        width: 8px;
+        height: 8px;
+
+        display: block;
+
+        border-right: 1.5px solid #151c2a;
+        border-bottom: 1.5px solid #151c2a;
+
+        transform: rotate(45deg);
+
+        margin-top: -4px;
+
+        transition:
+            transform 0.25s ease,
+            margin-top 0.25s ease;
+    }
+
+
+    /* Arrow open */
+
+    .mobile-courses-arrow-open span {
+        transform: rotate(225deg);
+
+        margin-top: 4px;
+    }
+
+
+    /* =====================================
+       COURSES SUBMENU
+       CLOSED BY DEFAULT
+    ===================================== */
+
+    .mobile-course-links {
+        max-height: 0;
+
+        overflow: hidden;
+
+        padding: 0 0 0 15px;
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transition:
+            max-height 0.3s ease,
+            opacity 0.2s ease,
+            padding 0.3s ease,
+            visibility 0.2s ease;
+    }
+
+
+    /* =====================================
+       COURSES SUBMENU OPEN
+    ===================================== */
+
+    .mobile-course-links.mobile-course-links-open {
+        max-height: 180px;
+
+        padding-top: 5px;
+        padding-bottom: 8px;
+
+        opacity: 1;
+
+        visibility: visible;
+    }
+
+
+    /* =====================================
+       SUBMENU LINKS
+    ===================================== */
+
+    .mobile-course-links a {
+        display: block;
+
+        padding: 10px 5px;
+
+        color: #555f70;
+
+        text-decoration: none;
+
+        font-size: 14px;
+
+        font-weight: 500;
+    }
+
+
+    .mobile-course-links a:hover {
+        color: #111827;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        height: 92px;
+
+        border-top-width: 3px;
+    }
+
+
+    .header-container {
+        height: 89px;
+
+        padding: 0 12px;
+
+        justify-content: space-between;
+
+        gap: 8px;
+    }
+
+
+    /* Logo */
+
+    .site-logo img {
+        width: 120px;
+    }
+
+
+    /* Header right */
+
+    .header-right {
+        gap: 7px;
+    }
+
+
+    /* International button */
+
+    .international-button {
+        width: 235px;
+        height: 58px;
+
+        padding: 0 12px;
+
+        border-radius: 12px;
+    }
+
+
+    .international-button strong {
+        display: block;
+
+        font-size: 14px;
+    }
+
+
+    .international-arrow {
+        display: block;
+
+        font-size: 20px;
+    }
+
+
+    .international-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+
+    /* Hamburger */
+
+    .mobile-menu-button {
+        width: 42px;
+        height: 42px;
+
+        padding: 0;
+    }
+
+
+    .mobile-menu-button span {
+        width: 25px;
+        height: 2.5px;
+    }
+
+
+    /* Mobile menu */
+
+    .mobile-menu {
+        top: 92px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .header-container {
+        padding: 0 10px;
+    }
+
+
+    .site-logo img {
+        width: 108px;
+    }
+
+
+    .international-button {
+        width: 205px;
+        height: 54px;
+
+        padding: 0 10px;
+    }
+
+
+    .international-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+
+    .international-button strong {
+        font-size: 12px;
+    }
+
+
+    .international-arrow {
+        font-size: 19px;
+    }
+
+
+    .mobile-menu-button {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    .mobile-menu-button span {
+        width: 24px;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .site-header {
+        height: 80px;
+    }
+
+
+    .header-container {
+        height: 77px;
+        padding: 0 8px;
+        gap: 5px;
+    }
+
+
+    .site-logo img {
+        width: 88px;
+    }
+
+
+    .header-right {
+        gap: 5px;
+    }
+
+
+    .international-button {
+        width: 175px;
+        height: 48px;
+
+        padding: 0 8px;
+    }
+
+
+    .international-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+
+    .international-button strong {
+        font-size: 11px;
+    }
+
+
+    .international-arrow {
+        font-size: 17px;
+    }
+
+
+    .mobile-menu-button {
+        width: 38px;
+        height: 38px;
+    }
+
+
+    .mobile-menu-button span {
+        width: 22px;
+        height: 2px;
+    }
+
+
+    .mobile-menu {
+        top: 80px;
+    }
+}

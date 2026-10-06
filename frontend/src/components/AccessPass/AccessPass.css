@@ -1,0 +1,686 @@
+/* =========================================================
+   ACCESS PASS SECTION
+========================================================= */
+
+.access-pass-section {
+    width: 100%;
+
+    padding: 70px 0 15px 0;
+
+    background: #f5f4f1;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.access-pass-card {
+    width: calc(100% - 120px);
+
+    max-width: 1132px;
+
+    min-height: 610px;
+
+    margin: 0 auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 62px 64px 58px;
+
+    background: #ffffff;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 35px rgba(24, 39, 55, 0.08);
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP
+========================================================= */
+
+.access-pass-top {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.access-pass-label {
+    color: #2a1b19;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* Small KAAL mark */
+
+.access-pass-mark {
+    width: 25px;
+    height: 25px;
+
+    position: relative;
+}
+
+.access-pass-mark span:first-child {
+    position: absolute;
+
+    width: 18px;
+    height: 6px;
+
+    top: 6px;
+    left: 4px;
+
+    background: #0b1524;
+
+    transform: rotate(32deg);
+}
+
+.access-pass-mark span:last-child {
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    top: 2px;
+    left: 4px;
+
+    background: #0fa66b;
+
+    transform: skewY(28deg);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.access-pass-content {
+    width: 100%;
+
+    margin-top: 55px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 62px;
+}
+
+
+/* =========================================================
+   LEFT
+========================================================= */
+
+.access-pass-left {
+    min-width: 0;
+}
+
+.access-pass-left h2 {
+    margin: 0;
+
+    color: #2a1b19;
+
+    font-size: 45px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: -1px;
+}
+
+.access-pass-left h2 span {
+    color: #247abd;
+}
+
+
+/* =========================================================
+   LIFETIME CARD
+========================================================= */
+
+.lifetime-access-card {
+    width: 100%;
+
+    max-width: 465px;
+
+    min-height: 193px;
+
+    margin-top: 35px;
+
+    padding: 42px 32px 30px;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            160deg,
+            #2375ac 0%,
+            #123e60 52%,
+            #092439 100%
+        );
+
+    color: #ffffff;
+
+    box-sizing: border-box;
+}
+
+.lifetime-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    color: #ffffff;
+
+    font-size: 29px;
+
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.infinity-icon {
+    color: #8bd0ff;
+
+    font-size: 42px;
+
+    font-weight: 400;
+
+    line-height: 1;
+}
+
+.lifetime-access-card p {
+    max-width: 390px;
+
+    margin: 34px 0 0;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   RIGHT
+========================================================= */
+
+.access-pass-right {
+    min-width: 0;
+
+    position: relative;
+}
+
+.access-pass-right::before {
+    content: "";
+
+    position: absolute;
+
+    top: -35px;
+    right: 75px;
+
+    width: 175px;
+    height: 300px;
+
+    opacity: 0.035;
+
+    background: #1980bc;
+
+    clip-path: polygon(
+        50% 0,
+        100% 25%,
+        50% 50%,
+        100% 75%,
+        50% 100%,
+        0 75%,
+        50% 50%,
+        0 25%
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.access-pass-description {
+    position: relative;
+
+    z-index: 1;
+
+    padding-bottom: 32px;
+
+    border-bottom: 1px solid #e8d9d0;
+}
+
+.access-pass-description p {
+    margin: 0 0 22px;
+
+    color: #252525;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+.access-pass-description strong {
+    display: block;
+
+    color: #202020;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   BENEFITS
+========================================================= */
+
+.access-pass-benefits {
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 23px;
+}
+
+.access-benefit {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+}
+
+.access-benefit-icon {
+    width: 32px;
+    height: 32px;
+
+    flex: 0 0 32px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #247abd;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+.access-benefit-content {
+    padding-top: 2px;
+}
+
+.access-benefit-content h3 {
+    margin: 0 0 5px;
+
+    color: #33221f;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    line-height: 1.25;
+}
+
+.access-benefit-content p {
+    margin: 0;
+
+    color: #927e78;
+
+    font-size: 12px;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   BOTTOM DECORATION
+========================================================= */
+
+.access-pass-bottom {
+    position: absolute;
+
+    left: 20px;
+    right: 20px;
+
+    bottom: 0;
+
+    height: 5px;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #e2e4e6 0,
+        #e2e4e6 20px,
+        transparent 20px,
+        transparent 41px
+    );
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .access-pass-section {
+        padding: 55px 0;
+    }
+
+    .access-pass-card {
+        width: calc(100% - 50px);
+
+        padding: 45px 40px 50px;
+    }
+
+    .access-pass-content {
+        gap: 35px;
+    }
+
+    .access-pass-left h2 {
+        font-size: 40px;
+    }
+
+    .lifetime-title {
+        font-size: 23px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .access-pass-section {
+        padding: 22px 0;
+
+        background: #f5f4f1;
+    }
+
+    .access-pass-card {
+        width: calc(100% - 54px);
+
+        min-height: 0;
+
+        margin: 0 auto;
+
+        padding: 22px 20px 30px;
+
+        border-radius: 22px;
+
+        box-shadow:
+            0 10px 25px rgba(24, 39, 55, 0.07);
+    }
+
+
+    /* =====================================================
+       TOP
+    ===================================================== */
+
+    .access-pass-label {
+        font-size: 10px;
+    }
+
+    .access-pass-mark {
+        width: 18px;
+        height: 18px;
+    }
+
+
+    /* =====================================================
+       MOBILE CONTENT
+       KEEP TWO COLUMNS
+    ===================================================== */
+
+    .access-pass-content {
+        margin-top: 25px;
+
+        display: grid;
+
+        grid-template-columns: 42% 58%;
+
+        gap: 20px;
+
+        align-items: start;
+    }
+
+
+    /* =====================================================
+       LEFT
+    ===================================================== */
+
+    .access-pass-left h2 {
+        font-size: 28px;
+
+        line-height: 1.17;
+
+        letter-spacing: -0.5px;
+    }
+
+
+    /* Lifetime card */
+
+    .lifetime-access-card {
+        width: 100%;
+
+        min-height: 119px;
+
+        margin-top: 20px;
+
+        padding: 16px 10px 13px;
+
+        border-radius: 17px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .lifetime-title {
+        flex-direction: column;
+
+        gap: 2px;
+
+        font-size: 16px;
+
+        line-height: 1.25;
+    }
+
+    .infinity-icon {
+        font-size: 25px;
+
+        line-height: 0.9;
+    }
+
+    .lifetime-access-card p {
+        display: none;
+    }
+
+
+    /* =====================================================
+       RIGHT
+    ===================================================== */
+
+    .access-pass-right {
+        min-width: 0;
+    }
+
+    .access-pass-right::before {
+        width: 115px;
+        height: 220px;
+
+        top: 85px;
+
+        right: 0;
+    }
+
+
+    /* =====================================================
+       DESCRIPTION
+    ===================================================== */
+
+    .access-pass-description {
+        padding-bottom: 16px;
+    }
+
+    .access-pass-description p {
+        margin-bottom: 14px;
+
+        font-size: 11px;
+
+        line-height: 1.45;
+    }
+
+    .access-pass-description strong {
+        font-size: 11px;
+
+        line-height: 1.45;
+    }
+
+
+    /* =====================================================
+       BENEFITS
+    ===================================================== */
+
+    .access-pass-benefits {
+        margin-top: 16px;
+
+        gap: 16px;
+    }
+
+    .access-benefit {
+        gap: 9px;
+    }
+
+    .access-benefit-icon {
+        width: 28px;
+        height: 28px;
+
+        flex: 0 0 28px;
+
+        font-size: 12px;
+    }
+
+    .access-benefit-content {
+        padding-top: 0;
+    }
+
+    .access-benefit-content h3 {
+        margin-bottom: 3px;
+
+        font-size: 11px;
+
+        line-height: 1.3;
+    }
+
+    .access-benefit-content p {
+        font-size: 10px;
+
+        line-height: 1.3;
+    }
+
+
+    /* =====================================================
+       BOTTOM
+    ===================================================== */
+
+    .access-pass-bottom {
+        left: 12px;
+        right: 12px;
+
+        height: 5px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .access-pass-card {
+        width: calc(100% - 42px);
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .access-pass-content {
+        grid-template-columns: 41% 59%;
+
+        gap: 13px;
+    }
+
+    .access-pass-left h2 {
+        font-size: 28px;
+    }
+
+    .lifetime-access-card {
+        min-height: 118px;
+
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+    .lifetime-title {
+        font-size: 15px;
+    }
+
+    .access-pass-description p,
+    .access-pass-description strong {
+        font-size: 10px;
+    }
+
+    .access-benefit-content h3 {
+        font-size: 10.5px;
+    }
+
+    .access-benefit-content p {
+        font-size: 9.5px;
+    }
+}

@@ -1,0 +1,460 @@
+/* =========================================================
+   CERTIFICATION SECTION
+========================================================= */
+
+.certification-section {
+    width: 100%;
+
+    background: #0c1428;
+
+    padding: 95px 20px 55px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.certification-container {
+    width: 100%;
+
+    max-width: 1132px;
+
+    min-height: 600px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    column-gap: 65px;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.certification-content {
+    width: 100%;
+
+    max-width: 650px;
+
+    padding-left: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.certification-label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 34px;
+
+    color: #39e879;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+
+.certification-dot {
+    width: 12px;
+    height: 12px;
+
+    flex: 0 0 12px;
+
+    border-radius: 50%;
+
+    background: #39e879;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.certification-title {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 60px;
+
+    font-weight: 700;
+
+    line-height: 1.05;
+
+    letter-spacing: -2.1px;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.certification-description {
+    max-width: 570px;
+
+    margin: 40px 0 0;
+
+    color: #c8d0df;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* =========================================================
+   LOGOS CONTAINER
+========================================================= */
+
+.certification-logos {
+    width: 321px;
+
+    height: 71px;
+
+    margin-top: 70px;
+
+    padding: 10px 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    background: #ffffff;
+
+    border-radius: 13px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOGOS
+========================================================= */
+
+.certification-logos img {
+    width: 100%;
+    height: 55px;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   CERTIFICATE WRAPPER
+========================================================= */
+
+.certification-image-wrapper {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CERTIFICATE IMAGE
+========================================================= */
+
+.certification-image {
+    width: 100%;
+
+    max-width: 610px;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+
+    transform: rotate(-4deg);
+
+    filter:
+        drop-shadow(
+            0 15px 15px rgba(0, 0, 0, 0.25)
+        );
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .certification-section {
+        padding: 80px 25px 50px;
+    }
+
+
+    .certification-container {
+        column-gap: 35px;
+    }
+
+
+    .certification-title {
+        font-size: 52px;
+    }
+
+
+    .certification-description {
+        font-size: 16px;
+
+        margin-top: 30px;
+    }
+
+
+    .certification-logos {
+        width: 350px;
+
+        margin-top: 55px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+/* =========================================================
+   MOBILE CERTIFICATION
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .certification-section {
+        width: 100%;
+        padding: 60px 22px 38px;
+        background: #0c1428;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .certification-container {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .certification-content {
+        display: contents;
+    }
+
+    /* GET CERTIFIED */
+    .certification-label {
+        order: 1;
+
+        display: flex;
+        align-items: center;
+        gap: 7px;
+
+        margin-bottom: 20px;
+
+        color: #39e879;
+
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    .certification-dot {
+        width: 8px;
+        height: 8px;
+        flex: 0 0 8px;
+    }
+
+    /* TITLE */
+    .certification-title {
+        order: 2;
+
+        width: 100%;
+        margin: 0;
+
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 1.02;
+        letter-spacing: -1.1px;
+    }
+
+    /* DESCRIPTION */
+    .certification-description {
+        order: 3;
+
+        width: 100%;
+        max-width: none;
+
+        margin: 20px 0 0;
+
+        font-size: 16px;
+        line-height: 1.45;
+    }
+
+    /* CERTIFICATE */
+    .certification-image-wrapper {
+        order: 4;
+
+        width: 100%;
+
+        margin-top: 42px;
+
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .certification-image {
+        width: 100%;
+        max-width: 350px;
+
+        height: auto;
+
+        transform: rotate(-4deg);
+    }
+
+    /* LOGOS */
+    .certification-logos {
+        order: 5;
+
+        width: 100%;
+        max-width: none;
+
+        height: 85px;
+
+        margin-top: 55px;
+
+        padding: 8px 15px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: #ffffff;
+
+        border-radius: 12px;
+
+        box-sizing: border-box;
+    }
+
+    .certification-logos img {
+        width: 100%;
+        height: 65px;
+
+        display: block;
+
+        object-fit: contain;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .certification-section {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 30px;
+    }
+
+
+    .certification-title {
+        font-size: 36px;
+
+        line-height: 1.04;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    .certification-description {
+        margin-top: 18px;
+
+        font-size: 14px;
+
+        line-height: 1.5;
+    }
+
+
+    .certification-image-wrapper {
+        margin-top: 35px;
+    }
+
+
+    .certification-image {
+        width: 84%;
+    }
+
+
+    .certification-logos {
+        height: 80px;
+
+        margin-top: 48px;
+
+        padding: 7px 12px;
+
+        border-radius: 11px;
+    }
+
+
+    .certification-logos img {
+        height: 62px;
+    }
+}

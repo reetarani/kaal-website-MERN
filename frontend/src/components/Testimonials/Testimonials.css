@@ -1,0 +1,893 @@
+/* =========================================================
+   TESTIMONIALS SECTION
+   ========================================================= */
+
+.testimonials-section {
+    width: 100%;
+
+    padding: 55px 0 45px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.testimonials-container {
+    width: calc(100% - 80px);
+    max-width: 1120px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADING
+   ========================================================= */
+
+.testimonials-heading {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+
+.testimonials-eyebrow {
+    display: block;
+    margin-bottom: 6px;
+    color: #555555;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.testimonials-heading h2 {
+    margin: 0;
+
+    color: #303030;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: -1.2px;
+}
+
+
+/* =========================================================
+   SLIDER WINDOW
+   IMPORTANT:
+   This is the visible area of the carousel.
+   ========================================================= */
+
+.testimonials-slider-window {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SWIPER
+   ========================================================= */
+
+.testimonials-swiper {
+    width: 100% !important;
+    margin: 0 !important;
+    cursor: grab;
+}
+
+
+.testimonials-swiper:active {
+    cursor: grabbing;
+}
+
+
+/* =========================================================
+   SWIPER WRAPPER
+   ========================================================= */
+
+.testimonials-swiper .swiper-wrapper {
+    display: flex;
+
+    align-items: flex-start;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SLIDE
+   ========================================================= */
+
+.testimonial-slide {
+    width: 314px !important;
+
+    max-width: 314px !important;
+
+    height: auto;
+
+    flex: 0 0 314px !important;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.testimonial-card {
+    width: 314px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   VIDEO
+   ========================================================= */
+
+.testimonial-video {
+    position: relative;
+
+    width: 314px;
+
+    height: 425px;
+
+    overflow: hidden;
+
+    border-radius: 11px;
+
+    background: #000000;
+
+    isolation: isolate;
+}
+
+
+/* =========================================================
+   THUMBNAIL
+   ========================================================= */
+
+.testimonial-thumbnail {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transform:
+        translate(-50%, -50%)
+        scale(1.32);
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   SHORTS BADGE
+   ========================================================= */
+
+.testimonial-shorts-badge {
+    position: absolute;
+
+    top: 10px;
+    left: 10px;
+
+    height: 18px;
+
+    padding: 0 7px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+
+    background: #ff1018;
+
+    color: #ffffff;
+
+    border-radius: 4px;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    z-index: 5;
+}
+
+
+.shorts-icon {
+    width: 10px;
+    height: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    color: #ff1018;
+
+    border-radius: 2px;
+
+    font-size: 5px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   CENTER PLAY BUTTON
+   ========================================================= */
+
+.testimonial-play {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 52px;
+    height: 36px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    transform: translate(-50%, -50%);
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #ff0808;
+
+    color: #ffffff;
+
+    cursor: default;
+
+    z-index: 4;
+}
+
+
+.testimonial-play span {
+    margin-left: 2px;
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   HOVER CONTROLS
+   ========================================================= */
+
+.testimonial-hover-controls {
+    position: absolute;
+
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+
+    height: 31px;
+
+    padding: 0 4px;
+
+    display: flex;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.72);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(4px);
+
+    -webkit-backdrop-filter: blur(4px);
+
+    z-index: 10;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transform: translateY(5px);
+
+    transition:
+        opacity 0.2s ease,
+        visibility 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.testimonial-card:hover .testimonial-hover-controls {
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   CONTROL BUTTON
+   ========================================================= */
+
+.testimonial-control {
+    width: 25px;
+    height: 25px;
+
+    flex: 0 0 25px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.testimonial-control:hover {
+    background: rgba(255, 255, 255, 0.14);
+
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   SHARE ICON
+   ========================================================= */
+
+.control-icon {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   CLOCK ICON
+   ========================================================= */
+
+.clock-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   WATCH ON YOUTUBE
+   ========================================================= */
+
+.testimonial-watch-youtube {
+    height: 25px;
+
+    margin-left: auto;
+
+    padding: 0 5px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 7px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.testimonial-watch-youtube:hover {
+    background: rgba(255, 255, 255, 0.12);
+
+    transform: scale(1.02);
+}
+
+
+.youtube-play-small {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 7px;
+
+    line-height: 1;
+}
+
+
+.testimonial-watch-youtube strong {
+    color: #ffffff;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   DETAILS
+   ========================================================= */
+
+.testimonial-details {
+    width: 314px;
+
+    margin-top: 8px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 7px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   AVATAR
+   ========================================================= */
+
+.testimonial-avatar {
+    width: 34px;
+    height: 34px;
+
+    flex: 0 0 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f5f5f5;
+
+    border: 1px solid #d3d3d3;
+
+    color: #222222;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   META
+   ========================================================= */
+
+.testimonial-meta {
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.testimonial-meta h3 {
+    margin: 0 0 4px;
+    color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1.25;
+
+    letter-spacing: 0;
+}
+
+
+.testimonial-meta p {
+    margin: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 4px;
+
+    color: #999999;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 8px;
+
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+
+.testimonial-meta p span {
+    color: #999999;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .testimonials-container {
+        width: calc(100% - 50px);
+        max-width: 765px;
+    }
+
+
+    .testimonials-slider-window {
+        width: 100%;
+
+        max-width: 100%;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .testimonials-section {
+        padding: 40px 0 30px;
+
+        overflow: hidden;
+    }
+
+
+    /* -----------------------------------------------------
+       CONTAINER
+       ----------------------------------------------------- */
+
+    .testimonials-container {
+        width: calc(100% - 42px);
+
+        max-width: none;
+
+        margin-left: 21px;
+        margin-right: 21px;
+
+        overflow: visible;
+    }
+
+
+    /* -----------------------------------------------------
+       HEADING
+       ----------------------------------------------------- */
+
+    .testimonials-heading {
+        margin-bottom: 18px;
+    }
+
+
+    .testimonials-eyebrow {
+        margin-bottom: 6px;
+
+        font-size: 13px;
+    }
+
+
+    .testimonials-heading h2 {
+        font-size: 32px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* -----------------------------------------------------
+       SLIDER WINDOW
+       ----------------------------------------------------- */
+
+    .testimonials-slider-window {
+        width: 100%;
+
+        max-width: 100%;
+
+        overflow: hidden;
+    }
+
+
+    /* -----------------------------------------------------
+       SWIPER
+       ----------------------------------------------------- */
+
+    .testimonials-swiper {
+        width: 100% !important;
+
+        margin: 0 !important;
+
+        overflow: visible !important;
+    }
+
+
+    /* -----------------------------------------------------
+       CARD
+       ----------------------------------------------------- */
+
+    .testimonial-slide {
+        width: 314px !important;
+
+        max-width: 314px !important;
+
+        flex: 0 0 314px !important;
+    }
+
+
+    .testimonial-card {
+        width: 314px;
+    }
+
+
+    .testimonial-video {
+        width: 285px;
+        height: 485px;
+        border-radius: 11px;
+    }
+
+
+    .testimonial-details {
+        width: 314px;
+
+        margin-top: 8px;
+    }
+
+
+    /* -----------------------------------------------------
+       PLAY BUTTON
+       ----------------------------------------------------- */
+
+    .testimonial-play {
+        width: 52px;
+
+        height: 36px;
+
+        border-radius: 7px;
+    }
+
+
+    .testimonial-play span {
+        font-size: 20px;
+    }
+
+
+    /* -----------------------------------------------------
+       SHORTS BADGE
+       ----------------------------------------------------- */
+
+    .testimonial-shorts-badge {
+        top: 10px;
+
+        left: 10px;
+
+        height: 18px;
+
+        padding: 0 7px;
+
+        font-size: 8px;
+    }
+
+
+    .shorts-icon {
+        width: 10px;
+
+        height: 10px;
+
+        font-size: 5px;
+    }
+
+
+    /* -----------------------------------------------------
+       MOBILE META
+       ----------------------------------------------------- */
+
+    .testimonial-avatar {
+        width: 24px;
+
+        height: 24px;
+
+        flex-basis: 24px;
+
+        font-size: 7px;
+    }
+
+
+    .testimonial-meta h3 {
+        margin-bottom: 4px;
+
+        font-size: 9px;
+
+        line-height: 1.25;
+    }
+
+
+    .testimonial-meta p {
+        font-size: 8px;
+
+        gap: 4px;
+    }
+
+
+    /* -----------------------------------------------------
+       NO HOVER CONTROLS ON MOBILE
+       ----------------------------------------------------- */
+
+    .testimonial-hover-controls {
+        opacity: 0;
+
+        visibility: hidden;
+
+        pointer-events: none;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .testimonials-container {
+        width: calc(100% - 32px);
+
+        margin-left: 16px;
+        margin-right: 16px;
+
+        overflow: visible;
+    }
+
+
+    .testimonials-slider-window {
+        width: 100%;
+
+        overflow: hidden;
+    }
+
+
+    .testimonials-swiper {
+        width: 100% !important;
+
+        margin: 0 !important;
+
+        overflow: visible !important;
+    }
+
+
+    .testimonial-slide {
+        width: 314px !important;
+
+        max-width: 314px !important;
+
+        flex: 0 0 314px !important;
+    }
+
+
+    .testimonial-card {
+        width: 314px;
+    }
+
+
+    .testimonial-video {
+        width: 314px;
+
+        height: 384px;
+    }
+
+
+    .testimonial-details {
+        width: 314px;
+    }
+
+
+    .testimonials-heading h2 {
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,657 @@
+/* =========================================================
+   COURSE STRUCTURE
+========================================================= */
+
+.course-structure-section {
+    width: 100%;
+
+    padding: 95px 20px 100px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.course-structure-container {
+    width: 100%;
+    max-width: 1130px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.course-structure-intro {
+    width: 100%;
+
+    margin-bottom: 55px;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.course-structure-label {
+    margin-bottom: 8px;
+
+    color: #0284c7;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.8px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.course-structure-title {
+    margin: 0 0 12px;
+
+    color: #10182d;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 54px;
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    letter-spacing: -1.5px;
+}
+
+
+/* =========================================================
+   INTRO DESCRIPTION
+========================================================= */
+
+.course-structure-description {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #4b5563;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   TIMELINE
+========================================================= */
+
+.course-structure-timeline {
+    position: relative;
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   TIMELINE ROW
+========================================================= */
+
+.course-structure-row {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 260px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 76px 1fr;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   IMAGE COLUMN
+========================================================= */
+
+.course-structure-image-column {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.course-structure-image {
+    width: 100%;
+    max-width: 450px;
+    height: 377px;
+    display: block;
+    object-fit: cover;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   IMAGE POSITION
+========================================================= */
+
+.course-structure-row.left
+    .course-structure-image-column {
+    justify-content: flex-start;
+}
+
+
+.course-structure-row.right
+    .course-structure-image-column {
+    grid-column: 3;
+
+    justify-content: flex-end;
+}
+
+
+/* =========================================================
+   CONTENT POSITION
+========================================================= */
+
+.course-structure-row.left
+    .course-structure-content {
+    grid-column: 3;
+
+    padding-left: 0;
+
+    padding-right: 0;
+}
+
+
+.course-structure-row.right
+    .course-structure-content {
+    grid-column: 1;
+
+    grid-row: 1;
+
+    padding-right: 0;
+}
+
+
+/* =========================================================
+   CENTER TIMELINE
+========================================================= */
+
+.course-structure-line {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    grid-column: 2;
+    grid-row: 1;
+}
+
+
+/* =========================================================
+   VERTICAL LINE
+========================================================= */
+
+.course-structure-line::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: 50%;
+
+    width: 1px;
+
+    background: #dfe5ec;
+
+    transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   FIRST ROW LINE
+========================================================= */
+
+.course-structure-row:first-child
+    .course-structure-line::before {
+    top: 10px;
+}
+
+
+/* =========================================================
+   LAST ROW LINE
+========================================================= */
+
+.course-structure-row:last-child
+    .course-structure-line::before {
+    bottom: 10px;
+}
+
+
+/* =========================================================
+   TIMELINE DOT
+========================================================= */
+
+.course-structure-dot {
+    position: relative;
+
+    z-index: 3;
+
+    width: 20px;
+    height: 20px;
+
+    flex: 0 0 20px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   INNER DOT
+========================================================= */
+
+.course-structure-dot::after {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: currentColor;
+}
+
+
+/* =========================================================
+   BLUE
+========================================================= */
+
+.course-structure-dot.blue {
+    color: #0ea5e9;
+
+    border: 2px solid #0ea5e9;
+}
+
+
+/* =========================================================
+   GREEN
+========================================================= */
+
+.course-structure-dot.green {
+    color: #10b981;
+
+    border: 2px solid #10b981;
+}
+
+
+/* =========================================================
+   PURPLE
+========================================================= */
+
+.course-structure-dot.purple {
+    color: #9333ea;
+
+    border: 2px solid #9333ea;
+}
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.course-structure-content {
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TRIMESTER LABEL
+========================================================= */
+
+.course-structure-item-label {
+    margin-bottom: 8px;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 0.7px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   LABEL COLORS
+========================================================= */
+
+.course-structure-item-label.blue {
+    color: #0284c7;
+}
+
+
+.course-structure-item-label.green {
+    color: #059669;
+}
+
+
+.course-structure-item-label.purple {
+    color: #9333ea;
+}
+
+
+/* =========================================================
+   TRIMESTER TITLE
+========================================================= */
+
+.course-structure-content h3 {
+    max-width: 430px;
+
+    margin: 0 0 10px;
+
+    color: #10182d;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.3px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   TRIMESTER DESCRIPTION
+========================================================= */
+
+.course-structure-content p {
+    max-width: 450px;
+
+    margin: 0;
+
+    color: #4b5563;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   ROW SPACING
+========================================================= */
+
+.course-structure-row + .course-structure-row {
+    margin-top: 25px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .course-structure-section {
+        padding: 75px 20px 80px;
+    }
+
+
+    .course-structure-title {
+        font-size: 48px;
+    }
+
+
+    .course-structure-row {
+        grid-template-columns: 1fr 55px 1fr;
+
+        min-height: 240px;
+    }
+
+
+    .course-structure-image {
+        max-width: 100%;
+
+        height: 180px;
+    }
+
+
+    .course-structure-item-label {
+        font-size: 15px;
+    }
+
+
+    .course-structure-content h3 {
+        font-size: 21px;
+    }
+
+
+    .course-structure-content p {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .course-structure-section {
+        padding: 55px 16px 65px;
+    }
+
+
+    .course-structure-intro {
+        margin-bottom: 35px;
+    }
+
+
+    .course-structure-label {
+        font-size: 9px;
+
+        letter-spacing: 0.6px;
+    }
+
+
+    .course-structure-title {
+        margin-bottom: 10px;
+
+        font-size: 38px;
+
+        line-height: 1.08;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    .course-structure-description {
+        font-size: 14px;
+
+        line-height: 1.5;
+    }
+
+
+    /* =============================================
+       MOBILE TIMELINE
+    ============================================= */
+
+    .course-structure-row {
+        min-height: 0;
+
+        display: grid;
+
+        grid-template-columns: 0px 1fr;
+
+        align-items: stretch;
+
+        row-gap: 18px;
+    }
+
+
+    .course-structure-row + .course-structure-row {
+        margin-top: 45px;
+    }
+
+
+    /* =============================================
+       MOBILE CENTER LINE
+    ============================================= */
+
+    .course-structure-line {
+        display: none;
+    }
+
+
+    /* =============================================
+       MOBILE IMAGE
+    ============================================= */
+
+    .course-structure-image-column {
+        grid-column: 2 !important;
+
+        grid-row: auto !important;
+
+        width: 100%;
+
+        justify-content: flex-start !important;
+    }
+
+
+    .course-structure-image {
+        width: 100%;
+
+        max-width: none;
+
+        height: auto;
+
+        aspect-ratio: 16 / 9;
+
+        border-radius: 8px;
+    }
+
+
+    /* =============================================
+       MOBILE CONTENT
+    ============================================= */
+
+    .course-structure-content {
+        grid-column: 2 !important;
+
+        grid-row: auto !important;
+
+        padding: 0 !important;
+    }
+
+
+    .course-structure-item-label {
+        margin-bottom: 7px;
+
+        font-size: 12px;
+
+        line-height: 1.25;
+
+        letter-spacing: 0.5px;
+    }
+
+
+    .course-structure-content h3 {
+        max-width: none;
+
+        margin-bottom: 8px;
+
+        font-size: 19px;
+
+        line-height: 1.15;
+    }
+
+
+    .course-structure-content p {
+        max-width: none;
+
+        font-size: 12px;
+
+        line-height: 1.5;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .course-structure-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+
+    .course-structure-title {
+        font-size: 34px;
+    }
+
+
+    .course-structure-item-label {
+        font-size: 10px;
+    }
+
+
+    .course-structure-content h3 {
+        font-size: 17px;
+    }
+
+
+    .course-structure-content p {
+        font-size: 11px;
+    }
+}

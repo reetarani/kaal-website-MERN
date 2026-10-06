@@ -1,0 +1,493 @@
+/* =========================================================
+   COURSE OVERVIEW
+========================================================= */
+
+.course-overview-section {
+    width: 100%;
+    background: #ffffff;
+    padding: 100px 20px 110px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.course-overview-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 80px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.course-overview-content {
+    padding-top: 8px;
+}
+
+.course-overview-eyebrow {
+    display: block;
+
+    margin-bottom: 20px;
+
+    color: #1B75BB;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+
+    line-height: 1;
+    letter-spacing: 1.8px;
+
+    text-transform: uppercase;
+}
+
+
+.course-overview-content h2 {
+    margin: 0 0 20px;
+
+    color: #111827;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 56px;
+    font-weight: 900;
+
+    line-height: 1.02;
+    letter-spacing: -1.5px;
+}
+
+
+.course-overview-content p {
+    width: 100%;
+    max-width: 355px;
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   FEE CARD
+========================================================= */
+
+.course-fees-card {
+    position: relative;
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    box-shadow:
+        0 10px 28px rgba(15, 23, 42, 0.08);
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* BLUE LEFT BORDER */
+
+.course-fees-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 7px;
+    height: 100%;
+
+    background: #1B75BB;
+}
+
+
+/* =========================================================
+   FEE INNER
+========================================================= */
+
+.course-fees-inner {
+    padding: 30px 28px 14px 35px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FEE LABEL
+========================================================= */
+
+.course-fees-label {
+    display: block;
+
+    margin-bottom: 24px;
+
+    color: #94a3b8;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1;
+    letter-spacing: 1.6px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   STUDENT TYPE
+========================================================= */
+
+.course-student-type {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #1B75BB;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   FEE AMOUNT
+========================================================= */
+
+.course-fees-domestic h3,
+.course-fees-international h3 {
+    margin: 0;
+
+    color: #111827;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+
+    line-height: 1.09;
+    letter-spacing: -1px;
+}
+
+
+/* =========================================================
+   SAVING PILL
+========================================================= */
+
+.course-saving {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 30px;
+
+    margin-top: 12px;
+    padding: 0 11px;
+
+    background: #1B75BB;
+    color: #ffffff;
+
+    border-radius: 20px;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DOMESTIC DESCRIPTION
+========================================================= */
+
+.course-fees-domestic p {
+    max-width: 325px;
+
+    margin: 12px 0 0;
+
+    color: #64748b;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.course-fees-divider {
+    width: 100%;
+
+    margin: 18px 0;
+
+    border-top: 1px dashed #d9e1ea;
+}
+
+
+/* =========================================================
+   INTERNATIONAL AREA
+========================================================= */
+
+.course-fees-international {
+    width: 100%;
+
+    padding: 10px 10px 12px;
+
+    background: #f0f5fb;
+
+    border-radius: 3px;
+
+    box-sizing: border-box;
+}
+
+
+.course-fees-international .course-student-type {
+    margin-bottom: 4px;
+}
+
+
+.course-fees-international h3 {
+    font-size: 42px;
+}
+
+
+.course-fees-international p {
+    margin: 8px 0 0;
+
+    color: #64748b;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .course-overview-section {
+        padding: 80px 24px 90px;
+    }
+
+    .course-overview-container {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 40px;
+    }
+
+    .course-overview-content h2 {
+        font-size: 42px;
+    }
+
+    .course-fees-inner {
+        padding-left: 30px;
+        padding-right: 22px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .course-overview-section {
+        width: 100%;
+        padding: 55px 16px 65px;
+
+        box-sizing: border-box;
+    }
+
+
+    .course-overview-container {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 30px;
+    }
+
+
+    /* LEFT */
+
+    .course-overview-content {
+        width: 100%;
+        padding-top: 0;
+    }
+
+
+    .course-overview-eyebrow {
+        margin-bottom: 15px;
+
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+
+    .course-overview-content h2 {
+        margin-bottom: 15px;
+
+        font-size: 36px;
+        line-height: 1;
+        letter-spacing: -1px;
+    }
+
+
+    .course-overview-content p {
+        max-width: 100%;
+
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+
+    /* FEE CARD */
+
+    .course-fees-card {
+        width: 100%;
+
+        border-radius: 12px;
+
+        box-shadow:
+            0 7px 20px rgba(15, 23, 42, 0.07);
+    }
+
+
+    .course-fees-card::before {
+        width: 5px;
+    }
+
+
+    .course-fees-inner {
+        padding: 22px 18px 12px 25px;
+    }
+
+
+    .course-fees-label {
+        margin-bottom: 20px;
+
+        font-size: 12px;
+        letter-spacing: 1.3px;
+    }
+
+
+    .course-student-type {
+        margin-bottom: 5px;
+
+        font-size: 12px;
+    }
+
+
+    .course-fees-domestic h3,
+    .course-fees-international h3 {
+        font-size: 27px;
+        letter-spacing: -.8px;
+    }
+
+
+    .course-saving {
+        min-height: 30px;
+
+        margin-top: 10px;
+        padding: 0 9px;
+
+        font-size: 12px;
+    }
+
+
+    .course-fees-domestic p {
+        max-width: 100%;
+
+        margin-top: 10px;
+
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+
+    .course-fees-divider {
+        margin: 16px 0;
+    }
+
+
+    .course-fees-international {
+        padding: 10px 9px 11px;
+    }
+
+
+    .course-fees-international h3 {
+        font-size: 27px;
+    }
+
+
+    .course-fees-international p {
+        margin-top: 7px;
+
+        font-size: 12px;
+        line-height: 1.35;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .course-overview-section {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+
+    .course-overview-content h2 {
+        font-size: 31px;
+    }
+
+
+    .course-fees-inner {
+        padding-left: 22px;
+    }
+
+
+    .course-fees-domestic h3,
+    .course-fees-international h3 {
+        font-size: 25px;
+    }
+}

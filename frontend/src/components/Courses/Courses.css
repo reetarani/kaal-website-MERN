@@ -1,0 +1,1060 @@
+/* =========================================================
+   COURSES SECTION
+========================================================= */
+
+.courses-section {
+    width: 100%;
+    padding: 25px 0 25px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.courses-container {
+    width: min(1132px, calc(100% - 80px));
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.courses-heading {
+    margin-bottom: 30px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.courses-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 12px;
+
+    color: #202020;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+.courses-eyebrow-dot {
+    width: 8px;
+    height: 8px;
+
+    flex: 0 0 8px;
+
+    border-radius: 25%;
+
+    background: #1684c5;
+}
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.courses-heading h2 {
+    margin: 0;
+
+    color: #171717;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 34px;
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: -0.7px;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.courses-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 38px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.course-card {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: 550px;
+
+    overflow: hidden;
+
+    border-radius: 16px;
+
+    background: #111111;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    outline: none;
+
+    user-select: none;
+
+    -webkit-tap-highlight-color: transparent;
+
+    text-decoration: none;
+}
+
+.course-card:focus-visible {
+    box-shadow:
+        0 0 0 3px #1684c5;
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.course-card-image {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    z-index: 1;
+
+    transition:
+        transform 0.45s ease;
+}
+
+.course-card:hover .course-card-image {
+    transform: scale(1.02);
+}
+
+
+/* =========================================================
+   NORMAL OVERLAY
+========================================================= */
+
+.course-card-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.04) 0%,
+            rgba(0, 0, 0, 0.08) 25%,
+            rgba(0, 0, 0, 0.38) 55%,
+            rgba(0, 0, 0, 0.72) 78%,
+            rgba(0, 0, 0, 0.96) 100%
+        );
+
+    transition:
+        background 0.35s ease;
+}
+
+
+/* =========================================================
+   ACTIVE BLUE OVERLAY
+   PRO AUDIO
+========================================================= */
+
+.course-audio.course-card-active
+.course-card-overlay {
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(13, 65, 210, 0.94) 0%,
+            rgba(18, 58, 190, 0.91) 35%,
+            rgba(9, 36, 112, 0.94) 70%,
+            rgba(4, 18, 58, 0.98) 100%
+        );
+}
+
+
+/* =========================================================
+   ACTIVE PINK OVERLAY
+   PRO LIGHT
+========================================================= */
+
+.course-light.course-card-active
+.course-card-overlay {
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(197, 55, 124, 0.94) 0%,
+            rgba(160, 37, 91, 0.91) 35%,
+            rgba(69, 15, 47, 0.95) 70%,
+            rgba(15, 7, 13, 0.99) 100%
+        );
+}
+
+
+/* =========================================================
+   ACTIVE PURPLE OVERLAY
+   PRO VISUAL
+========================================================= */
+
+.course-visual.course-card-active
+.course-card-overlay {
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(201, 67, 215, 0.94) 0%,
+            rgba(156, 49, 177, 0.91) 35%,
+            rgba(75, 24, 91, 0.95) 70%,
+            rgba(19, 7, 24, 0.99) 100%
+        );
+}
+
+
+/* =========================================================
+   TOP AREA
+========================================================= */
+
+.course-card-top {
+    position: absolute;
+
+    top: 32px;
+
+    left: 32px;
+    right: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    z-index: 5;
+}
+
+
+/* =========================================================
+   TOP COURSE ICON
+========================================================= */
+
+.course-icon {
+    width: 40px;
+    height: 40px;
+
+    flex: 0 0 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    color: #3B82F6;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+}
+
+
+/* SVG TOP ICON */
+
+.course-type-icon {
+    width: 22px;
+    height: 22px;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* LIGHT TOP ICON */
+
+.course-light .course-icon {
+    color: #EC4899;
+}
+
+
+/* VISUAL TOP ICON */
+
+.course-visual .course-icon {
+    color: #9148FF;
+}
+
+
+/* =========================================================
+   LOCATION BADGE
+========================================================= */
+
+.course-location {
+    width: 238px;
+    height: 39px;
+
+    padding: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0F9223 0%,
+            #05A849 100%
+        );
+
+    color: #ffffff;
+
+    border-radius: 4px;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INFO ICON
+========================================================= */
+
+.course-info {
+    width: 17px;
+    height: 17px;
+
+    flex: 0 0 17px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.course-card-content {
+    position: absolute;
+
+    left: 32px;
+    right: 26px;
+
+    bottom: 29px;
+
+    z-index: 5;
+}
+
+
+/* =========================================================
+   COURSE TITLE
+========================================================= */
+
+.course-card-content h3 {
+    margin: 0 0 9px;
+
+    color: #ffffff;
+
+    font-family:
+        "Big Shoulders Display",
+        sans-serif;
+
+    font-size: 44px;
+
+    font-weight: 800;
+
+    font-style: normal;
+
+    line-height: 44px;
+
+    letter-spacing: -0.5px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   NORMAL SHORT DESCRIPTION
+========================================================= */
+
+.course-short-description {
+    max-width: 290px;
+
+    margin: 0 0 18px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.70
+        );
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   ACTIVE LONG DESCRIPTION
+========================================================= */
+
+.course-long-description {
+    max-width: 295px;
+
+    margin: 0 0 18px;
+
+    color: #ffffff;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    line-height: 1.48;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   META
+========================================================= */
+
+.course-meta {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================================================
+   COURSE PILLS
+========================================================= */
+
+.course-pill {
+    min-height: 28px;
+
+    padding: 0 11px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #3B82F6;
+
+    background:
+        rgba(
+            0,
+            0,
+            0,
+            0.20
+        );
+
+    border: 1px solid currentColor;
+
+    border-radius: 20px;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PRO AUDIO PILL
+========================================================= */
+
+.course-audio .course-pill {
+    color: #3B82F6;
+
+    border-color: #3B82F6;
+}
+
+
+/* =========================================================
+   PRO LIGHT PILL
+========================================================= */
+
+.course-light .course-pill {
+    color: #EC4899;
+
+    border-color: #EC4899;
+}
+
+
+/* =========================================================
+   PRO VISUAL PILL
+========================================================= */
+
+.course-visual .course-pill {
+    color: #8B5CF6;
+
+    border-color: #8B5CF6;
+}
+
+
+/* =========================================================
+   SVG PILL ICON
+   BOTH CLOCK + GRADUATION CAP
+
+   The SVG becomes the same color as:
+   - text
+   - border
+========================================================= */
+
+.pill-icon {
+    width: 14px;
+    height: 14px;
+
+    flex: 0 0 14px;
+
+    display: inline-block;
+
+    background-color: currentColor;
+
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+
+    -webkit-mask-position: center;
+    mask-position: center;
+
+    -webkit-mask-size: contain;
+    mask-size: contain;
+
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   CLOCK SVG
+========================================================= */
+
+.pill-clock {
+    -webkit-mask-image:
+        url("/images/clock.svg");
+
+    mask-image:
+        url("/images/clock.svg");
+}
+
+
+/* =========================================================
+   GRADUATION CAP SVG
+========================================================= */
+
+.pill-graduate {
+    -webkit-mask-image:
+        url("/images/graduate-cap.svg");
+
+    mask-image:
+        url("/images/graduate-cap.svg");
+}
+
+
+/* =========================================================
+   EXPLORE BUTTON
+========================================================= */
+
+.course-explore {
+    min-height: 38px;
+
+    padding: 0 13px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    border: none;
+
+    border-radius: 22px;
+
+    background: transparent;
+
+    color: #fff;
+
+    font-family: "Source Sans 3", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition:
+        gap 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.course-explore:hover {
+    gap: 11px;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   EXPLORE ARROW
+========================================================= */
+
+.explore-arrow {
+    font-size: 20px;
+
+    line-height: 0.7;
+}
+
+
+/* =========================================================
+   ACTIVE TITLE / TEXT
+========================================================= */
+
+.course-card-active
+.course-card-content h3 {
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   ACTIVE COURSE META
+========================================================= */
+
+.course-card-active .course-pill {
+    background: rgba(0, 0, 0, 0.16);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .courses-container {
+        width: calc(100% - 50px);
+    }
+
+
+    .courses-grid {
+        gap: 20px;
+    }
+
+
+    .course-card {
+        height: 520px;
+    }
+
+
+    .course-card-top {
+        top: 24px;
+
+        left: 22px;
+        right: 18px;
+    }
+
+
+    .course-card-content {
+        left: 22px;
+
+        right: 20px;
+
+        bottom: 25px;
+    }
+
+
+    .course-card-content h3 {
+        font-size: 37px;
+
+        line-height: 37px;
+    }
+
+
+    .course-location {
+        width: 238px;
+
+        height: 39px;
+
+        font-size: 12px;
+    }
+
+
+    .course-short-description {
+        font-size: 13px;
+    }
+
+
+    .course-long-description {
+        font-size: 13px;
+
+        line-height: 1.45;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .courses-section {
+        padding: 48px 0 50px;
+    }
+
+
+    .courses-container {
+        width: calc(100% - 42px);
+
+        margin: 0 auto;
+    }
+
+
+    /* -----------------------------------------------------
+       Heading
+    ----------------------------------------------------- */
+
+    .courses-heading {
+        margin-bottom: 28px;
+    }
+
+
+    .courses-eyebrow {
+        font-size: 12px;
+
+        gap: 9px;
+    }
+
+
+    .courses-eyebrow-dot {
+        width: 10px;
+        height: 10px;
+
+        flex-basis: 10px;
+    }
+
+
+    .courses-heading h2 {
+        font-size: 34px;
+
+        letter-spacing: -0.5px;
+    }
+
+
+    /* -----------------------------------------------------
+       Grid
+    ----------------------------------------------------- */
+
+    .courses-grid {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+
+    /* -----------------------------------------------------
+       Card
+    ----------------------------------------------------- */
+
+    .course-card {
+        width: 100%;
+
+        height: 550px;
+
+        border-radius: 16px;
+    }
+
+
+    /* -----------------------------------------------------
+       Top
+    ----------------------------------------------------- */
+
+    .course-card-top {
+        top: 20px;
+
+        left: 18px;
+        right: 16px;
+
+        gap: 9px;
+    }
+
+
+    .course-icon {
+        width: 36px;
+        height: 36px;
+
+        flex-basis: 36px;
+
+        font-size: 20px;
+    }
+
+
+    .course-type-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    .course-location {
+        width: 238px;
+
+        height: 36px;
+
+        padding: 0 9px;
+
+        font-size: 11px;
+
+        gap: 7px;
+    }
+
+
+    .course-info {
+        width: 16px;
+        height: 16px;
+
+        flex-basis: 16px;
+
+        font-size: 9px;
+    }
+
+
+    /* -----------------------------------------------------
+       Content
+    ----------------------------------------------------- */
+
+    .course-card-content {
+        left: 20px;
+
+        right: 18px;
+
+        bottom: 23px;
+    }
+
+
+    .course-card-content h3 {
+        font-size: 39px;
+
+        line-height: 39px;
+
+        margin-bottom: 9px;
+    }
+
+
+    .course-short-description {
+        max-width: 100%;
+
+        margin-bottom: 15px;
+
+        font-size: 13px;
+
+        line-height: 1.5;
+    }
+
+
+    .course-long-description {
+        max-width: 100%;
+
+        margin-bottom: 15px;
+
+        font-size: 13px;
+
+        line-height: 1.5;
+    }
+
+
+    /* -----------------------------------------------------
+       Meta
+    ----------------------------------------------------- */
+
+    .course-meta {
+        gap: 6px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .course-pill {
+        min-height: 26px;
+
+        padding: 0 9px;
+
+        font-size: 10px;
+
+        gap: 5px;
+    }
+
+
+    .pill-icon {
+        width: 13px;
+        height: 13px;
+
+        flex-basis: 13px;
+    }
+
+
+    /* -----------------------------------------------------
+       Explore
+    ----------------------------------------------------- */
+
+    .course-explore {
+        min-height: 37px;
+
+        padding: 0 13px;
+
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .courses-container {
+        width: calc(100% - 32px);
+    }
+
+
+    .course-card {
+        height: 520px;
+    }
+
+
+    .course-card-top {
+        left: 16px;
+
+        right: 14px;
+    }
+
+
+    .course-card-content {
+        left: 18px;
+
+        right: 16px;
+
+        bottom: 20px;
+    }
+
+
+    .course-card-content h3 {
+        font-size: 36px;
+
+        line-height: 36px;
+    }
+
+
+    .course-location {
+        width: 220px;
+
+        font-size: 10px;
+    }
+
+
+    .course-short-description {
+        font-size: 12px;
+    }
+
+
+    .course-long-description {
+        font-size: 12px;
+
+        line-height: 1.45;
+    }
+}
