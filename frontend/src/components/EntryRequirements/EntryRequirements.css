@@ -238,7 +238,7 @@
 
 .requirement-item h3 {
     margin: 0 0 20px;
-
+    text-transform: uppercase;
     color: #2f70b7;
 
     font-size: 20px;
@@ -259,7 +259,21 @@
 
     line-height: 1.55;
 }
+.guidance-content > p {
+    margin-left: 0;
+    padding-left: 0;
+}
 
+.guidance-content ul {
+    margin: 16px 0 18px;
+    padding-left: 25px;
+}
+
+.guidance-content ul + p {
+    margin-top: 16px;
+    margin-left: 0;
+    padding-left: 0;
+}
 
 /* =========================================================
    RIGHT COLUMN

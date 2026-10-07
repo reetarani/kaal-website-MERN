@@ -4,11 +4,8 @@
 
 .kaal-action-section {
     width: 100%;
-
     padding: 80px 20px 100px;
-
     background: #ffffff;
-
     box-sizing: border-box;
 }
 
@@ -19,11 +16,8 @@
 
 .kaal-action-container {
     width: 100%;
-
     max-width: 1132px;
-
     margin: 0 auto;
-
     box-sizing: border-box;
 }
 
@@ -34,7 +28,6 @@
 
 .kaal-action-header {
     width: 100%;
-
     margin-bottom: 30px;
 }
 
@@ -45,25 +38,17 @@
 
 .kaal-action-label {
     display: flex;
-
     align-items: center;
-
     gap: 5px;
-
     margin-bottom: 10px;
 
     color: #263b58;
 
     font-family: "Source Sans 3", sans-serif;
-
     font-size: 11px;
-
     font-weight: 800;
-
     line-height: 1;
-
     letter-spacing: 0.3px;
-
     text-transform: uppercase;
 }
 
@@ -74,11 +59,8 @@
 
 .kaal-action-label-icon {
     color: #168bd1;
-
     font-size: 12px;
-
     font-weight: 900;
-
     line-height: 1;
 }
 
@@ -93,13 +75,9 @@
     color: #10182d;
 
     font-family: "Source Sans 3", sans-serif;
-
     font-size: 54px;
-
     font-weight: 800;
-
     line-height: 1;
-
     letter-spacing: -1.7px;
 }
 
@@ -114,11 +92,8 @@
     color: #4e5d70;
 
     font-family: "Source Sans 3", sans-serif;
-
     font-size: 14px;
-
     font-weight: 400;
-
     line-height: 1.45;
 }
 
@@ -128,12 +103,10 @@
 ========================================================= */
 
 .kaal-action-filters {
-    width: 100%;
-
+    width: fit-content;
     height: 44px;
 
     display: flex;
-
     align-items: stretch;
 
     background: #ffffff;
@@ -141,7 +114,6 @@
     border: 1px solid #cfd8e3;
 
     box-sizing: border-box;
-
     overflow: hidden;
 }
 
@@ -153,30 +125,22 @@
 .kaal-action-filters button {
     height: 100%;
 
-    min-width: 92px;
-
-    padding: 0 18px;
+    padding: 0;
 
     border: none;
-
     border-right: 1px solid #d7dfe8;
 
     outline: none;
 
     background: #ffffff;
-
     color: #4e5d70;
 
     font-family: "Source Sans 3", sans-serif;
-
     font-size: 9px;
-
     font-weight: 800;
-
     line-height: 1;
 
     cursor: pointer;
-
     white-space: nowrap;
 
     box-sizing: border-box;
@@ -187,21 +151,56 @@
 }
 
 
+/* =========================================================
+   EXACT FILTER WIDTHS
+========================================================= */
+
+.kaal-action-filters button:nth-child(1) {
+    width: 76px;
+}
+
+.kaal-action-filters button:nth-child(2) {
+    width: 135px;
+}
+
+.kaal-action-filters button:nth-child(3) {
+    width: 136px;
+}
+
+.kaal-action-filters button:nth-child(4) {
+    width: 113px;
+}
+
+.kaal-action-filters button:nth-child(5) {
+    width: 136px;
+}
+
+
+/* =========================================================
+   LAST BUTTON
+========================================================= */
+
 .kaal-action-filters button:last-child {
     border-right: none;
 }
 
 
+/* =========================================================
+   HOVER
+========================================================= */
+
 .kaal-action-filters button:hover {
     background: #f2f6fa;
-
     color: #168bd1;
 }
 
 
+/* =========================================================
+   ACTIVE
+========================================================= */
+
 .kaal-action-filters button.active {
     background: #278fd0;
-
     color: #ffffff;
 }
 
@@ -249,10 +248,16 @@
         minmax(0, 1fr)
         300px;
 
+    /*
+        Slightly increased image height
+        from 220 / 80 / 180
+        to 235 / 90 / 195
+    */
+
     grid-template-rows:
-        220px
-        80px
-        180px;
+        235px
+        90px
+        195px;
 }
 
 
@@ -264,7 +269,6 @@
     position: relative;
 
     width: 100%;
-
     height: 100%;
 
     overflow: hidden;
@@ -281,13 +285,11 @@
 
 .kaal-action-item > img {
     width: 100%;
-
     height: 100%;
 
     display: block;
 
     object-fit: cover;
-
     object-position: center;
 
     transition: transform 0.4s ease;
@@ -305,7 +307,6 @@
 
 .kaal-action-item.large {
     grid-column: 1 / 3;
-
     grid-row: 1 / 3;
 }
 
@@ -316,7 +317,6 @@
 
 .kaal-action-item.students {
     grid-column: 3;
-
     grid-row: 1;
 }
 
@@ -327,7 +327,6 @@
 
 .kaal-action-item.campus {
     grid-column: 3;
-
     grid-row: 2 / 4;
 }
 
@@ -338,7 +337,6 @@
 
 .kaal-action-item.equipment {
     grid-column: 1;
-
     grid-row: 3;
 }
 
@@ -349,7 +347,6 @@
 
 .kaal-action-item.campus-labs {
     grid-column: 2;
-
     grid-row: 3;
 }
 
@@ -382,11 +379,9 @@
 
 .kaal-action-item.filtered {
     grid-column: auto;
-
     grid-row: auto;
 
     width: 100%;
-
     height: 100%;
 }
 
@@ -399,11 +394,9 @@
     position: absolute;
 
     left: 12px;
-
     bottom: 11px;
 
     display: flex;
-
     align-items: center;
 
     gap: 5px;
@@ -411,11 +404,8 @@
     color: #ffffff;
 
     font-family: "Source Sans 3", sans-serif;
-
     font-size: 8px;
-
     font-weight: 800;
-
     line-height: 1;
 
     text-transform: uppercase;
@@ -433,7 +423,6 @@
 
 .kaal-action-logo {
     width: 16px !important;
-
     height: 16px !important;
 
     display: block;
@@ -441,11 +430,9 @@
     flex: 0 0 16px;
 
     margin: 0;
-
     padding: 0;
 
     object-fit: contain;
-
     object-position: center;
 
     transform: none !important;
@@ -469,6 +456,36 @@
 
 
     /* =============================================
+       FILTER
+    ============================================= */
+
+    .kaal-action-filters {
+        height: 42px;
+    }
+
+
+    .kaal-action-filters button:nth-child(1) {
+        width: 72px;
+    }
+
+    .kaal-action-filters button:nth-child(2) {
+        width: 125px;
+    }
+
+    .kaal-action-filters button:nth-child(3) {
+        width: 126px;
+    }
+
+    .kaal-action-filters button:nth-child(4) {
+        width: 105px;
+    }
+
+    .kaal-action-filters button:nth-child(5) {
+        width: 126px;
+    }
+
+
+    /* =============================================
        ALL
     ============================================= */
 
@@ -480,9 +497,9 @@
             270px;
 
         grid-template-rows:
-            190px
-            65px
-            150px;
+            200px
+            75px
+            165px;
 
         gap: 12px;
     }
@@ -519,7 +536,7 @@
 
         padding: 35px 15px 45px;
 
-        background: #f4f7fa;
+        background: #ffffff;
     }
 
 
@@ -529,7 +546,6 @@
 
     .kaal-action-container {
         width: 100%;
-
         max-width: none;
     }
 
@@ -549,7 +565,6 @@
         margin-bottom: 9px;
 
         font-size: 7px;
-
         letter-spacing: 0.2px;
     }
 
@@ -728,11 +743,9 @@
     .kaal-action-item.filtered {
 
         grid-column: auto;
-
         grid-row: auto;
 
         width: 100%;
-
         height: 100%;
     }
 
@@ -744,7 +757,6 @@
     .kaal-action-image-label {
 
         left: 6px;
-
         bottom: 6px;
 
         gap: 3px;
@@ -760,7 +772,6 @@
     .kaal-action-logo {
 
         width: 11px !important;
-
         height: 11px !important;
 
         flex: 0 0 11px;
@@ -778,7 +789,6 @@
 
     .kaal-action-section {
         padding-left: 10px;
-
         padding-right: 10px;
     }
 
@@ -815,9 +825,165 @@
     .kaal-action-logo {
 
         width: 10px !important;
-
         height: 10px !important;
 
         flex-basis: 10px;
+    }
+}
+/* =========================================================
+   KAAL IN ACTION - FILTER BUTTONS
+   EXACT SPACING
+========================================================= */
+
+.kaal-action-container .kaal-action-filters {
+    width: max-content !important;
+    height: 42px !important;
+
+    display: flex !important;
+    align-items: stretch !important;
+
+    gap: 10px !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    overflow: visible !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   INDIVIDUAL BUTTON
+========================================================= */
+
+.kaal-action-container
+.kaal-action-filters
+button {
+    height: 42px !important;
+
+    min-width: 0 !important;
+
+    padding: 0 26px !important;
+
+    flex: 0 0 auto !important;
+
+    border: 1px solid #cfd8e3 !important;
+
+    background: #ffffff !important;
+
+    color: #4e5d70 !important;
+
+    font-family: "Source Sans 3", sans-serif !important;
+
+    font-size: 12px !important;
+    font-weight: 800 !important;
+
+    line-height: 1 !important;
+
+    box-sizing: border-box !important;
+
+    white-space: nowrap !important;
+
+    cursor: pointer !important;
+}
+
+
+/* =========================================================
+   BUTTON WIDTHS
+========================================================= */
+
+.kaal-action-container
+.kaal-action-filters
+button:nth-child(1) {
+    width: 76px !important;
+}
+
+.kaal-action-container
+.kaal-action-filters
+button:nth-child(2) {
+    width: 135px !important;
+}
+
+.kaal-action-container
+.kaal-action-filters
+button:nth-child(3) {
+    width: 136px !important;
+}
+
+.kaal-action-container
+.kaal-action-filters
+button:nth-child(4) {
+    width: 113px !important;
+}
+
+.kaal-action-container
+.kaal-action-filters
+button:nth-child(5) {
+    width: 136px !important;
+}
+
+
+/* =========================================================
+   ACTIVE BUTTON
+========================================================= */
+
+.kaal-action-container
+.kaal-action-filters
+button.active {
+    background: #278fd0 !important;
+    border-color: #278fd0 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.kaal-action-container
+.kaal-action-filters
+button:hover {
+    background: #f2f6fa !important;
+    color: #168bd1 !important;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .kaal-action-container
+    .kaal-action-filters {
+        width: 100% !important;
+
+        height: 27px !important;
+
+        gap: 5px !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        border: none !important;
+    }
+
+
+    .kaal-action-container
+    .kaal-action-filters
+    button {
+        width: auto !important;
+
+        height: 27px !important;
+
+        min-width: auto !important;
+
+        padding: 0 10px !important;
+
+        font-size: 6.5px !important;
+
+        flex: 0 0 auto !important;
     }
 }

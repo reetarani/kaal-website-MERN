@@ -38,7 +38,7 @@ const galleryItems = [
         layout: "campus-labs",
     },
     {
-        id: 5,
+        id: 6,
         category: "INTERNSHIP",
         image: "/images/kaal-action/internship-1.png",
         alt: "KAAL internship",

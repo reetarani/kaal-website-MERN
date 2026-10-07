@@ -53,7 +53,6 @@ function CourseInfo() {
     const tabsOriginalTopRef = useRef(0);
     const lastScrollYRef = useRef(0);
 
-
     // =========================================================
     // GET ORIGINAL TABS POSITION
     // =========================================================
@@ -83,7 +82,6 @@ function CourseInfo() {
             );
         };
     }, []);
-
 
     // =========================================================
     // TAB CLICK
@@ -119,7 +117,6 @@ function CourseInfo() {
         });
     };
 
-
     // =========================================================
     // STICKY TABS + SHOW / HIDE ON SCROLL
     // =========================================================
@@ -137,23 +134,73 @@ function CourseInfo() {
                 tabsOriginalTopRef.current -
                 headerHeight;
 
-            // -------------------------------------------------
-            // MAKE TABS STICKY
-            // -------------------------------------------------
+            // =================================================
+            // FIND STUDENT LIFE SECTION
+            // This is the END of the course tab navigation.
+            // =================================================
+
+            const studentLifeSection =
+                document.getElementById("student-life");
+
+            let courseTabsEndPosition = Infinity;
+
+            if (studentLifeSection) {
+                const studentLifeRect =
+                    studentLifeSection.getBoundingClientRect();
+
+                courseTabsEndPosition =
+                    studentLifeRect.bottom +
+                    window.scrollY;
+            }
+
+            // =================================================
+            // BEFORE COURSE TABS
+            // =================================================
+
+            if (
+                currentScrollY < tabsStartPosition
+            ) {
+                setTabsSticky(false);
+                setTabsVisible(true);
+
+                lastScrollYRef.current =
+                    currentScrollY;
+
+                return;
+            }
+
+            // =================================================
+            // AFTER STUDENT LIFE
+            // =================================================
 
             if (
                 currentScrollY >=
-                tabsStartPosition
+                courseTabsEndPosition
             ) {
-                setTabsSticky(true);
-            } else {
+                // Stop sticky navigation
                 setTabsSticky(false);
-                setTabsVisible(true);
+
+                // Hide the tabs completely
+                setTabsVisible(false);
+
+                // Remove active tab
+                setActiveTab(null);
+
+                lastScrollYRef.current =
+                    currentScrollY;
+
+                return;
             }
 
-            // -------------------------------------------------
+            // =================================================
+            // COURSE CONTENT AREA
+            // =================================================
+
+            setTabsSticky(true);
+
+            // =================================================
             // ALWAYS SHOW NEAR TOP
-            // -------------------------------------------------
+            // =================================================
 
             if (currentScrollY <= 100) {
                 setTabsVisible(true);
@@ -164,10 +211,10 @@ function CourseInfo() {
                 return;
             }
 
-            // -------------------------------------------------
+            // =================================================
             // SCROLL DOWN = HIDE
             // SCROLL UP = SHOW
-            // -------------------------------------------------
+            // =================================================
 
             if (
                 currentScrollY >
@@ -203,19 +250,51 @@ function CourseInfo() {
         };
     }, []);
 
-
     // =========================================================
     // ACTIVE TAB BASED ON CURRENT SECTION
     // =========================================================
 
     useEffect(() => {
         const handleActiveSection = () => {
+            const studentLifeSection =
+                document.getElementById("student-life");
+
+            // -----------------------------------------------
+            // If Student Life exists and we are below it,
+            // no tab should be active.
+            // -----------------------------------------------
+
+            if (studentLifeSection) {
+                const studentLifeBottom =
+                    studentLifeSection.getBoundingClientRect()
+                        .bottom +
+                    window.scrollY;
+
+                if (
+                    window.scrollY >=
+                    studentLifeBottom
+                ) {
+                    setActiveTab(null);
+                    return;
+                }
+            }
+
             const scrollPosition =
                 window.scrollY + 180;
 
-            let currentTab = "overview";
+            let currentTab = null;
 
-            tabs.forEach((tab) => {
+            // -----------------------------------------------
+            // Only course sections before / including
+            // Student Life participate in active state.
+            // -----------------------------------------------
+
+            const activeTabs = tabs.filter(
+                (tab) =>
+                    tab.id !== "apply"
+            );
+
+            activeTabs.forEach((tab) => {
                 const section =
                     document.getElementById(
                         tab.target
@@ -230,6 +309,15 @@ function CourseInfo() {
                     currentTab = tab.id;
                 }
             });
+
+            // -----------------------------------------------
+            // If we haven't reached any section yet,
+            // default to overview.
+            // -----------------------------------------------
+
+            if (currentTab === null) {
+                currentTab = "overview";
+            }
 
             setActiveTab(currentTab);
         };
@@ -252,7 +340,6 @@ function CourseInfo() {
         };
     }, []);
 
-
     // =========================================================
     // JSX
     // =========================================================
@@ -273,7 +360,9 @@ function CourseInfo() {
                 <div className="course-info-block schedule-block">
 
                     <div className="course-info-label">
-                        <span>COURSE SCHEDULE</span>
+                        <span>
+                            COURSE SCHEDULE
+                        </span>
                     </div>
 
                     <div className="schedule-items">
@@ -297,7 +386,6 @@ function CourseInfo() {
 
                         </div>
 
-
                         {/* 2 */}
                         <div className="schedule-item">
 
@@ -317,7 +405,6 @@ function CourseInfo() {
 
                         </div>
 
-
                         {/* 3 */}
                         <div className="schedule-item">
 
@@ -336,7 +423,6 @@ function CourseInfo() {
                             </div>
 
                         </div>
-
 
                         {/* 4 */}
                         <div className="schedule-item">
@@ -361,7 +447,6 @@ function CourseInfo() {
 
                 </div>
 
-
                 {/* =============================================
                     ELIGIBILITY
                 ============================================= */}
@@ -369,6 +454,7 @@ function CourseInfo() {
                 <div className="course-info-block eligibility-block">
 
                     <div className="course-info-label">
+
                         <span className="eligibility-icon">
                             <span className="graduate-svg"></span>
                         </span>
@@ -376,11 +462,13 @@ function CourseInfo() {
                         <span>
                             ELIGIBILITY
                         </span>
+
                     </div>
 
                     <div className="eligibility-content">
 
                         <div>
+
                             <h3>
                                 Grade 12 or equivalent
                             </h3>
@@ -388,12 +476,12 @@ function CourseInfo() {
                             <p>
                                 Basics of English, Maths &amp; Science
                             </p>
+
                         </div>
 
                     </div>
 
                 </div>
-
 
                 {/* =============================================
                     AVAILABLE AT
@@ -416,7 +504,6 @@ function CourseInfo() {
                     </p>
 
                 </div>
-
 
                 {/* =============================================
                     DURATION
@@ -441,7 +528,6 @@ function CourseInfo() {
                 </div>
 
             </div>
-
 
             {/* =================================================
                 COURSE TABS

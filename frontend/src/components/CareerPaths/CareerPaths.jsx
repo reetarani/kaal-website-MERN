@@ -65,7 +65,7 @@ const featureCards = [
 function CareerPaths() {
     return (
         <section
-            id="career-paths"
+            id="student-life"
             className="career-paths-section"
         >
             <div className="career-paths-container">

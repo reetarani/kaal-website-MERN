@@ -8,6 +8,7 @@ import EntryRequirements from "../../components/EntryRequirements/EntryRequireme
 import Certification from "../../components/Certification/Certification";
 import CareerPaths from "../../components/CareerPaths/CareerPaths";
 import KaalInAction from "../../components/KaalInAction/KaalInAction";
+import FAQ from "../../components/FAQ/FAQ";
 
 
 import "./CourseDetails.css";
@@ -34,6 +35,8 @@ function CourseDetails() {
             <CareerPaths />
 
             <KaalInAction />
+
+            <FAQ />
 
             <Footer />
 
