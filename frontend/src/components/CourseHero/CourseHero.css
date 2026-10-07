@@ -19,7 +19,7 @@
    BACKGROUND IMAGE
 ========================================================= */
 
-.course-hero-background {
+.course-hero .course-hero-background {
     position: absolute;
 
     inset: 0;
@@ -31,7 +31,7 @@
 }
 
 
-.course-hero-background img {
+.course-hero .course-hero-background img {
     width: 100%;
     height: 100%;
 
@@ -46,7 +46,7 @@
    DARK OVERLAY
 ========================================================= */
 
-.course-hero-overlay {
+.course-hero .course-hero-overlay {
     position: absolute;
 
     inset: 0;
@@ -70,7 +70,7 @@
    CONTENT
 ========================================================= */
 
-.course-hero-container {
+.course-hero .course-hero-container {
     position: relative;
 
     z-index: 2;
@@ -97,7 +97,7 @@
    LOCATION BADGE
 ========================================================= */
 
-.course-location {
+.course-hero .course-location {
     height: 30px;
 
     padding: 0 12px;
@@ -107,7 +107,7 @@
 
     gap: 7px;
 
-    background: rgba(16, 25, 36, 0.85);
+    background: rgba(16, 25, 36, 0.85) !important;
 
     border: 1px solid rgba(255, 255, 255, 0.25);
 
@@ -124,7 +124,7 @@
 }
 
 
-.course-location span {
+.course-hero .course-location .course-hero span {
     width: 7px;
     height: 7px;
 
@@ -143,7 +143,7 @@
    TITLE
 ========================================================= */
 
-.course-hero h1 {
+.course-hero .course-hero h1 {
     margin: 22px 0 18px;
 
     color: #ffffff;
@@ -166,7 +166,7 @@
    SUBTITLE
 ========================================================= */
 
-.course-hero h2 {
+.course-hero .course-hero h2 {
     margin: 0 0 12px;
 
     color: #ffffff;
@@ -187,7 +187,7 @@
    DESCRIPTION
 ========================================================= */
 
-.course-hero p {
+.course-hero .course-hero p {
     max-width: 620px;
 
     margin: 0;
@@ -208,7 +208,7 @@
    BUTTONS
 ========================================================= */
 
-.course-hero-actions {
+.course-hero .course-hero-actions {
     margin-top: 32px;
 
     display: flex;
@@ -218,8 +218,8 @@
 }
 
 
-.course-apply-btn,
-.course-curriculum-btn {
+.course-hero.course-apply-btn,
+.course-hero .course-curriculum-btn {
     height: 44px;
 
     padding: 0 20px;
@@ -248,21 +248,21 @@
 }
 
 
-.course-apply-btn {
+.course-hero .course-apply-btn {
     background: #5cff50;
 
     color: #101a18;
 }
 
 
-.course-apply-btn:hover {
+.course-hero .course-apply-btn:hover {
     background: #72ff68;
 
     transform: translateY(-2px);
 }
 
 
-.course-curriculum-btn {
+.course-hero .course-curriculum-btn {
     background: rgba(17, 24, 39, 0.9);
 
     border: 1px solid rgba(255, 255, 255, 0.3);
@@ -271,15 +271,15 @@
 }
 
 
-.course-curriculum-btn:hover {
+.course-hero .course-curriculum-btn:hover {
     background: #172033;
 
     transform: translateY(-2px);
 }
 
 
-.course-apply-btn span,
-.course-curriculum-btn span {
+.course-hero .course-apply-btn span,
+.course-hero .course-curriculum-btn span {
     font-size: 14px;
 }
 
@@ -290,12 +290,12 @@
 
 @media (min-width: 1600px) {
 
-    .course-hero {
+   .course-hero .course-hero {
         min-height: 700px;
     }
 
 
-    .course-hero-container {
+    .course-hero .course-hero-container {
         max-width: 1450px;
     }
 }
@@ -314,12 +314,12 @@
     }
 
 
-    .course-hero-container {
+    .course-hero .course-hero-container {
         width: calc(100% - 50px);
     }
 
 
-    .course-hero h1 {
+    .course-hero .course-hero h1 {
         font-size: 60px;
     }
 }
@@ -338,12 +338,12 @@
     }
 
 
-    .course-hero-background img {
+    .course-hero .course-hero-background img {
         object-position: center center;
     }
 
 
-    .course-hero-overlay {
+    .course-hero .course-hero-overlay {
         background:
             linear-gradient(
                 90deg,
@@ -353,14 +353,14 @@
     }
 
 
-    .course-hero-container {
+    .course-hero .course-hero-container {
         width: calc(100% - 30px);
 
         justify-content: center;
     }
 
 
-    .course-location {
+    .course-hero .course-location {
         height: 25px;
 
         padding: 0 10px;
@@ -369,7 +369,7 @@
     }
 
 
-    .course-hero h1 {
+    .course-hero .course-hero h1 {
         margin: 18px 0 16px;
 
         font-size: 44px;
@@ -380,7 +380,7 @@
     }
 
 
-    .course-hero h2 {
+    .course-hero .course-hero h2 {
         max-width: 310px;
 
         margin-bottom: 10px;
@@ -391,7 +391,7 @@
     }
 
 
-    .course-hero p {
+    .course-hero .course-hero p {
         max-width: 310px;
 
         font-size: 10px;
@@ -400,15 +400,15 @@
     }
 
 
-    .course-hero-actions {
+    .course-hero .course-hero-actions {
         margin-top: 24px;
 
         gap: 8px;
     }
 
 
-    .course-apply-btn,
-    .course-curriculum-btn {
+    .course-hero .course-apply-btn,
+    .course-hero .course-curriculum-btn {
         height: 40px;
 
         padding: 0 14px;
@@ -429,12 +429,12 @@
     }
 
 
-    .course-hero h1 {
+    .course-hero .course-hero h1 {
         font-size: 39px;
     }
 
 
-    .course-hero-actions {
+    .course-hero .course-hero-actions {
         flex-wrap: wrap;
     }
 }

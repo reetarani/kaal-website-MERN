@@ -173,13 +173,12 @@ const requirementsData = {
                             type: "bullets",
                             items: [
                                 {
-                                    text:
-                                        "IELTS (Academic Test): Minimum overall band score of 6 or higher.",
+                                    boldText: "IELTS (Academic Test):",
+                                    text: " Minimum overall band score of 6 or higher.",
                                 },
-
                                 {
-                                    text:
-                                        "TOEFL: Score of 550 or higher (paper-based test) or 60 or higher (internet-based test).",
+                                    boldText: "TOEFL:",
+                                    text: " Score of 550 or higher (paper-based test) or 60 or higher (internet-based test).",
                                 },
                             ],
                         },
@@ -320,6 +319,11 @@ function GuidanceContent({ content }) {
                                         <li
                                             key={`bullet-${blockIndex}-${bulletIndex}`}
                                         >
+                                            {bullet.boldText && (
+                                                <strong>
+                                                    {bullet.boldText}
+                                                </strong>
+                                            )}
 
                                             <span>
                                                 {bullet.text}
@@ -333,12 +337,9 @@ function GuidanceContent({ content }) {
                                                             : ""
                                                     }
                                                 >
-                                                    {
-                                                        bullet.suffix
-                                                    }
+                                                    {bullet.suffix}
                                                 </span>
                                             )}
-
                                         </li>
                                     )
                                 )}

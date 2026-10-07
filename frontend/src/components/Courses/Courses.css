@@ -193,58 +193,51 @@
 
 
 /* =========================================================
-   ACTIVE BLUE OVERLAY
-   PRO AUDIO
+   PRO AUDIO — BLUE
 ========================================================= */
 
-.course-audio.course-card-active
-.course-card-overlay {
+.course-audio.course-card-active .course-card-overlay {
     background:
         linear-gradient(
             to bottom,
-            rgba(13, 65, 210, 0.94) 0%,
-            rgba(18, 58, 190, 0.91) 35%,
-            rgba(9, 36, 112, 0.94) 70%,
-            rgba(4, 18, 58, 0.98) 100%
+            rgba(13, 65, 210, 0.35) 0%,
+            rgba(18, 58, 190, 0.38) 35%,
+            rgba(9, 36, 112, 0.65) 70%,
+            rgba(4, 18, 58, 0.94) 100%
         );
 }
 
 
 /* =========================================================
-   ACTIVE PINK OVERLAY
-   PRO LIGHT
+   PRO LIGHT — PINK
 ========================================================= */
 
-.course-light.course-card-active
-.course-card-overlay {
+.course-light.course-card-active .course-card-overlay {
     background:
         linear-gradient(
             to bottom,
-            rgba(197, 55, 124, 0.94) 0%,
-            rgba(160, 37, 91, 0.91) 35%,
-            rgba(69, 15, 47, 0.95) 70%,
-            rgba(15, 7, 13, 0.99) 100%
+            rgba(197, 55, 124, 0.35) 0%,
+            rgba(160, 37, 91, 0.38) 35%,
+            rgba(69, 15, 47, 0.65) 70%,
+            rgba(15, 7, 13, 0.94) 100%
         );
 }
 
 
 /* =========================================================
-   ACTIVE PURPLE OVERLAY
-   PRO VISUAL
+   PRO VISUAL — PURPLE
 ========================================================= */
 
-.course-visual.course-card-active
-.course-card-overlay {
+.course-visual.course-card-active .course-card-overlay {
     background:
         linear-gradient(
             to bottom,
-            rgba(201, 67, 215, 0.94) 0%,
-            rgba(156, 49, 177, 0.91) 35%,
-            rgba(75, 24, 91, 0.95) 70%,
-            rgba(19, 7, 24, 0.99) 100%
+            rgba(201, 67, 215, 0.35) 0%,
+            rgba(156, 49, 177, 0.38) 35%,
+            rgba(75, 24, 91, 0.65) 70%,
+            rgba(19, 7, 24, 0.94) 100%
         );
 }
-
 
 /* =========================================================
    TOP AREA
@@ -347,7 +340,7 @@
             90deg,
             #0F9223 0%,
             #05A849 100%
-        );
+        ) !important;
 
     color: #ffffff;
 
@@ -509,92 +502,74 @@
    COURSE PILLS
 ========================================================= */
 
-.course-pill {
-    min-height: 28px;
+/* =========================================================
+   COURSE META PILLS — EXACT UI
+========================================================= */
 
-    padding: 0 11px;
+.courses-section .course-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 18px;
+}
+
+.courses-section .course-pill {
+    height: 34px;
+    min-height: 34px;
+
+    padding: 0 13px;
 
     display: inline-flex;
-
     align-items: center;
+    justify-content: center;
 
-    gap: 6px;
+    gap: 7px;
 
-    color: #3B82F6;
-
-    background:
-        rgba(
-            0,
-            0,
-            0,
-            0.20
-        );
+    background: rgba(0, 0, 0, 0.18);
 
     border: 1px solid currentColor;
-
     border-radius: 20px;
 
     font-family: "Source Sans 3", sans-serif;
-
-    font-size: 11px;
-
+    font-size: 13px;
     font-weight: 600;
 
     line-height: 1;
-
     white-space: nowrap;
 
     box-sizing: border-box;
 }
 
+.pill-text{color: #ffffff;}
 
-/* =========================================================
-   PRO AUDIO PILL
-========================================================= */
-
-.course-audio .course-pill {
+/* PRO AUDIO */
+.courses-section .course-audio .course-pill {
     color: #3B82F6;
-
     border-color: #3B82F6;
 }
 
 
-/* =========================================================
-   PRO LIGHT PILL
-========================================================= */
-
-.course-light .course-pill {
+/* PRO LIGHT */
+.courses-section .course-light .course-pill {
     color: #EC4899;
-
     border-color: #EC4899;
 }
 
 
-/* =========================================================
-   PRO VISUAL PILL
-========================================================= */
-
-.course-visual .course-pill {
+/* PRO VISUAL */
+.courses-section .course-visual .course-pill {
     color: #8B5CF6;
-
     border-color: #8B5CF6;
 }
 
 
-/* =========================================================
-   SVG PILL ICON
-   BOTH CLOCK + GRADUATION CAP
+/* ICON */
+.courses-section .pill-icon {
+    width: 15px;
+    height: 15px;
 
-   The SVG becomes the same color as:
-   - text
-   - border
-========================================================= */
-
-.pill-icon {
-    width: 14px;
-    height: 14px;
-
-    flex: 0 0 14px;
+    flex: 0 0 15px;
 
     display: inline-block;
 
@@ -608,10 +583,7 @@
 
     -webkit-mask-size: contain;
     mask-size: contain;
-
-    vertical-align: middle;
 }
-
 
 /* =========================================================
    CLOCK SVG
@@ -763,15 +735,6 @@
     }
 
 
-    .course-location {
-        width: 238px;
-
-        height: 39px;
-
-        font-size: 12px;
-    }
-
-
     .course-short-description {
         font-size: 13px;
     }
@@ -887,19 +850,6 @@
     .course-type-icon {
         width: 20px;
         height: 20px;
-    }
-
-
-    .course-location {
-        width: 238px;
-
-        height: 36px;
-
-        padding: 0 9px;
-
-        font-size: 11px;
-
-        gap: 7px;
     }
 
 
@@ -1038,14 +988,6 @@
 
         line-height: 36px;
     }
-
-
-    .course-location {
-        width: 220px;
-
-        font-size: 10px;
-    }
-
 
     .course-short-description {
         font-size: 12px;

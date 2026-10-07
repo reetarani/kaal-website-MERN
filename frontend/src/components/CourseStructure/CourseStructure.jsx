@@ -24,7 +24,7 @@ const trimesterData = [
     {
         id: 3,
         label: "3RD TRIMESTER • ADVANCED TRAINING • 3 MONTHS",
-        title: "TRAIN HANDS-ON WITH FLAGSHIP ANALOG AND DIGITAL CONSOLES.",
+        title: "Hands On Training on analog and digital consoles used in professional live production.",
         description:
             "You will mix live on flagship consoles including DiGiCo, Avid S6L, and Allen & Heath dLive and SQ-7.",
         image: "/images/course-structure-3.jpg",

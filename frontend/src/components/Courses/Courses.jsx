@@ -208,7 +208,9 @@ function Courses() {
                                                 aria-hidden="true"
                                             ></span>
 
-                                            {course.duration}
+                                            <span className="pill-text">
+                                                {course.duration}
+                                            </span>
 
                                         </span>
 
@@ -220,7 +222,9 @@ function Courses() {
                                                 aria-hidden="true"
                                             ></span>
 
-                                            {course.qualification}
+                                            <span className="pill-text">
+                                                {course.qualification}
+                                            </span>
 
                                         </span>
 
