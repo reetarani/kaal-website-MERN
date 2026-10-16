@@ -36,6 +36,17 @@ function Partners() {
 
     return (
         <section className="partners-section">
+
+            {/* =========================
+                HEADING
+            ========================= */}
+            <div className="partners-heading">
+                OUR PARTNERS
+            </div>
+
+            {/* =========================
+                LOGO SLIDER
+            ========================= */}
             <div className="partners-slider">
 
                 <div className="partners-track">
@@ -56,7 +67,6 @@ function Partners() {
                         ))}
 
                     </div>
-
 
                     {/* Duplicate set for seamless loop */}
                     <div
@@ -81,6 +91,7 @@ function Partners() {
                 </div>
 
             </div>
+
         </section>
     );
 }

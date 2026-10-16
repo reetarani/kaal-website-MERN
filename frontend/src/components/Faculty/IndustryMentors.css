@@ -1,0 +1,262 @@
+
+/* ========================================
+   INDUSTRY MENTORS
+======================================== */
+
+.industry-mentors {
+    width: 100%;
+    padding: 65px 40px 75px;
+    background: #0b1427;
+    color: #ffffff;
+    font-family: "Source Sans 3", sans-serif;
+    box-sizing: border-box;
+}
+
+.industry-mentors *,
+.industry-mentors *::before,
+.industry-mentors *::after {
+    box-sizing: border-box;
+}
+
+.industry-mentors-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.industry-mentors-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr);
+    align-items: end;
+    gap: 45px;
+    margin-bottom: 36px;
+}
+
+.industry-mentors-heading {
+    min-width: 0;
+}
+
+.industry-mentors-label {
+    margin: 0 0 22px;
+    color: #70ff63;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 2px;
+}
+
+.industry-mentors-heading h2 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1.4px;
+}
+
+.industry-mentors-intro {
+    max-width: 370px;
+    justify-self: end;
+    margin: 0 0 3px;
+    color: #c3cbd8;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+/* ========================================
+   MENTOR GRID
+======================================== */
+
+.industry-mentors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.industry-mentor-card {
+    min-width: 0;
+    color: #ffffff;
+}
+
+/* ========================================
+   MENTOR IMAGE
+======================================== */
+
+.industry-mentor-image-wrap {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #05070b;
+}
+
+.industry-mentor-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.35s ease;
+}
+
+.industry-mentor-card:hover .industry-mentor-image {
+    transform: scale(1.035);
+}
+
+/* ========================================
+   MENTOR DETAILS
+======================================== */
+
+.industry-mentor-name {
+    margin: 15px 0 5px;
+    color: #ffffff;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.industry-mentor-role {
+    margin: 0 0 5px;
+    color: #aab5c7;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.industry-mentor-company {
+    margin: 0;
+    color: #70ff63;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .industry-mentors {
+        padding: 55px 28px 65px;
+    }
+
+    .industry-mentors-header {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr);
+        gap: 25px;
+    }
+
+    .industry-mentors-heading h2 {
+        font-size: 40px;
+    }
+
+    .industry-mentors-intro {
+        font-size: 16px;
+    }
+
+    .industry-mentors-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 22px;
+    }
+
+    .industry-mentor-name {
+        font-size: 20px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+    .industry-mentors {
+        padding: 45px 16px 55px;
+    }
+
+    /* Header */
+    .industry-mentors-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 27px;
+    }
+
+    .industry-mentors-label {
+        margin-bottom: 16px;
+        font-size: 12px;
+    }
+
+    .industry-mentors-heading h2 {
+        font-size: 36px;
+        line-height: 1.08;
+        letter-spacing: -0.8px;
+    }
+
+    .industry-mentors-intro {
+        max-width: 100%;
+        margin: 0;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    /* One centered card per row */
+    .industry-mentors-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 30px;
+    }
+
+    .industry-mentor-card {
+        width: 100%;
+        max-width: 320px;
+        min-width: 0;
+        margin: 0 auto;
+    }
+
+    /* Centered portrait */
+    .industry-mentor-image-wrap {
+        width: 100%;
+        max-width: none;
+        aspect-ratio: 1 / 1;
+        margin-left: auto;
+        margin-right: auto;
+        overflow: hidden;
+        border-radius: 8px;
+    }
+
+    .industry-mentor-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    /* Mentor details */
+    .industry-mentor-name {
+        margin: 10px 0 5px;
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    .industry-mentor-role {
+        margin-bottom: 5px;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .industry-mentor-company {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}

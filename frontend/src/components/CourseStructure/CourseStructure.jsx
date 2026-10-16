@@ -5,41 +5,74 @@ const trimesterData = [
         id: 1,
         label: "1ST TRIMESTER • FOUNDATION • 3 MONTHS",
         title: "BUILD A CLEAR UNDERSTANDING OF LIVE SOUND FUNDAMENTALS.",
-        description:
-            "Study sound theory, audio systems, signal workflows and event safety—including trussing and rigging. Build a practical understanding of DSPs, crossovers, amplifiers, and audio networking protocols such as Dante, MADI, Optiocal, AVB and AES.",
         image: "/images/course-structure-1.jpg",
         color: "blue",
         position: "left",
+
+        content: {
+
+            bullets: [
+                "Fundamentals of Events",
+                "Power and Safety",
+                "Trussing and rigging",
+                "Mathematics",
+                "Networking",
+                "Equipment Maintenance",
+                "Physics of Sound",
+                "Loudspeakers and Management",
+                "Amplifiers and DSP",
+                "Mixing & Microphones "
+
+            ]
+        }
     },
+
     {
         id: 2,
         label: "2ND TRIMESTER • INDUSTRY INTERNSHIP • 3 MONTHS",
         title: "WORK ON LIVE EVENTS IN REAL ENVIRONMENTS.",
-        description:
-            "Learn how professional audio crews operate on site, manage setups and execute shows under expert supervision.",
         image: "/images/course-structure-2.jpg",
         color: "green",
         position: "right",
+
+        content: {
+            paragraphs: [
+                "Learn how professional audio crews operate on site, manage setups and execute shows under expert supervision."
+            ]
+        }
     },
+
     {
         id: 3,
         label: "3RD TRIMESTER • ADVANCED TRAINING • 3 MONTHS",
-        title: "Hands On Training on analog and digital consoles used in professional live production.",
-        description:
-            "You will mix live on flagship consoles including DiGiCo, Avid S6L, and Allen & Heath dLive and SQ-7.",
+        title: "HANDS ON TRAINING ON ANALOG AND DIGITAL CONSOLES USED IN PROFESSIONAL LIVE PRODUCTION.",
         image: "/images/course-structure-3.jpg",
         color: "purple",
         position: "left",
-    },
+
+        content: {
+
+            bullets: [
+                "Large Format Console Training",
+                "Advance RF Management",
+                "System Tuning & Alignment",
+                "System Design "
+            ]
+        }
+    }
 ];
 
+
 function CourseStructure() {
+
     return (
         <section
             id="course-structure"
             className="course-structure-section"
         >
+
             <div className="course-structure-container">
+
 
                 {/* =========================================
                     SECTION INTRO
@@ -72,10 +105,12 @@ function CourseStructure() {
                 <div className="course-structure-timeline">
 
                     {trimesterData.map((item) => (
+
                         <div
                             className={`course-structure-row ${item.position}`}
                             key={item.id}
                         >
+
 
                             {/* =================================
                                 IMAGE SIDE
@@ -117,22 +152,63 @@ function CourseStructure() {
                                     {item.label}
                                 </div>
 
+
                                 <h3>
                                     {item.title}
                                 </h3>
 
-                                <p>
-                                    {item.description}
-                                </p>
+
+                                {/* =================================
+                                    PARAGRAPHS
+                                ================================= */}
+
+                                {item.content?.paragraphs?.map(
+                                    (paragraph, index) => (
+
+                                        <p
+                                            key={`paragraph-${item.id}-${index}`}
+                                        >
+                                            {paragraph}
+                                        </p>
+
+                                    )
+                                )}
+
+
+                                {/* =================================
+                                    BULLET LIST
+                                ================================= */}
+
+                                {item.content?.bullets?.length > 0 && (
+
+                                    <ul className="course-structure-list">
+
+                                        {item.content.bullets.map(
+                                            (bullet, index) => (
+
+                                                <li
+                                                    key={`bullet-${item.id}-${index}`}
+                                                >
+                                                    {bullet}
+                                                </li>
+
+                                            )
+                                        )}
+
+                                    </ul>
+
+                                )}
 
                             </div>
 
                         </div>
+
                     ))}
 
                 </div>
 
             </div>
+
         </section>
     );
 }

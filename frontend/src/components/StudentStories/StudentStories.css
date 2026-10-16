@@ -1,0 +1,506 @@
+
+/* =========================================
+   STUDENT STORIES SECTION
+========================================= */
+
+.student-stories-section {
+    width: 100%;
+    padding: 50px 24px 65px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.student-stories-container {
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.student-stories-header {
+    margin-bottom: 30px;
+}
+
+.student-stories-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #008d43;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.student-stories-title {
+    margin: 0;
+    color: #10182b;
+    font-family: "Open Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.17;
+    letter-spacing: -1px;
+}
+
+.student-stories-description {
+    margin: 16px 0 0;
+    color: #647086;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   DESKTOP CAROUSEL
+========================================= */
+
+.student-stories-carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.student-stories-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 18px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+}
+
+.student-stories-grid::-webkit-scrollbar {
+    display: none;
+}
+
+/* Three cards visible on desktop */
+
+.student-story-card {
+    display: flex;
+    flex: 0 0 calc((100% - 36px) / 3);
+    flex-direction: column;
+    width: calc((100% - 36px) / 3);
+    min-width: 0;
+    min-height: 414px;
+    padding: 24px 21px 22px;
+    overflow: hidden;
+    color: #ffffff;
+    background: #0d1629;
+    border-radius: 12px;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+/* =========================================
+   STUDENT PROFILE
+========================================= */
+
+.student-story-top {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 95px;
+}
+
+.student-story-profile {
+    min-width: 0;
+    flex: 1;
+}
+
+.student-story-batch {
+    display: block;
+    margin-bottom: 12px;
+    color: #76ff5f;
+    font-family: "Open Sans", sans-serif;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    line-height: 1.5;
+}
+
+.student-story-profile h3 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: 0.4px;
+}
+
+.student-story-role {
+    margin: 20px 0 0;
+    color: #c2c9d5;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 1.2px;
+}
+
+.student-story-image {
+    display: block;
+    flex: 0 0 82px;
+    width: 82px;
+    height: 82px;
+    margin-top: 14px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    background: #080d18;
+}
+
+/* =========================================
+   STATISTIC CARD
+========================================= */
+
+.student-story-statistic {
+    margin-top: 26px;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -3px;
+}
+
+.student-story-statistic > span {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-left: 5px;
+    padding: 0;
+    color: transparent;
+    background: #76ff5f;
+    border: 0;
+    border-radius: 0 !important;
+    font-size: 0;
+    line-height: 0;
+    vertical-align: baseline;
+    box-sizing: border-box;
+}
+
+.student-story-statistic + .student-story-role {
+    margin-top: 8px;
+}
+
+/* =========================================
+   STORY CONTENT
+========================================= */
+
+.student-story-accent {
+    width: 36px;
+    height: 1px;
+    flex: 0 0 1px;
+    margin: 13px 0 10px;
+    background: #38b968;
+}
+
+.student-story-body h4 {
+    margin: 0 0 7px;
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+.student-story-body p {
+    margin: 0;
+    color: #c0c8d5;
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.75;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.student-story-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #202b3e;
+}
+
+.student-story-footer strong {
+    color: #ffffff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.student-story-footer span {
+    color: #8995a9;
+    font-family: "Open Sans", sans-serif;
+    font-size: 9px;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+   Dots on left, arrows on right
+========================================= */
+
+.student-stories-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+/* Pagination dots */
+
+.student-stories-dots {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+}
+
+.student-stories-controls .student-stories-dot {
+    display: block;
+    flex: 0 0 9px;
+    width: 9px;
+    min-width: 9px;
+    height: 9px;
+    min-height: 9px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #d5d8dc;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.student-stories-controls .student-stories-dot.active {
+    background: #10182b;
+    transform: scale(1.15);
+}
+
+/* Previous and next arrows */
+
+.student-stories-arrows {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+}
+
+.student-stories-controls .student-stories-arrows button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #d9e0ea;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #10182b;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.student-stories-controls .student-stories-arrows button:hover {
+    background: #10182b;
+    color: #ffffff;
+}
+
+/* Hide old pagination if still present */
+
+.student-stories-pagination {
+    display: none !important;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .student-stories-section {
+        padding: 40px 20px 50px;
+    }
+
+    .student-stories-grid {
+        gap: 12px;
+    }
+
+    .student-story-card {
+        flex-basis: calc((100% - 24px) / 3);
+        width: calc((100% - 24px) / 3);
+        padding: 20px 15px;
+    }
+
+    .student-story-profile h3 {
+        font-size: 22px;
+    }
+
+    .student-story-image {
+        flex-basis: 65px;
+        width: 65px;
+        height: 65px;
+    }
+
+    .student-stories-controls .student-stories-arrows button {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+}
+
+/* =========================================
+   MOBILE
+   Cards stacked vertically
+   No slider or navigation
+========================================= */
+
+@media (max-width: 600px) {
+    .student-stories-section {
+        padding: 24px 12px 40px;
+    }
+
+    .student-stories-header {
+        margin-bottom: 20px;
+    }
+
+    .student-stories-label {
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 1.8px;
+    }
+
+    .student-stories-title {
+        font-size: 34px;
+        line-height: 1.2;
+        letter-spacing: -0.6px;
+    }
+
+    .student-stories-description {
+        margin-top: 18px;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .student-stories-carousel {
+        width: 100%;
+        overflow: visible;
+    }
+
+    .student-stories-grid {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 14px;
+        width: 100%;
+        overflow: visible;
+        scroll-snap-type: none;
+        scroll-behavior: auto;
+    }
+
+    .student-story-card {
+        display: flex;
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: 0;
+        padding: 24px 21px 22px;
+        border-radius: 12px;
+        scroll-snap-align: none;
+    }
+
+    .student-story-top {
+        min-height: 100px;
+        gap: 8px;
+    }
+
+    .student-story-batch {
+        margin-bottom: 14px;
+        font-size: 8px;
+    }
+
+    .student-story-profile h3 {
+        max-width: 235px;
+        font-size: 32px;
+        line-height: 1.08;
+    }
+
+    .student-story-role {
+        max-width: 220px;
+        margin-top: 22px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .student-story-image {
+        flex: 0 0 66px;
+        width: 66px;
+        height: 66px;
+        margin-top: 21px;
+    }
+
+    .student-story-statistic {
+        margin-top: 26px;
+        font-size: 64px;
+    }
+
+    .student-story-statistic > span {
+        width: 15px;
+        height: 15px;
+        border-radius: 0 !important;
+    }
+
+    .student-story-accent {
+        margin-top: 12px;
+        margin-bottom: 10px;
+    }
+
+    .student-story-body h4 {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    .student-story-body p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .student-story-footer {
+        margin-top: 38px;
+        padding-top: 17px;
+    }
+
+    .student-story-footer strong {
+        font-size: 10px;
+    }
+
+    .student-story-footer span {
+        font-size: 9px;
+    }
+
+    .student-stories-controls,
+    .student-stories-pagination {
+        display: none !important;
+    }
+}

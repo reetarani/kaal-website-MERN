@@ -1,0 +1,406 @@
+
+/* =====================================================
+   PLACEMENT HERO
+===================================================== */
+
+.placement-hero {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    height: calc(100vh - 96px);
+    min-height: 600px;
+    overflow: hidden;
+    background: #080e18;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.placement-hero *,
+.placement-hero *::before,
+.placement-hero *::after {
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   BACKGROUND
+===================================================== */
+
+.placement-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 10, 18, 0.95) 0%,
+            rgba(5, 10, 18, 0.80) 50%,
+            rgba(5, 10, 18, 0.76) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5, 10, 18, 0.65),
+            transparent 55%
+        ),
+        url("/images/placements/placement-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.placement-hero-container {
+    width: 100%;
+    max-width: 1196px;
+    min-height: 100%;
+    margin: 0 auto;
+    padding: 68px 32px 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.placement-hero-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 48px;
+    flex: 1;
+}
+
+/* =====================================================
+   EYEBROW
+===================================================== */
+
+.placement-hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+
+    color: #80f36d;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.placement-hero-line {
+    display: inline-block;
+    width: 28px;
+    height: 3px;
+    flex: 0 0 28px;
+    background: #80f36d;
+}
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.placement-hero-heading h1 {
+    margin: 0;
+    color: #f1f2f5;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: clamp(54px, 6.4vw, 92px);
+    font-weight: 900;
+    line-height: 0.92;
+    letter-spacing: -3px;
+}
+
+.placement-hero-heading h1 span {
+    color: #80f36d;
+}
+
+/* =====================================================
+   GREEN UNDERLINE
+===================================================== */
+
+.placement-hero-underline {
+    width: 174px;
+    height: 5px;
+    margin-top: 18px;
+    border-radius: 3px;
+    background: #80f36d;
+}
+
+/* =====================================================
+   BROCHURE CARD
+===================================================== */
+
+.placement-hero-card {
+    width: 100%;
+    max-width: 525px;
+    justify-self: end;
+    padding: 27px 32px;
+
+    border: 1px solid rgba(255, 255, 255, 0.48);
+    border-radius: 24px;
+    background: rgba(9, 18, 27, 0.48);
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.placement-hero-card p {
+    margin: 0 0 18px;
+    color: #e3e7ed;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* =====================================================
+   BROCHURE BUTTON
+===================================================== */
+
+.placement-brochure-button {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 26px;
+
+    border: none;
+    border-radius: 30px;
+    background: #80f36d;
+    color: #07120b;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.placement-brochure-button:hover {
+    background: #9bff8b;
+    transform: translateY(-1px);
+}
+
+.placement-brochure-button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* =====================================================
+   CARD CAPTION
+===================================================== */
+
+.placement-hero-card-caption {
+    display: block;
+    margin-top: 12px;
+
+    color: #c3cbd4;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+/* =====================================================
+   BOTTOM NAVIGATION
+===================================================== */
+
+.placement-hero-navigation {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    margin-top: 40px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.placement-hero-navigation a,
+.placement-nav-intro {
+    color: #aeb5c1;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.placement-nav-intro {
+    color: #e2e5ea;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+.placement-hero-navigation a {
+    transition: color 0.2s ease;
+}
+
+.placement-hero-navigation a:hover,
+.placement-hero-navigation a.placement-nav-explore {
+    color: #80f36d;
+}
+
+.placement-nav-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+    .placement-hero-container {
+        padding: 60px 28px 0;
+    }
+
+    .placement-hero-main {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+        gap: 28px;
+    }
+
+    .placement-hero-heading h1 {
+        font-size: clamp(48px, 6vw, 68px);
+        letter-spacing: -2px;
+    }
+
+    .placement-hero-card {
+        padding: 22px;
+    }
+
+    .placement-hero-card p {
+        font-size: 16px;
+    }
+
+    .placement-hero-navigation {
+        gap: 16px;
+    }
+
+    .placement-hero-navigation a,
+    .placement-nav-intro {
+        font-size: 10px;
+    }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+    .placement-hero {
+        height: auto;
+        min-height: 0;
+    }
+
+    .placement-hero-background {
+        background-position: center;
+    }
+
+    .placement-hero-container {
+        min-height: 0;
+        padding: 48px 22px 0;
+    }
+
+    .placement-hero-main {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .placement-hero-eyebrow {
+        gap: 8px;
+        margin-bottom: 20px;
+        font-size: 11px;
+        letter-spacing: 1.4px;
+    }
+
+    .placement-hero-line {
+        width: 22px;
+        flex-basis: 22px;
+    }
+
+    .placement-hero-heading h1 {
+        font-size: clamp(48px, 12vw, 66px);
+        line-height: 0.92;
+        letter-spacing: -2px;
+    }
+
+    .placement-hero-underline {
+        width: 105px;
+        height: 4px;
+        margin-top: 14px;
+    }
+
+    .placement-hero-card {
+        width: 100%;
+        max-width: none;
+        justify-self: stretch;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .placement-hero-card p {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .placement-brochure-button {
+        min-height: 42px;
+        font-size: 12px;
+    }
+
+    .placement-hero-navigation {
+        min-height: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+        margin-top: 35px;
+        padding: 24px 0;
+    }
+
+    .placement-nav-intro {
+        width: 100%;
+    }
+
+    .placement-hero-navigation a,
+    .placement-nav-intro {
+        font-size: 10px;
+    }
+
+    .placement-nav-explore {
+        margin-left: 0;
+    }
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+    .placement-hero-container {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .placement-hero-heading h1 {
+        font-size: 46px;
+    }
+
+    .placement-hero-card {
+        padding: 16px;
+    }
+}

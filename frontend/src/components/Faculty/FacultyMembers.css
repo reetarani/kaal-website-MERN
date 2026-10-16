@@ -1,0 +1,435 @@
+
+/* ========================================
+   FACULTY MEMBERS SECTION
+======================================== */
+
+.faculty-members {
+    width: 100%;
+    padding: 65px 40px 85px;
+    background: #f2f6f8;
+    color: #10182b;
+    font-family: "Source Sans 3", sans-serif;
+    box-sizing: border-box;
+}
+
+.faculty-members *,
+.faculty-members *::before,
+.faculty-members *::after {
+    box-sizing: border-box;
+}
+
+.faculty-members-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   SECTION HEADING
+======================================== */
+
+.faculty-members-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.faculty-members-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.faculty-members-eyebrow {
+    margin: 0 0 13px;
+    color: #00843d;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 2px;
+}
+
+.faculty-members-heading h2 {
+    margin: 0;
+    color: #10182b;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -1.2px;
+}
+
+.faculty-members-intro {
+    max-width: 290px;
+    margin: 0 0 3px;
+    color: #607087;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   DESKTOP GRID
+======================================== */
+
+.faculty-members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.faculty-member-card {
+    display: grid;
+    grid-template-columns: 44% minmax(0, 1fr);
+    min-width: 0;
+    min-height: 275px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #ffffff;
+}
+
+/* ========================================
+   IMAGE PANEL
+======================================== */
+
+.faculty-member-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 275px;
+    background: #e8f0f1;
+}
+
+.theme-light .faculty-member-visual {
+    background: #edf4e7;
+}
+
+.faculty-member-category {
+    align-self: flex-start;
+    margin: 16px 0 0 16px;
+    padding: 4px 11px;
+    border-radius: 20px;
+    background: #ffffff;
+    color: #1743d1;
+    font-size: 9px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.theme-light .faculty-member-category {
+    color: #087b35;
+}
+
+.faculty-member-image-wrap {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    margin-top: 60px;
+    overflow: hidden;
+    background: #101010;
+}
+
+.faculty-member-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.35s ease;
+}
+
+.faculty-member-card:hover .faculty-member-image {
+    transform: scale(1.035);
+}
+
+/* ========================================
+   INFORMATION PANEL
+======================================== */
+
+.faculty-member-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 24px 20px 18px;
+}
+
+.faculty-member-department {
+    margin: 0 0 9px;
+    color: #5d6b83;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 1.8px;
+}
+
+.faculty-member-info h3 {
+    margin: 0 0 12px;
+    color: #10182b;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.4px;
+}
+
+.faculty-member-description {
+    margin: 0;
+    color: #607087;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* ========================================
+   TAGS
+======================================== */
+
+.faculty-member-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f3;
+}
+
+.faculty-member-tags span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 4px 8px;
+    border: 1px solid #e9edf1;
+    border-radius: 5px;
+    background: #f3f6f8;
+    color: #46566d;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1050px) {
+    .faculty-members {
+        padding: 55px 25px 70px;
+    }
+
+    .faculty-members-grid {
+        gap: 15px;
+    }
+
+    .faculty-member-card {
+        grid-template-columns: 40% minmax(0, 1fr);
+        min-height: 270px;
+    }
+
+    .faculty-member-visual {
+        min-height: 270px;
+    }
+
+    .faculty-member-info {
+        padding: 20px 14px 15px;
+    }
+
+    .faculty-member-info h3 {
+        font-size: 21px;
+    }
+
+    .faculty-member-description {
+        font-size: 15px;
+    }
+}
+
+/* ========================================
+   MOBILE: VERTICAL FACULTY CARDS
+======================================== */
+
+@media (max-width: 700px) {
+    .faculty-members {
+        padding: 40px 20px 55px;
+    }
+
+    /* Heading */
+    .faculty-members-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 22px;
+    }
+
+    .faculty-members-eyebrow {
+        margin-bottom: 12px;
+        font-size: 11px;
+    }
+
+    .faculty-members-heading h2 {
+        font-size: 28px;
+        line-height: 1.08;
+        letter-spacing: -0.7px;
+    }
+
+    .faculty-members-intro {
+        max-width: 100%;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* One card per row */
+    .faculty-members-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    /* Card becomes a vertical layout */
+    .faculty-member-card {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        border-radius: 15px;
+        overflow: hidden;
+        background: #ffffff;
+    }
+
+    /* Category background above the photo */
+    .faculty-member-visual {
+        display: flex;
+        flex-direction: column;
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        padding-top: 15px;
+        background: #e8f0f1;
+    }
+
+    .theme-light .faculty-member-visual {
+        background: #edf4e7;
+    }
+
+    .faculty-member-category {
+        align-self: flex-start;
+        margin: 0 0 0 15px;
+        padding: 4px 12px;
+        font-size: 12px;
+    }
+
+    /* Full-width photo below category */
+    .faculty-member-image-wrap {
+        display: block;
+        flex: none;
+        width: 100%;
+        height: 250px;
+        min-height: 0;
+        margin-top: 60px;
+        overflow: hidden;
+        background: #101010;
+    }
+
+    .faculty-member-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+        object-position: center 25%;
+    }
+
+    /* Details below photo */
+    .faculty-member-info {
+        display: flex;
+        flex-direction: column;
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        padding: 16px 15px 14px;
+    }
+
+    .faculty-member-department {
+        margin: 0 0 8px;
+        font-size: 12px;
+        line-height: 1.4;
+        letter-spacing: 1.5px;
+    }
+
+    .faculty-member-info h3 {
+        margin: 0 0 10px;
+        font-size: 17px;
+        line-height: 1.25;
+        letter-spacing: -0.2px;
+    }
+
+    .faculty-member-description {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    /* Tags at bottom of information */
+    .faculty-member-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 12px;
+        padding-top: 11px;
+        border-top: 1px solid #edf0f3;
+    }
+
+    .faculty-member-tags span {
+        min-height: 23px;
+        padding: 4px 7px;
+        font-size: 12px;
+        line-height: 1.3;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 420px) {
+    .faculty-members {
+        padding: 35px 16px 45px;
+    }
+
+    .faculty-members-heading h2 {
+        font-size: 28px;
+    }
+
+    .faculty-members-grid {
+        gap: 16px;
+    }
+
+    .faculty-member-card {
+        border-radius: 15px;
+    }
+
+    .faculty-member-image-wrap {
+        height: 250px;
+    }
+
+    .faculty-member-info {
+        padding: 15px 15px 13px;
+    }
+
+    .faculty-member-info h3 {
+        font-size: 24px;
+    }
+
+    .faculty-member-description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .faculty-member-tags span {
+        font-size: 12px;
+    }
+}

@@ -230,6 +230,22 @@ const requirementsData = {
                     ],
                 },
             },
+            {
+                id: "domestic-student-support",
+                title: "STUDENT SUPPORT",
+                order: 3,
+                isActive: true,
+
+                content: {
+                    blocks: [
+                        {
+                            type: "paragraph",
+                            text:
+                                "Comprehensive tutorial and academic support is provided to help all students successfully navigate the academic and technical demands of the program, with targeted assistance available for those entering with the baseline Grade 12 qualification.",
+                        },
+                    ],
+                },
+            },
         ],
     },
 };

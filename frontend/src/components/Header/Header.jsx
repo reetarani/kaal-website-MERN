@@ -188,15 +188,15 @@ function Header() {
 
                     {/* Navigation Links */}
 
-                    <a href="#">
+                    <a href="/placements">
                         Placements
                     </a>
 
-                    <a href="#">
+                    <a href="/faculty">
                         Faculty
                     </a>
 
-                    <a href="#">
+                    <a href="/campus-experience">
                         Campus Experience
                     </a>
 
@@ -232,46 +232,11 @@ function Header() {
                     >
 
                         <span className="international-icon">
-
-                            <svg
-                                width="20"
-                                height="20"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                xmlns="http://www.w3.org/2000/svg"
+                            <img
+                                src="/images/international.svg"
+                                alt=""
                                 aria-hidden="true"
-                            >
-
-                                <circle
-                                    cx="12"
-                                    cy="12"
-                                    r="9"
-                                    stroke="#172033"
-                                    strokeWidth="1.8"
-                                />
-
-                                <path
-                                    d="M3 12H21"
-                                    stroke="#172033"
-                                    strokeWidth="1.8"
-                                />
-
-                                <path
-                                    d="M12 3C14.5 5.5 15.5 8.5 15.5 12C15.5 15.5 14.5 18.5 12 21"
-                                    stroke="#172033"
-                                    strokeWidth="1.8"
-                                    strokeLinecap="round"
-                                />
-
-                                <path
-                                    d="M12 3C9.5 5.5 8.5 8.5 8.5 12C8.5 15.5 9.5 18.5 12 21"
-                                    stroke="#172033"
-                                    strokeWidth="1.8"
-                                    strokeLinecap="round"
-                                />
-
-                            </svg>
-
+                            />
                         </span>
 
 
@@ -351,37 +316,36 @@ function Header() {
 
                     <div className="mobile-courses">
 
-
                         {/* Courses row */}
-
-                        <div className="mobile-courses-row">
-
-                            <a
-                                href="#"
-                                className="mobile-courses-title"
-                                onClick={(e) => {
+                        <div
+                            className="mobile-courses-row"
+                            onClick={toggleCourses}
+                            role="button"
+                            tabIndex={0}
+                            onKeyDown={(e) => {
+                                if (e.key === "Enter" || e.key === " ") {
                                     e.preventDefault();
-                                }}
-                            >
+                                    toggleCourses();
+                                }
+                            }}
+                            aria-expanded={isCoursesOpen}
+                        >
+
+                            <span className="mobile-courses-title">
                                 Courses
-                            </a>
+                            </span>
 
-
-                            {/* Arrow button */}
-
-                            <button
-                                type="button"
+                            {/* Arrow */}
+                            <span
                                 className={`mobile-courses-arrow ${
                                     isCoursesOpen
                                         ? "mobile-courses-arrow-open"
                                         : ""
                                 }`}
-                                onClick={toggleCourses}
-                                aria-label="Toggle Courses submenu"
-                                aria-expanded={isCoursesOpen}
+                                aria-hidden="true"
                             >
                                 <span></span>
-                            </button>
+                            </span>
 
                         </div>
 
@@ -389,7 +353,6 @@ function Header() {
                         {/* =================================
                             COURSES SUBMENU
                         ================================= */}
-
                         <div
                             className={`mobile-course-links ${
                                 isCoursesOpen
@@ -429,21 +392,21 @@ function Header() {
                     ===================================== */}
 
                     <a
-                        href="#"
+                        href="/placements"
                         onClick={closeMenu}
                     >
                         Placements
                     </a>
 
                     <a
-                        href="#"
+                        href="/faculty"
                         onClick={closeMenu}
                     >
                         Faculty
                     </a>
 
                     <a
-                        href="#"
+                        href="/campus-experience"
                         onClick={closeMenu}
                     >
                         Campus Experience

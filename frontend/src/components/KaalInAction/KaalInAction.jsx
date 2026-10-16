@@ -46,6 +46,11 @@ const galleryItems = [
     },
 ];
 
+
+/* =========================================================
+   FILTER TABS
+========================================================= */
+
 const categories = [
     "ALL",
     "INTERNSHIP",
@@ -54,22 +59,50 @@ const categories = [
     "EQUIPMENT",
 ];
 
+
+/* =========================================================
+   CATEGORIES TO SHOW IN ALL
+========================================================= */
+
+const allCategories = [
+    "INTERNSHIP",
+    "STUDENTS",
+    "CAMPUS",
+    "EQUIPMENT",
+];
+
+
 function KaalInAction() {
+
     const [activeCategory, setActiveCategory] = useState("ALL");
 
+
+    /* =====================================================
+       GALLERY FILTER
+       
+       ALL:
+       Show ONLY ONE image per category.
+       
+       FILTER:
+       Show ALL images belonging to selected category.
+    ===================================================== */
+
     const filteredItems =
-        activeCategory === "ALL"
-            ? galleryItems
-            : galleryItems.filter(
-                  (item) => item.category === activeCategory
-              );
+    activeCategory === "ALL"
+        ? galleryItems.slice(0, 5)
+        : galleryItems.filter(
+              (item) => item.category === activeCategory
+          );
+
 
     return (
         <section
             id="kaal-in-action"
             className="kaal-action-section"
         >
+
             <div className="kaal-action-container">
+
 
                 {/* =================================================
                     HEADER
@@ -78,6 +111,7 @@ function KaalInAction() {
                 <div className="kaal-action-header">
 
                     <div className="kaal-action-label">
+
                         <span className="kaal-action-label-icon">
                             •
                         </span>
@@ -85,11 +119,14 @@ function KaalInAction() {
                         <span>
                             INSIDE THE ACADEMY
                         </span>
+
                     </div>
+
 
                     <h2 className="kaal-action-title">
                         KAAL IN ACTION
                     </h2>
+
 
                     <p className="kaal-action-description">
                         See what fellow students are learning and creating
@@ -106,6 +143,7 @@ function KaalInAction() {
                 <div className="kaal-action-filters">
 
                     {categories.map((category) => (
+
                         <button
                             key={category}
                             type="button"
@@ -120,6 +158,7 @@ function KaalInAction() {
                         >
                             {category}
                         </button>
+
                     ))}
 
                 </div>
@@ -138,6 +177,7 @@ function KaalInAction() {
                 >
 
                     {filteredItems.map((item) => (
+
                         <article
                             key={item.id}
                             className={`kaal-action-item ${
@@ -152,6 +192,7 @@ function KaalInAction() {
                                 alt={item.alt}
                                 loading="lazy"
                             />
+
 
                             {/* =====================================
                                 IMAGE LABEL
@@ -172,11 +213,13 @@ function KaalInAction() {
                             </div>
 
                         </article>
+
                     ))}
 
                 </div>
 
             </div>
+
         </section>
     );
 }

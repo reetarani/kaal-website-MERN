@@ -17,7 +17,7 @@
 
 .get-in-touch-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1132px;
 
     margin: 0 auto;
     padding: 0 25px;
@@ -100,7 +100,7 @@
 
     color: #62ff55;
 
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
 
     letter-spacing: 1.5px;
@@ -113,7 +113,7 @@
 
     color: #ffffff;
 
-    font-size: 25px;
+    font-size: 28px;
     font-weight: 800;
 
     line-height: 1.32;
@@ -170,7 +170,7 @@
 
     color: #9ba5b5;
 
-    font-size: 10px;
+    font-size: 14px;
     font-weight: 700;
 
     letter-spacing: 1.3px;
@@ -183,7 +183,7 @@
 
     color: #172033;
 
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 600;
 
     line-height: 1.55;
@@ -236,7 +236,7 @@
 
     color: #9ba5b5;
 
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 700;
 
     letter-spacing: 1.5px;
@@ -249,7 +249,7 @@
 
     color: #11182b;
 
-    font-size: 29px;
+    font-size: 32px;
     font-weight: 800;
 
     line-height: 1.25;
@@ -271,7 +271,7 @@
 
     color: #9ba5b5;
 
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
 
     letter-spacing: 1.5px;
@@ -304,7 +304,7 @@
 
     font-family: inherit;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
 
     cursor: pointer;
@@ -427,7 +427,7 @@
 
     font-family: inherit;
 
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
 
     cursor: pointer;
@@ -449,7 +449,7 @@
     line-height: 1;
 }
 
-
+.course-error{color: red;}
 /* =========================================================
    TABLET
 ========================================================= */
@@ -472,7 +472,7 @@
     }
 
     .get-in-touch-form-card h2 {
-        font-size: 25px;
+        font-size: 30px;
     }
 }
 
@@ -536,7 +536,7 @@
     }
 
     .get-in-touch-form-card h2 {
-        font-size: 25px;
+        font-size: 30px;
     }
 
     .form-row {
@@ -586,11 +586,11 @@
     }
 
     .get-in-touch-image-label {
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .get-in-touch-image-content h2 {
-        font-size: 23px;
+        font-size: 28px;
     }
 
     .get-in-touch-form-card {
@@ -604,7 +604,7 @@
     }
 
     .get-in-touch-form-card h2 {
-        font-size: 23px;
+        font-size: 30px;
     }
 
     .course-selector {

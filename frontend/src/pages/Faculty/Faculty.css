@@ -1,0 +1,56 @@
+
+.faculty-page {
+    width: 100%;
+    background: #ffffff;
+}
+
+.faculty-members-section {
+    padding: 90px 40px;
+    background: #f7faf5;
+}
+
+.faculty-members-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+.faculty-members-eyebrow {
+    margin: 0 0 15px;
+    color: #00843d;
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.faculty-members-container h2 {
+    margin: 0 0 20px;
+    color: #0b1429;
+    font-family: "Open Sans", sans-serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+}
+
+.faculty-members-container > p:last-child {
+    max-width: 600px;
+    margin: 0;
+    color: #5f6c82;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .faculty-members-section {
+        padding: 65px 20px;
+    }
+
+    .faculty-members-container h2 {
+        font-size: 32px;
+    }
+
+    .faculty-members-container > p:last-child {
+        font-size: 16px;
+    }
+}

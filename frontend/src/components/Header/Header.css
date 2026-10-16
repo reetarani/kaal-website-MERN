@@ -23,7 +23,7 @@
 
 .site-header {
     width: 100%;
-    height: 96px;
+    height: 75px;
     background: #ffffff;
     border-top: 4px solid #293340;
 
@@ -47,10 +47,8 @@
     height: 100%;
     margin: 0 auto;
     padding: 0 32px;
-
     display: flex;
     align-items: center;
-
     gap: 20px;
 }
 
@@ -181,7 +179,7 @@
     position: absolute;
 
     top: 48px;
-    left: -18px;
+    left: -30px
 
     width: 240px;
 
@@ -273,7 +271,7 @@
     display: flex;
     align-items: center;
 
-    gap: 18px;
+    gap: 8px;
 
     flex-shrink: 0;
 
@@ -286,8 +284,8 @@
 ========================================= */
 
 .international-button {
-    width: 245px;
-    height: 45px;
+    width: 210px;
+    height: 36px;
 
     padding: 0 15px;
 
@@ -305,7 +303,8 @@
 
     text-decoration: none;
 
-    font-size: 14px;
+    font-size: 12px;
+    line-height: 11px;
     font-weight: 600;
 
     white-space: nowrap;
@@ -313,28 +312,22 @@
 
 
 .international-icon {
-    width: 32px;
-    height: 32px;
+    width: 30px
+    height: 30px
 
     display: flex;
     align-items: center;
     justify-content: center;
 
     flex-shrink: 0;
-
-    background: #ffffff;
-
-    border-radius: 50%;
 }
 
+.international-icon img {
+    width: 30px
+    height: 30px
 
-.international-button strong {
-    flex: 1;
-
-    text-align: center;
-
-    font-size: 14px;
-    font-weight: 600;
+    display: block;
+    object-fit: contain;
 }
 
 
@@ -480,7 +473,7 @@
 
 
     .international-button {
-        width: 220px;
+        width: 210px;
     }
 }
 
@@ -530,12 +523,12 @@
     /* Header */
 
     .site-header {
-        height: 92px;
+        height: 75px;
     }
 
 
     .header-container {
-        height: 88px;
+        height: 75px;
 
         padding: 0 20px;
 
@@ -576,8 +569,8 @@
     /* International Students */
 
     .international-button {
-        width: 287px;
-        height: 58px;
+        width: 210px;
+        height: 36px;
 
         padding: 0 14px;
 
@@ -588,8 +581,8 @@
 
 
     .international-icon {
-        width: 38px;
-        height: 38px;
+        width: 30px
+        height: 30px
     }
 
 
@@ -854,14 +847,14 @@
 @media (max-width: 600px) {
 
     .site-header {
-        height: 92px;
+        height: 75px;
 
         border-top-width: 3px;
     }
 
 
     .header-container {
-        height: 89px;
+        height: 75px;
 
         padding: 0 12px;
 
@@ -888,8 +881,8 @@
     /* International button */
 
     .international-button {
-        width: 235px;
-        height: 58px;
+        width: 215px;
+        height: 36px;
 
         padding: 0 12px;
 
@@ -912,8 +905,8 @@
 
 
     .international-icon {
-        width: 25px;
-        height: 25px;
+        width: 30px
+        height: 30px
     }
 
 
@@ -959,15 +952,15 @@
 
     .international-button {
         width: 205px;
-        height: 54px;
+        height: 36px;
 
         padding: 0 10px;
     }
 
 
     .international-icon {
-        width: 25px;
-        height: 25px;
+        width: 30px
+        height: 30px
     }
 
 
@@ -1000,12 +993,12 @@
 @media (max-width: 380px) {
 
     .site-header {
-        height: 80px;
+        height: 70px;
     }
 
 
     .header-container {
-        height: 77px;
+        height: 70px;
         padding: 0 8px;
         gap: 5px;
     }
@@ -1023,15 +1016,15 @@
 
     .international-button {
         width: 175px;
-        height: 48px;
+        height: 36px;
 
         padding: 0 8px;
     }
 
 
     .international-icon {
-        width: 25px;
-        height: 25px;
+        width: 30px
+        height: 30px
     }
 
 

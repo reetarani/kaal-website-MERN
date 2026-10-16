@@ -1,8 +1,12 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import ContactForm from "../Contact/ContactForm";
 import "./GetInTouch.css";
 
 function GetInTouch() {
-    const [selectedCourse, setSelectedCourse] = useState("Pro Audio Course");
+    const [selectedCourse, setSelectedCourse] = useState("");
+    const [courseError, setCourseError] = useState("");
+
+    const courseSelectorRef = useRef(null);
 
     const courses = [
         "Pro Audio Course",
@@ -13,12 +17,50 @@ function GetInTouch() {
     const handleSubmit = (e) => {
         e.preventDefault();
 
+        // Course is mandatory
+        if (!selectedCourse) {
+            setCourseError("Please select a course.");
+
+            courseSelectorRef.current?.scrollIntoView({
+                behavior: "smooth",
+                block: "center",
+            });
+
+            return;
+        }
+
+        setCourseError("");
+
+        // Get all form values
+        const formData = new FormData(e.currentTarget);
+
+        const data = Object.fromEntries(
+            formData.entries()
+        );
+
+        console.log("Form Data:", data);
+
+        /*
+        Example result:
+
+        {
+            course: "Pro Audio Course",
+            fullName: "John Doe",
+            mobile: "9876543210",
+            city: "Bengaluru",
+            email: "john@example.com",
+            message: "I want more information"
+        }
+        */
+
         // Backend/API integration can be added here later.
-        console.log("Form submitted");
     };
 
     return (
-        <section className="get-in-touch-section" id="contact">
+        <section
+            className="get-in-touch-section"
+            id="contact"
+        >
 
             <div className="get-in-touch-container">
 
@@ -61,6 +103,7 @@ function GetInTouch() {
                         <div className="get-in-touch-info-item">
 
                             <div className="get-in-touch-icon">
+
                                 <svg
                                     width="22"
                                     height="22"
@@ -72,6 +115,7 @@ function GetInTouch() {
                                         stroke="currentColor"
                                         strokeWidth="2"
                                     />
+
                                     <circle
                                         cx="12"
                                         cy="10"
@@ -79,7 +123,9 @@ function GetInTouch() {
                                         stroke="currentColor"
                                         strokeWidth="2"
                                     />
+
                                 </svg>
+
                             </div>
 
                             <div className="get-in-touch-info-content">
@@ -129,6 +175,7 @@ function GetInTouch() {
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                     />
+
                                 </svg>
 
                             </div>
@@ -166,6 +213,7 @@ function GetInTouch() {
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                     />
+
                                 </svg>
 
                             </div>
@@ -193,113 +241,11 @@ function GetInTouch() {
                     RIGHT SIDE FORM
                 ===================================================== */}
 
-                <div className="get-in-touch-form-card">
-
-                    <span className="get-in-touch-form-label">
-                        GET IN TOUCH
-                    </span>
-
-                    <h2>
-                        For queries, campus tours &amp; admissions.
-                    </h2>
-
-
-                    {/* Course */}
-                    <div className="course-selector">
-
-                        <span className="course-selector-label">
-                            SELECT COURSE
-                        </span>
-
-                        <div className="course-buttons">
-
-                            {courses.map((course) => (
-                                <button
-                                    type="button"
-                                    key={course}
-                                    className={
-                                        selectedCourse === course
-                                            ? "course-button active"
-                                            : "course-button"
-                                    }
-                                    onClick={() =>
-                                        setSelectedCourse(course)
-                                    }
-                                >
-                                    {course}
-                                </button>
-                            ))}
-
-                        </div>
-
-                    </div>
-
-
-                    {/* Form */}
-                    <form
-                        className="get-in-touch-form"
-                        onSubmit={handleSubmit}
-                    >
-
-                        <div className="form-row">
-
-                            <input
-                                type="text"
-                                name="fullName"
-                                placeholder="Full Name*"
-                                required
-                            />
-
-                            <input
-                                type="tel"
-                                name="mobile"
-                                placeholder="Mobile Number*"
-                                required
-                            />
-
-                        </div>
-
-
-                        <div className="form-row">
-
-                            <input
-                                type="text"
-                                name="city"
-                                placeholder="City*"
-                                required
-                            />
-
-                            <input
-                                type="email"
-                                name="email"
-                                placeholder="Email*"
-                                required
-                            />
-
-                        </div>
-
-
-                        <textarea
-                            name="message"
-                            placeholder="Your Message*"
-                            required
-                        ></textarea>
-
-
-                        <button
-                            type="submit"
-                            className="send-message-button"
-                        >
-                            <span>Send Message</span>
-
-                            <span className="send-message-arrow">
-                                →
-                            </span>
-                        </button>
-
-                    </form>
-
-                </div>
+                <ContactForm
+    eyebrow="GET IN TOUCH"
+    title="For queries, campus tours & admissions."
+    defaultCourse=""
+/>
 
             </div>
 

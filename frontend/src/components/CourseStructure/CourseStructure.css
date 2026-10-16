@@ -19,7 +19,7 @@
 
 .course-structure-container {
     width: 100%;
-    max-width: 1130px;
+    max-width: 1132px;
 
     margin: 0 auto;
 }
@@ -431,7 +431,55 @@
 .course-structure-row + .course-structure-row {
     margin-top: 25px;
 }
+/* =========================================================
+   COURSE STRUCTURE CONTENT
+========================================================= */
 
+.course-structure-content p {
+    margin: 0 0 16px;
+
+    color: #4e5d70;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   COURSE STRUCTURE LIST
+========================================================= */
+
+.course-structure-list {
+    margin: 0 0 18px;
+    padding-left: 22px;
+
+    color: #4e5d70;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    line-height: 1.7;
+}
+
+
+.course-structure-list li {
+    margin-bottom: 8px;
+
+    padding-left: 4px;
+}
+
+
+/* =========================================================
+   LAST ITEM
+========================================================= */
+
+.course-structure-list li:last-child {
+    margin-bottom: 0;
+}
 
 /* =========================================================
    TABLET
@@ -496,7 +544,7 @@
 
 
     .course-structure-label {
-        font-size: 9px;
+        font-size: 11px;
 
         letter-spacing: 0.6px;
     }
@@ -608,7 +656,7 @@
 
         margin-bottom: 8px;
 
-        font-size: 19px;
+        font-size: 22px;
 
         line-height: 1.15;
     }
@@ -617,7 +665,7 @@
     .course-structure-content p {
         max-width: none;
 
-        font-size: 12px;
+        font-size: 14px;
 
         line-height: 1.5;
     }

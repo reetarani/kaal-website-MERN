@@ -1,0 +1,328 @@
+
+/* =====================================================
+   PLACEMENT CAREER PATHWAYS
+   Scoped styles to avoid affecting course pages
+===================================================== */
+
+.placement-careers {
+    width: 100%;
+    padding: 64px 32px 90px;
+    background: #f1f5f8;
+    color: #111a2d;
+    box-sizing: border-box;
+}
+
+.placement-careers *,
+.placement-careers *::before,
+.placement-careers *::after {
+    box-sizing: border-box;
+}
+
+.placement-careers-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* Intro */
+
+.placement-careers-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 58px;
+}
+
+.placement-careers-copy {
+    flex: 1;
+}
+
+.placement-careers-eyebrow {
+    display: block;
+    margin-bottom: 17px;
+    color: #26354b;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.placement-careers-copy h2 {
+    margin: 0;
+    color: #111a2d;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: clamp(30px, 3vw, 40px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -1.2px;
+}
+
+.placement-careers-description {
+    width: 34%;
+    max-width: 330px;
+    margin: 0 0 3px;
+    color: #26354b;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Cards grid */
+
+.placement-career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* Individual card */
+
+.placement-career-card {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 12px 28px rgba(16, 26, 45, 0.09);
+}
+
+/* Image / upper panel */
+
+.placement-career-top {
+    position: relative;
+    min-height: 170px;
+    padding: 19px 19px 18px;
+    overflow: hidden;
+    background-color: #101727;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.placement-career-top.light {
+    background-color: #171a26;
+}
+
+.placement-career-top.audio {
+    background-color: #10213d;
+}
+
+.placement-career-top.visual {
+    background-color: #20112f;
+}
+
+.placement-career-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 11px;
+}
+
+.placement-career-icon {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #15864b;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.placement-career-top.audio .placement-career-icon {
+    color: #2787ef;
+}
+
+.placement-career-top.visual .placement-career-icon {
+    color: #9c52dc;
+}
+
+.placement-career-number {
+    color: rgba(255, 255, 255, 0.25);
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.placement-career-category {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 6px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 3px;
+    color: #ffffff;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.placement-career-top h3 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.placement-career-top h3 span {
+    display: inline;
+}
+
+.placement-career-top p {
+    margin: 0;
+    color: #e2e7ee;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Roles panel */
+
+.placement-career-roles {
+    padding: 19px 19px 16px;
+    background: #ffffff;
+}
+
+.placement-career-roles-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #7a8799;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.placement-career-roles ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.placement-career-roles li {
+    position: relative;
+    padding: 9px 0 9px 11px;
+    border-bottom: 1px solid #edf0f4;
+    color: #26354b;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.placement-career-roles li:last-child {
+    border-bottom: none;
+}
+
+.placement-career-roles li::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #64ad87;
+}
+
+.placement-career-card:nth-child(2) .placement-career-roles li::before {
+    background: #6394d4;
+}
+
+.placement-career-card:nth-child(3) .placement-career-roles li::before {
+    background: #a47ad4;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+    .placement-careers {
+        padding: 55px 24px 70px;
+    }
+
+    .placement-careers-intro {
+        gap: 25px;
+        margin-bottom: 38px;
+    }
+
+    .placement-careers-description {
+        width: 38%;
+    }
+
+    .placement-career-grid {
+        gap: 12px;
+    }
+
+    .placement-career-top {
+        padding: 15px;
+    }
+
+    .placement-career-roles {
+        padding: 15px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .placement-careers {
+        padding: 42px 20px 55px;
+    }
+
+    .placement-careers-intro {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+        margin-bottom: 28px;
+    }
+
+    .placement-careers-eyebrow {
+        margin-bottom: 13px;
+        font-size: 16px;
+        letter-spacing: 1.5px;
+    }
+
+    .placement-careers-copy h2 {
+        font-size: clamp(30px, 8vw, 38px);
+        letter-spacing: -0.8px;
+    }
+
+    .placement-careers-description {
+        width: 100%;
+        max-width: 360px;
+        font-size: 16px;
+    }
+
+    .placement-career-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .placement-career-top {
+        min-height: 210px;
+        padding: 20px;
+    }
+
+    .placement-career-top h3 {
+        font-size: 24px;
+    }
+
+    .placement-career-top p {
+        max-width: 280px;
+        font-size: 16px;
+    }
+
+    .placement-career-roles {
+        padding: 19px 20px;
+    }
+
+    .placement-career-roles li {
+        font-size: 16px;
+    }
+}

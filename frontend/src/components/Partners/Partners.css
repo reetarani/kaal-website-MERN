@@ -1,183 +1,153 @@
-/* =========================================
+/* =========================================================
    PARTNERS SECTION
-========================================= */
+========================================================= */
 
 .partners-section {
     width: 100%;
-    height: 115px;
-
-    margin: 0;
-    padding: 0;
-
-    background: #4d485e;
-
+    background: #ffffff;
     overflow: hidden;
-
-    display: flex;
-    align-items: center;
-
-    position: relative;
 }
 
 
-/* =========================================
-   SLIDER
-========================================= */
+/* =========================================================
+   PARTNERS HEADING
+========================================================= */
 
-.partners-slider {
+.partners-heading {
     width: 100%;
-    height: 115px;
-
-    overflow: hidden;
-
-    display: flex;
-    align-items: center;
-}
-
-
-/* =========================================
-   MOVING TRACK
-========================================= */
-
-.partners-track {
-    display: flex;
-    align-items: center;
-
-    width: max-content;
-    height: 115px;
-
-    animation: partners-scroll 26s linear infinite;
-
-    will-change: transform;
-}
-
-
-/* =========================================
-   LOGO GROUP
-========================================= */
-
-.partners-group {
-    display: flex;
-    align-items: center;
-
-    height: 115px;
-
-    flex-shrink: 0;
-}
-
-
-/* =========================================
-   COMMON LOGO
-========================================= */
-
-.partner-logo {
-    height: 115px;
+    height: 76px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
+    background: #ffffff;
+
+    color: #111111;
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+
+    line-height: 1;
+    text-transform: uppercase;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOGO STRIP
+========================================================= */
+
+.partners-slider {
+    width: 100%;
+    height: 72px;
+
+    display: block;
+
+    overflow: hidden;
+
+    background: #4d495d;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TRACK
+========================================================= */
+
+.partners-track {
+    display: flex;
+
+    width: max-content;
+    height: 100%;
+
+    animation: partners-scroll 20s linear infinite;
+}
+
+
+/* =========================================================
+   GROUP
+========================================================= */
+
+.partners-group {
+    display: flex;
+    align-items: center;
+
     flex-shrink: 0;
 
-    padding: 0 15px;
+    height: 100%;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.partner-logo {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 8px;
+
+    flex-shrink: 0;
+    box-sizing: border-box;
 }
 
 .partner-logo img {
     display: block;
 
     width: auto;
-    height: auto;
-
-    object-fit: contain;
+    height: 358px;
 
     max-width: none;
+
+    object-fit: contain;
 }
 
 
-/* =========================================
-   GREEN LOGO - logo-12
-========================================= */
-
-.green-logo {
-    width: 125px;
-}
+/* Individual logo sizes */
 
 .green-logo img {
-    width: 72px;
-}
-
-
-/* =========================================
-   JBL - logo-8
-========================================= */
-
-.jbl-logo {
-    width: 125px;
+    width: 60px;
+    height: 62px;
 }
 
 .jbl-logo img {
-    width: 70px;
-}
-
-
-/* =========================================
-   SHURE - logo-4
-========================================= */
-
-.shure-logo {
-    width: 165px;
+    width: 72px;
+    height: 60px;
 }
 
 .shure-logo img {
-    width: 135px;
-}
-
-
-/* =========================================
-   d&B - logo-10
-========================================= */
-
-.db-logo {
-    width: 220px;
+    width: 105px;
+    height: 66px;
 }
 
 .db-logo img {
-    width: 155px;
-}
-
-
-/* =========================================
-   ALLEN & HEATH - logo-16
-========================================= */
-
-.allen-logo {
-    width: 280px;
+    width: 125px;
+    height: 62px;
 }
 
 .allen-logo img {
-    width: 235px;
-}
-
-
-/* =========================================
-   DIGICO - logo-11
-========================================= */
-
-.digico-logo {
-    width: 190px;
+    width: 145px;
+    height: 68px;
 }
 
 .digico-logo img {
-    width: 140px;
+    width: 105px;
+    height: 68px;
 }
 
 
-/* =========================================
-   INFINITE SCROLL
-========================================= */
+/* =========================================================
+   ANIMATION
+========================================================= */
 
 @keyframes partners-scroll {
-
     from {
         transform: translateX(0);
     }
@@ -185,166 +155,30 @@
     to {
         transform: translateX(-50%);
     }
-
 }
 
 
-/* =========================================
-   PAUSE ON HOVER
-========================================= */
-
-.partners-section:hover .partners-track {
-    animation-play-state: paused;
-}
-
-
-/* =========================================
-   TABLET
-========================================= */
-
-@media (max-width: 900px) {
-
-    .partners-section,
-    .partners-slider,
-    .partners-track,
-    .partners-group,
-    .partner-logo {
-        height: 105px;
-    }
-
-    .green-logo {
-        width: 105px;
-    }
-
-    .green-logo img {
-        width: 60px;
-    }
-
-    .jbl-logo {
-        width: 105px;
-    }
-
-    .jbl-logo img {
-        width: 60px;
-    }
-
-    .shure-logo {
-        width: 145px;
-    }
-
-    .shure-logo img {
-        width: 115px;
-    }
-
-    .db-logo {
-        width: 180px;
-    }
-
-    .db-logo img {
-        width: 135px;
-    }
-
-    .allen-logo {
-        width: 230px;
-    }
-
-    .allen-logo img {
-        width: 195px;
-    }
-
-    .digico-logo {
-        width: 160px;
-    }
-
-    .digico-logo img {
-        width: 120px;
-    }
-
-    .partners-track {
-        animation-duration: 22s;
-    }
-}
-
-
-/* =========================================
+/* =========================================================
    MOBILE
-========================================= */
+========================================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 767px) {
 
-    .partners-section,
-    .partners-slider,
-    .partners-track,
-    .partners-group,
-    .partner-logo {
-        height: 90px;
+    .partners-heading {
+        height: 48px;
+        font-size: 16px;
+        text-align: left;
+        justify-content: left;
+        padding-left: 20px;
+    }
+
+    .partners-slider {
+        height: 45px;
     }
 
     .partner-logo {
-        padding: 0 15px;
+        padding: 0 12px;
     }
 
-    .green-logo {
-        width: 85px;
-    }
-
-    .green-logo img {
-        width: 50px;
-    }
-
-    .jbl-logo {
-        width: 90px;
-    }
-
-    .jbl-logo img {
-        width: 52px;
-    }
-
-    .shure-logo {
-        width: 120px;
-    }
-
-    .shure-logo img {
-        width: 95px;
-    }
-
-    .db-logo {
-        width: 150px;
-    }
-
-    .db-logo img {
-        width: 110px;
-    }
-
-    .allen-logo {
-        width: 190px;
-    }
-
-    .allen-logo img {
-        width: 160px;
-    }
-
-    .digico-logo {
-        width: 130px;
-    }
-
-    .digico-logo img {
-        width: 100px;
-    }
-
-    .partners-track {
-        animation-duration: 19s;
-    }
-}
-
-
-/* =========================================
-   REDUCED MOTION
-========================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .partners-track {
-        animation: none;
-    }
+   
 }

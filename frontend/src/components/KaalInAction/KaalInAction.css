@@ -40,6 +40,7 @@
     display: flex;
     align-items: center;
     gap: 5px;
+
     margin-bottom: 10px;
 
     color: #263b58;
@@ -49,6 +50,7 @@
     font-weight: 800;
     line-height: 1;
     letter-spacing: 0.3px;
+
     text-transform: uppercase;
 }
 
@@ -59,6 +61,7 @@
 
 .kaal-action-label-icon {
     color: #168bd1;
+
     font-size: 12px;
     font-weight: 900;
     line-height: 1;
@@ -103,18 +106,24 @@
 ========================================================= */
 
 .kaal-action-filters {
-    width: fit-content;
-    height: 44px;
+    width: max-content;
+    height: 42px;
 
     display: flex;
     align-items: stretch;
 
-    background: #ffffff;
+    gap: 10px;
 
-    border: 1px solid #cfd8e3;
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    overflow: visible;
 
     box-sizing: border-box;
-    overflow: hidden;
 }
 
 
@@ -123,36 +132,43 @@
 ========================================================= */
 
 .kaal-action-filters button {
-    height: 100%;
+    height: 42px;
 
-    padding: 0;
+    min-width: 0;
 
-    border: none;
-    border-right: 1px solid #d7dfe8;
+    padding: 0 26px;
+
+    flex: 0 0 auto;
+
+    border: 1px solid #cfd8e3;
 
     outline: none;
 
     background: #ffffff;
+
     color: #4e5d70;
 
     font-family: "Source Sans 3", sans-serif;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 800;
-    line-height: 1;
 
-    cursor: pointer;
-    white-space: nowrap;
+    line-height: 1;
 
     box-sizing: border-box;
 
+    white-space: nowrap;
+
+    cursor: pointer;
+
     transition:
         background 0.2s ease,
-        color 0.2s ease;
+        color 0.2s ease,
+        border-color 0.2s ease;
 }
 
 
 /* =========================================================
-   EXACT FILTER WIDTHS
+   DESKTOP BUTTON WIDTHS
 ========================================================= */
 
 .kaal-action-filters button:nth-child(1) {
@@ -177,11 +193,14 @@
 
 
 /* =========================================================
-   LAST BUTTON
+   ACTIVE
 ========================================================= */
 
-.kaal-action-filters button:last-child {
-    border-right: none;
+.kaal-action-filters button.active {
+    background: #278fd0;
+    border-color: #278fd0;
+
+    color: #ffffff;
 }
 
 
@@ -194,13 +213,9 @@
     color: #168bd1;
 }
 
-
-/* =========================================================
-   ACTIVE
-========================================================= */
-
-.kaal-action-filters button.active {
+.kaal-action-filters button.active:hover {
     background: #278fd0;
+    border-color: #278fd0;
     color: #ffffff;
 }
 
@@ -223,41 +238,21 @@
 
 
 /* =========================================================
-   ALL TAB
+   ALL TAB - DESKTOP
 ========================================================= */
 
 .kaal-action-gallery.is-all {
-
-    /*
-        1132px container
-
-        ┌──────────────────────┬───────────┐
-        │                      │           │
-        │                      │ STUDENTS  │
-        │     INTERNSHIP       │           │
-        │                      ├───────────┤
-        │                      │           │
-        ├──────────┬───────────┤   CAMPUS  │
-        │ EQUIPMENT│ CAMPUS    │           │
-        │          │ LABS      │           │
-        └──────────┴───────────┴───────────┘
-    */
-
     grid-template-columns:
         minmax(0, 1fr)
         minmax(0, 1fr)
         300px;
 
-    /*
-        Slightly increased image height
-        from 220 / 80 / 180
-        to 235 / 90 / 195
-    */
-
     grid-template-rows:
-        235px
-        90px
-        195px;
+        320px
+        135px
+        255px;
+
+    gap: 14px;
 }
 
 
@@ -352,16 +347,10 @@
 
 
 /* =========================================================
-   FILTERED GALLERY
+   FILTERED GALLERY - DESKTOP
 ========================================================= */
 
 .kaal-action-gallery.is-filtered {
-
-    /*
-        When a filter is selected,
-        items start from the LEFT.
-    */
-
     grid-template-columns:
         repeat(3, minmax(0, 1fr));
 
@@ -455,9 +444,7 @@
     }
 
 
-    /* =============================================
-       FILTER
-    ============================================= */
+    /* FILTER */
 
     .kaal-action-filters {
         height: 42px;
@@ -485,12 +472,9 @@
     }
 
 
-    /* =============================================
-       ALL
-    ============================================= */
+    /* ALL */
 
     .kaal-action-gallery.is-all {
-
         grid-template-columns:
             minmax(0, 1fr)
             minmax(0, 1fr)
@@ -505,12 +489,9 @@
     }
 
 
-    /* =============================================
-       FILTERED
-    ============================================= */
+    /* FILTERED */
 
     .kaal-action-gallery.is-filtered {
-
         grid-template-columns:
             repeat(3, minmax(0, 1fr));
 
@@ -547,6 +528,8 @@
     .kaal-action-container {
         width: 100%;
         max-width: none;
+
+        box-sizing: border-box;
     }
 
 
@@ -564,7 +547,7 @@
 
         margin-bottom: 9px;
 
-        font-size: 7px;
+        font-size: 11px;
         letter-spacing: 0.2px;
     }
 
@@ -586,182 +569,265 @@
     .kaal-action-description {
         margin-top: 9px;
 
-        font-size: 9px;
+        font-size: 14px;
 
         line-height: 1.45;
     }
 
 
     /* =====================================================
-       FILTER
+       MOBILE FILTERS
+       
+       4 BUTTONS FIRST ROW
+       5TH BUTTON SECOND ROW
+       NO HORIZONTAL SCROLL
     ===================================================== */
 
-    .kaal-action-filters {
-        width: 100%;
+    .kaal-action-container .kaal-action-filters {
+        width: 100% !important;
+        max-width: 100% !important;
 
-        height: 27px;
+        height: auto !important;
+        min-height: 0 !important;
 
-        overflow-x: auto;
+        display: flex !important;
 
-        scrollbar-width: none;
-    }
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
 
+        align-items: stretch !important;
+        justify-content: flex-start !important;
 
-    .kaal-action-filters::-webkit-scrollbar {
-        display: none;
-    }
+        gap: 6px !important;
 
+        margin: 0 !important;
+        padding: 0 !important;
 
-    .kaal-action-filters button {
-        min-width: auto;
+        background: transparent !important;
 
-        padding: 0 10px;
+        border: none !important;
 
-        font-size: 6.5px;
+        overflow: visible !important;
 
-        flex: 0 0 auto;
+        box-sizing: border-box !important;
     }
 
 
     /* =====================================================
-       MOBILE ALL GALLERY
+       MOBILE BUTTONS
+
+       IMPORTANT:
+       These selectors intentionally include
+       nth-child because the desktop widths use
+       nth-child + !important in the old stylesheet.
     ===================================================== */
 
-    .kaal-action-gallery.is-all {
+    .kaal-action-container
+    .kaal-action-filters
+    button {
+        height: 38px !important;
+        min-height: 38px !important;
 
-        width: 100%;
+        min-width: 0 !important;
 
-        margin-top: 20px;
+        margin: 0 !important;
 
-        grid-template-columns:
-            1fr
-            1fr;
+        padding: 0 4px !important;
 
-        grid-template-rows:
-            225px
-            108px
-            108px;
+        display: flex !important;
 
-        gap: 5px;
+        align-items: center !important;
+        justify-content: center !important;
+
+        flex: 0 0 calc(25% - 4.5px) !important;
+
+        width: calc(25% - 4.5px) !important;
+        max-width: calc(25% - 4.5px) !important;
+
+        box-sizing: border-box !important;
+
+        border: 1px solid #d4dce5 !important;
+
+        border-radius: 0 !important;
+
+        background: #ffffff !important;
+
+        color: #64748b !important;
+
+        font-family: "Source Sans 3", sans-serif !important;
+
+        font-size: 10px !important;
+        font-weight: 800 !important;
+
+        line-height: 1 !important;
+
+        white-space: nowrap !important;
+
+        overflow: hidden !important;
+
+        text-overflow: clip !important;
+
+        cursor: pointer !important;
     }
 
 
     /* =====================================================
-       INTERNSHIP
+       FORCE MOBILE WIDTHS OVER DESKTOP NTH-CHILD
     ===================================================== */
 
-    .kaal-action-gallery.is-all
-    .kaal-action-item.large {
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(1),
 
-        grid-column: 1 / 3;
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(2),
 
-        grid-row: 1;
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(3),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(4),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(5) {
+
+        width: calc(25% - 4.5px) !important;
+
+        max-width: calc(25% - 4.5px) !important;
+
+        min-width: 0 !important;
+
+        flex: 0 0 calc(25% - 4.5px) !important;
     }
 
 
     /* =====================================================
-       STUDENTS
+       MOBILE ACTIVE BUTTON
     ===================================================== */
 
-    .kaal-action-gallery.is-all
-    .kaal-action-item.students {
+    .kaal-action-container
+    .kaal-action-filters
+    button.active {
+        background: #278fd0 !important;
 
-        grid-column: 1;
+        border-color: #278fd0 !important;
 
-        grid-row: 2;
+        color: #ffffff !important;
     }
 
 
     /* =====================================================
-       CAMPUS
+       MOBILE HOVER
     ===================================================== */
 
-    .kaal-action-gallery.is-all
-    .kaal-action-item.campus {
+    .kaal-action-container
+    .kaal-action-filters
+    button:hover {
+        background: #ffffff !important;
 
-        grid-column: 2;
+        color: #168bd1 !important;
+    }
 
-        grid-row: 2;
+
+    .kaal-action-container
+    .kaal-action-filters
+    button.active:hover {
+        background: #278fd0 !important;
+
+        border-color: #278fd0 !important;
+
+        color: #ffffff !important;
     }
 
 
     /* =====================================================
-       EQUIPMENT
+       MOBILE GALLERY
+       
+       ONE COLUMN
+       FULL WIDTH
     ===================================================== */
 
-    .kaal-action-gallery.is-all
-    .kaal-action-item.equipment {
-
-        grid-column: 1;
-
-        grid-row: 3;
-    }
-
-
-    /* =====================================================
-       CAMPUS LABS
-    ===================================================== */
-
-    .kaal-action-gallery.is-all
-    .kaal-action-item.campus-labs {
-
-        grid-column: 2;
-
-        grid-row: 3;
-    }
-
-
-    /* =====================================================
-       FILTERED MOBILE
-    ===================================================== */
-
+    .kaal-action-gallery,
+    .kaal-action-gallery.is-all,
     .kaal-action-gallery.is-filtered {
 
-        width: 100%;
+        width: 100% !important;
+        max-width: 100% !important;
 
-        margin-top: 20px;
+        margin-top: 20px !important;
 
-        grid-template-columns:
-            1fr
-            1fr;
+        display: grid !important;
 
-        grid-template-rows:
-            180px;
+        grid-template-columns: 1fr !important;
 
-        grid-auto-rows:
-            180px;
+        grid-template-rows: none !important;
 
-        gap: 5px;
+        grid-auto-rows: auto !important;
+
+        gap: 5px !important;
+
+        overflow: visible !important;
+
+        box-sizing: border-box !important;
     }
 
 
     /* =====================================================
-       FILTERED ITEMS
+       RESET ALL DESKTOP GRID POSITIONS
     ===================================================== */
 
-    .kaal-action-gallery.is-filtered
-    .kaal-action-item.filtered {
+    .kaal-action-gallery.is-all .kaal-action-item,
+    .kaal-action-gallery.is-filtered .kaal-action-item {
 
-        grid-column: auto;
-        grid-row: auto;
+        grid-column: 1 !important;
 
-        width: 100%;
-        height: 100%;
+        grid-row: auto !important;
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        height: 220px !important;
+
+        min-height: 0 !important;
+
+        box-sizing: border-box !important;
     }
 
 
     /* =====================================================
-       LABEL
+       MOBILE IMAGE
+    ===================================================== */
+
+    .kaal-action-item > img {
+        width: 100% !important;
+
+        height: 100% !important;
+
+        display: block !important;
+
+        object-fit: cover !important;
+
+        object-position: center !important;
+    }
+
+
+    /* =====================================================
+       MOBILE IMAGE LABEL
     ===================================================== */
 
     .kaal-action-image-label {
+        left: 8px !important;
 
-        left: 6px;
-        bottom: 6px;
+        bottom: 8px !important;
 
-        gap: 3px;
+        gap: 4px !important;
 
-        font-size: 5.5px;
+        font-size: 6px !important;
     }
 
 
@@ -770,13 +836,13 @@
     ===================================================== */
 
     .kaal-action-logo {
+        width: 12px !important;
 
-        width: 11px !important;
-        height: 11px !important;
+        height: 12px !important;
 
-        flex: 0 0 11px;
+        flex: 0 0 12px !important;
 
-        object-fit: contain;
+        object-fit: contain !important;
     }
 }
 
@@ -799,191 +865,94 @@
 
 
     .kaal-action-description {
-        font-size: 8px;
+        font-size: 14px;
     }
 
 
-    .kaal-action-gallery.is-all {
+    /* =============================================
+       FILTERS
+    ============================================= */
 
-        grid-template-rows:
-            205px
-            100px
-            100px;
-    }
-
-
-    .kaal-action-gallery.is-filtered {
-
-        grid-template-rows:
-            160px;
-
-        grid-auto-rows:
-            160px;
-    }
-
-
-    .kaal-action-logo {
-
-        width: 10px !important;
-        height: 10px !important;
-
-        flex-basis: 10px;
-    }
-}
-/* =========================================================
-   KAAL IN ACTION - FILTER BUTTONS
-   EXACT SPACING
-========================================================= */
-
-.kaal-action-container .kaal-action-filters {
-    width: max-content !important;
-    height: 42px !important;
-
-    display: flex !important;
-    align-items: stretch !important;
-
-    gap: 10px !important;
-
-    background: transparent !important;
-
-    border: none !important;
-
-    overflow: visible !important;
-
-    box-sizing: border-box !important;
-}
-
-
-/* =========================================================
-   INDIVIDUAL BUTTON
-========================================================= */
-
-.kaal-action-container
-.kaal-action-filters
-button {
-    height: 42px !important;
-
-    min-width: 0 !important;
-
-    padding: 0 26px !important;
-
-    flex: 0 0 auto !important;
-
-    border: 1px solid #cfd8e3 !important;
-
-    background: #ffffff !important;
-
-    color: #4e5d70 !important;
-
-    font-family: "Source Sans 3", sans-serif !important;
-
-    font-size: 12px !important;
-    font-weight: 800 !important;
-
-    line-height: 1 !important;
-
-    box-sizing: border-box !important;
-
-    white-space: nowrap !important;
-
-    cursor: pointer !important;
-}
-
-
-/* =========================================================
-   BUTTON WIDTHS
-========================================================= */
-
-.kaal-action-container
-.kaal-action-filters
-button:nth-child(1) {
-    width: 76px !important;
-}
-
-.kaal-action-container
-.kaal-action-filters
-button:nth-child(2) {
-    width: 135px !important;
-}
-
-.kaal-action-container
-.kaal-action-filters
-button:nth-child(3) {
-    width: 136px !important;
-}
-
-.kaal-action-container
-.kaal-action-filters
-button:nth-child(4) {
-    width: 113px !important;
-}
-
-.kaal-action-container
-.kaal-action-filters
-button:nth-child(5) {
-    width: 136px !important;
-}
-
-
-/* =========================================================
-   ACTIVE BUTTON
-========================================================= */
-
-.kaal-action-container
-.kaal-action-filters
-button.active {
-    background: #278fd0 !important;
-    border-color: #278fd0 !important;
-    color: #ffffff !important;
-}
-
-
-/* =========================================================
-   HOVER
-========================================================= */
-
-.kaal-action-container
-.kaal-action-filters
-button:hover {
-    background: #f2f6fa !important;
-    color: #168bd1 !important;
-}
-
-
-/* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 700px) {
-
-    .kaal-action-container
-    .kaal-action-filters {
-        width: 100% !important;
-
-        height: 27px !important;
-
+    .kaal-action-container .kaal-action-filters {
         gap: 5px !important;
-
-        overflow-x: auto !important;
-        overflow-y: hidden !important;
-
-        border: none !important;
     }
 
 
     .kaal-action-container
     .kaal-action-filters
     button {
-        width: auto !important;
 
-        height: 27px !important;
+        height: 36px !important;
 
-        min-width: auto !important;
+        min-height: 36px !important;
 
-        padding: 0 10px !important;
+        font-size: 10px !important;
 
-        font-size: 6.5px !important;
+        flex-basis: calc(25% - 3.75px) !important;
 
-        flex: 0 0 auto !important;
+        width: calc(25% - 3.75px) !important;
+
+        max-width: calc(25% - 3.75px) !important;
+    }
+
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(1),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(2),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(3),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(4),
+
+    .kaal-action-container
+    .kaal-action-filters
+    button:nth-child(5) {
+
+        width: calc(25% - 3.75px) !important;
+
+        max-width: calc(25% - 3.75px) !important;
+
+        flex: 0 0 calc(25% - 3.75px) !important;
+    }
+
+
+    /* =============================================
+       GALLERY HEIGHT
+    ============================================= */
+
+    .kaal-action-gallery.is-all,
+    .kaal-action-gallery.is-filtered {
+
+        grid-template-rows: none !important;
+
+        grid-auto-rows: auto !important;
+    }
+
+
+    .kaal-action-gallery.is-all .kaal-action-item,
+    .kaal-action-gallery.is-filtered .kaal-action-item {
+
+        height: 200px !important;
+    }
+
+
+    /* =============================================
+       LOGO
+    ============================================= */
+
+    .kaal-action-logo {
+        width: 10px !important;
+
+        height: 10px !important;
+
+        flex-basis: 10px !important;
     }
 }

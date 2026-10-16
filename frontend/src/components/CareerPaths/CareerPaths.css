@@ -19,7 +19,7 @@
 
 .career-paths-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1132px;
 
     margin: 0 auto;
 
@@ -235,7 +235,7 @@
 
     font-family: "Source Sans 3", sans-serif;
 
-    font-size: 14px;
+    font-size: 16px;
 
     line-height: 1.65;
 }
@@ -415,7 +415,7 @@
 
     font-family: "Source Sans 3", sans-serif;
 
-    font-size: 16px;
+    font-size: 18px;
 
     line-height: 1.2;
 }
@@ -589,7 +589,7 @@
     .career-paths-label {
         margin-bottom: 15px;
 
-        font-size: 9px;
+        font-size: 13px;
 
         letter-spacing: 0.8px;
     }
@@ -602,7 +602,7 @@
     .career-paths-title {
         margin: 0;
 
-        font-size: 31px;
+        font-size: 42px;
 
         line-height: 1.05;
 
@@ -619,7 +619,7 @@
 
         margin-top: 18px;
 
-        font-size: 11px;
+        font-size: 16px;
 
         line-height: 1.5;
     }
@@ -689,7 +689,7 @@
     .career-feature-card h3 {
         margin: 1px 0 3px;
 
-        font-size: 11px;
+        font-size: 16px;
 
         line-height: 1.2;
     }
@@ -698,7 +698,7 @@
     .career-feature-card p {
         margin: 0;
 
-        font-size: 8px;
+        font-size: 13px;
 
         line-height: 1.4;
     }
@@ -728,7 +728,7 @@
     .career-card {
         width: 100%;
 
-        min-height: 132px;
+        min-height: 220px;
 
         padding: 12px 11px 11px;
 
@@ -743,8 +743,8 @@
     ===================================================== */
 
     .career-card-icon {
-        width: 30px;
-        height: 30px;
+        width: 50px;
+        height: 50px;
 
         margin-bottom: 11px;
 
@@ -765,7 +765,7 @@
     .career-card h3 {
         max-width: 100%;
 
-        font-size: 11px;
+        font-size: 22px;
 
         line-height: 1.15;
     }
@@ -778,7 +778,7 @@
     .career-demand {
         margin-top: 4px;
 
-        font-size: 7px;
+        font-size: 12px;
 
         line-height: 1.2;
     }
@@ -815,12 +815,12 @@
 
 
     .career-paths-title {
-        font-size: 29px;
+        font-size: 40px;
     }
 
 
     .career-paths-description {
-        font-size: 10px;
+        font-size: 15px;
     }
 
 
@@ -837,11 +837,11 @@
 
 
     .career-card h3 {
-        font-size: 10px;
+        font-size: 18px;
     }
 
 
     .career-demand {
-        font-size: 6.5px;
+        font-size: 12px;
     }
 }

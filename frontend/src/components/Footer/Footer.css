@@ -16,7 +16,7 @@
 
 .footer-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1132px;
     margin: 0 auto;
     padding: 0 30px 60px;
     display: grid;
@@ -161,7 +161,7 @@ background: #202b40;
 
     color: #ffffff;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 
     line-height: 1;
@@ -329,7 +329,7 @@ background: #202b40;
 
 .footer-bottom {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1132px;
     margin: 0 auto;
     padding: 30px;
     border-top: 1px solid #e1e5eb;
@@ -622,7 +622,7 @@ background: #202b40;
     }
 
     .brochure-text {
-        font-size: 11px;
+        font-size: 13px;
         font-weight: 700;
     }
 
@@ -1025,7 +1025,7 @@ background: #202b40;
     }
 
     .brochure-text {
-        font-size: 11px;
+        font-size: 13px;
     }
 
 

@@ -2,6 +2,9 @@ import { Routes, Route } from "react-router-dom";
 
 import Home from "../pages/Home/Home";
 import CourseDetails from "../pages/CourseDetails/CourseDetails";
+import Placements from "../pages/Placements/Placements";
+import Faculty from "../pages/Faculty/Faculty";
+import CampusExperience from "../pages/CampusExperience/CampusExperience";
 import NotFound from "../pages/NotFound";
 
 function AppRoutes() {
@@ -14,6 +17,18 @@ function AppRoutes() {
             <Route
                 path="/courses/:slug"
                 element={<CourseDetails />}
+            />
+            <Route
+                path="/placements"
+                element={<Placements />}
+            />
+            <Route
+                path="/faculty"
+                element={<Faculty />}
+            />
+            <Route
+                path="/campus-experience"
+                element={<CampusExperience />}
             />
 
             {/* 404 */}

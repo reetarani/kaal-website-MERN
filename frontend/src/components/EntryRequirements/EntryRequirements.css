@@ -16,7 +16,7 @@
 
 .entry-requirements-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1132px;
     margin: 0 auto;
 }
 
@@ -437,7 +437,7 @@
 
     .requirement-item p,
     .guidance-content p {
-        font-size: 16px;
+        font-size: 18px;
     }
 
 
@@ -470,7 +470,7 @@
 
         margin-bottom: 15px;
 
-        font-size: 10px;
+        font-size: 11px;
 
         letter-spacing: 0.8px;
     }
@@ -569,12 +569,12 @@
     .requirement-item h3 {
         margin-bottom: 10px;
 
-        font-size: 14px;
+        font-size: 18px;
     }
 
 
     .requirement-item p {
-        font-size: 12px;
+        font-size: 16px;
 
         line-height: 1.5;
     }
@@ -587,7 +587,7 @@
     .guidance-header {
         min-height: 68px;
         padding: 0 14px;
-        font-size: 14px;
+        font-size: 18px;
     }
 
 
@@ -612,7 +612,7 @@
 
 
     .guidance-content p {
-        font-size: 12px;
+        font-size: 16px;
 
         line-height: 1.55;
     }
@@ -659,7 +659,7 @@
         padding-left: 10px;
         padding-right: 10px;
 
-        font-size: 13px;
+        font-size: 18px;
     }
 
 

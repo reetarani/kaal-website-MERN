@@ -376,7 +376,7 @@
 .course-tabs-sticky {
     position: fixed !important;
 
-    top: 96px;
+    top: 75px;
 
     left: 50%;
 
@@ -552,7 +552,7 @@
 
 
     .course-info-label {
-        font-size: 12px;
+        font-size: 16px;
     }
 
 
@@ -574,12 +574,12 @@
 
 
     .schedule-item strong {
-        font-size: 14px;
+        font-size: 16px;
     }
 
 
     .schedule-item small {
-        font-size: 11px;
+        font-size: 14px;
     }
 
 
@@ -691,7 +691,7 @@
 
         color: #64748b;
 
-        font-size: 8px;
+        font-size: 16px;
 
         font-weight: 800;
 
@@ -776,7 +776,7 @@
 
         color: #172033;
 
-        font-size: 9px;
+        font-size: 16px;
 
         font-weight: 800;
 
@@ -797,7 +797,7 @@
 
         color: #64748b;
 
-        font-size: 7px;
+        font-size: 14px;
 
         line-height: 1.2;
 
@@ -874,7 +874,7 @@
 
         color: #64748b;
 
-        font-size: 9px;
+        font-size: 14px;
 
         line-height: 1.35;
     }
@@ -922,7 +922,7 @@
     .course-info-block:nth-child(4) .course-info-label {
         margin-bottom: 11px;
 
-        font-size: 7px;
+        font-size: 16px;
 
         letter-spacing: 1px;
     }
@@ -936,7 +936,7 @@
     .course-info-block:nth-child(4) h3 {
         margin: 0 0 5px;
 
-        font-size: 15px;
+        font-size: 22px;
 
         line-height: 1.1;
     }
@@ -946,7 +946,7 @@
     .course-info-block:nth-child(4) p {
         margin: 0;
 
-        font-size: 8px;
+        font-size: 14px;
 
         line-height: 1.2;
     }
@@ -958,7 +958,7 @@
 
     .course-tabs-container {
         position: relative;
-
+display: none;
         width: 100%;
         max-width: none;
 
@@ -1138,12 +1138,12 @@
 
 
     .eligibility-block p {
-        font-size: 8px;
+        font-size: 14px;
     }
 
 
     .course-info-block:nth-child(3) h3,
     .course-info-block:nth-child(4) h3 {
-        font-size: 14px;
+        font-size: 16px;
     }
 }

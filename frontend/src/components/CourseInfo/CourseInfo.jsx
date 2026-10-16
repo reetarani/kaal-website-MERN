@@ -376,11 +376,11 @@ function CourseInfo() {
 
                             <div>
                                 <strong>
-                                    9 Months
+                                    04 January 2027
                                 </strong>
 
                                 <small>
-                                    Full-time
+                                    Evening
                                 </small>
                             </div>
 
@@ -414,7 +414,7 @@ function CourseInfo() {
 
                             <div>
                                 <strong>
-                                    10:00 AM – 5:00 PM
+                                    05:00 PM – 9:00 PM
                                 </strong>
 
                                 <small>
