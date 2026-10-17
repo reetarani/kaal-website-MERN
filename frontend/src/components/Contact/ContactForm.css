@@ -1,0 +1,360 @@
+```css
+/* =========================
+   FORM CARD
+========================= */
+
+.get-in-touch-form-card {
+    width: 100%;
+    min-width: 0;
+    padding: 30px 26px 32px;
+    background: #ffffff;
+    border: 1px solid #dce4ed;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(24, 43, 65, 0.04);
+    box-sizing: border-box;
+}
+
+.get-in-touch-form-label {
+    display: block;
+    margin-bottom: 13px;
+    color: #8d9bb0;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.get-in-touch-form-title {
+    margin: 0 0 10px;
+    color: #142238;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.get-in-touch-form-description {
+    margin: 0 0 7px;
+    color: #71829a;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.get-in-touch-form-note {
+    margin: 0 0 24px;
+    color: #8b9aaf;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+/* =========================
+   INPUT GRID
+========================= */
+
+.get-in-touch-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px 14px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 8px;
+}
+
+.contact-field label {
+    color: #142238;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 1px solid #d6e0eb;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #25364d;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-field input,
+.contact-field select {
+    height: 38px;
+    padding: 0 12px;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: #98a5b7;
+    opacity: 1;
+}
+
+.contact-field select {
+    cursor: pointer;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    border-color: #7aee63;
+    box-shadow: 0 0 0 3px rgba(122, 238, 99, 0.13);
+}
+
+.contact-enquiry-field {
+    margin-top: 0;
+}
+
+/* =========================
+   COURSE BUTTONS
+========================= */
+
+.contact-course-selector {
+    min-width: 0;
+}
+
+.contact-course-heading {
+    margin: 0 0 11px;
+    color: #142238;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.contact-course-heading span {
+    color: #8b9aaf;
+    font-size: 9px;
+    font-weight: 400;
+}
+
+.contact-course-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.contact-course-button {
+    min-height: 30px;
+    padding: 0 11px;
+    border: 1px solid #d9e2ec;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #142238;
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.contact-course-button:hover {
+    border-color: #55c948;
+}
+
+.contact-course-button.active {
+    border-color: #04a34e;
+    background: #04a34e;
+    color: #ffffff;
+}
+
+.contact-course-button.help-me-choose {
+    border-color: #83d96c;
+    background: #eff9e9;
+    color: #277c2a;
+}
+
+.contact-course-button.help-me-choose.active {
+    background: #04a34e;
+    border-color: #04a34e;
+    color: #ffffff;
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.contact-message-field {
+    position: relative;
+    gap: 8px;
+}
+
+.contact-field textarea {
+    display: block;
+    height: 85px;
+    min-height: 85px;
+    resize: vertical;
+    padding: 12px;
+    line-height: 1.5;
+}
+
+.contact-message-hint {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    top: 61px;
+    margin: 0;
+    color: #71829a;
+    font-size: 10px;
+    line-height: 1.5;
+    pointer-events: none;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.send-message-button {
+    width: 100%;
+    min-height: 41px;
+    margin-top: 3px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border: 0;
+    border-radius: 8px;
+    background: #79fa5b;
+    color: #102138;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.send-message-button:hover {
+    background: #65ee49;
+}
+
+.send-message-button:active {
+    transform: translateY(1px);
+}
+
+.send-message-button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.send-message-arrow {
+    font-size: 15px;
+    line-height: 1;
+}
+
+.form-submit-message {
+    margin: 0;
+    color: #277c2a;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+    .get-in-touch-form-card {
+        padding: 25px 20px;
+    }
+
+    .get-in-touch-form-title {
+        font-size: 20px;
+    }
+
+    .contact-fields-grid {
+        gap: 15px 10px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+    .get-in-touch-form-card {
+        padding: 25px 20px;
+        border-radius: 14px;
+    }
+
+    .get-in-touch-form-title {
+        font-size: 22px;
+    }
+
+    .get-in-touch-form-description {
+        font-size: 14px;
+    }
+
+    .get-in-touch-form-note {
+        margin-bottom: 22px;
+    }
+
+    .contact-fields-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .contact-field label,
+    .contact-course-heading {
+        font-size: 12px;
+    }
+
+    .contact-field input,
+    .contact-field select {
+        height: 44px;
+        font-size: 13px;
+    }
+
+    .contact-course-button {
+        min-height: 36px;
+        font-size: 10px;
+    }
+
+    .contact-field textarea {
+        height: 110px;
+        min-height: 110px;
+        font-size: 13px;
+    }
+
+    .contact-message-hint {
+        top: 73px;
+        font-size: 10px;
+    }
+
+    .send-message-button {
+        min-height: 44px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .get-in-touch-form-card {
+        padding: 22px 15px;
+    }
+
+    .get-in-touch-form-title {
+        font-size: 20px;
+    }
+
+    .contact-course-buttons {
+        gap: 6px;
+    }
+
+    .contact-course-button {
+        padding: 0 9px;
+    }
+}
+```

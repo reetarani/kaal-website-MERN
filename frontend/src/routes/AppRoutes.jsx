@@ -5,6 +5,9 @@ import CourseDetails from "../pages/CourseDetails/CourseDetails";
 import Placements from "../pages/Placements/Placements";
 import Faculty from "../pages/Faculty/Faculty";
 import CampusExperience from "../pages/CampusExperience/CampusExperience";
+import Student from "../pages/Student/Student";
+import InternationalCourse from "../pages/InternationalCourse/InternationalCourse";
+import Contact from "../pages/Contact/Contact";
 import NotFound from "../pages/NotFound";
 
 function AppRoutes() {
@@ -29,6 +32,18 @@ function AppRoutes() {
             <Route
                 path="/campus-experience"
                 element={<CampusExperience />}
+            />
+            <Route
+                path="/student"
+                element={<Student />}
+            />
+            <Route
+                path="/international-course"
+                element={<InternationalCourse />}
+            />
+            <Route
+                path="/contact"
+                element={<Contact />}
             />
 
             {/* 404 */}

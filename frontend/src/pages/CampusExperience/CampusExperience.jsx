@@ -32,7 +32,7 @@ const STEPS = [
                 value: "other",
                 title: "Other",
                 description: "I’d like to discover KAAL.",
-                icon: "▦",
+                icon: "/images/user.png",
             },
         ],
     },

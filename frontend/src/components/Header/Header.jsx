@@ -200,7 +200,7 @@ function Header() {
                         Campus Experience
                     </a>
 
-                    <a href="#">
+                    <a href="/student">
                         Students
                     </a>
 
@@ -208,7 +208,7 @@ function Header() {
                         Alumni
                     </a>
 
-                    <a href="#">
+                    <a href="/contact">
                         Get in Touch
                     </a>
 
@@ -227,7 +227,7 @@ function Header() {
                     ========================================= */}
 
                     <a
-                        href="#"
+                        href="/international-course"
                         className="international-button"
                     >
 
@@ -413,7 +413,7 @@ function Header() {
                     </a>
 
                     <a
-                        href="#"
+                        href="/student"
                         onClick={closeMenu}
                     >
                         Students
@@ -427,7 +427,7 @@ function Header() {
                     </a>
 
                     <a
-                        href="#"
+                        href="/contact"
                         onClick={closeMenu}
                     >
                         Get in Touch

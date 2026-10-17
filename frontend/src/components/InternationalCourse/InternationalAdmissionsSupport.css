@@ -1,0 +1,239 @@
+
+.international-admissions-support {
+    width: 100%;
+    overflow: hidden;
+    background: #030718;
+    color: #ffffff;
+}
+
+.international-admissions-support *,
+.international-admissions-support *::before,
+.international-admissions-support *::after {
+    box-sizing: border-box;
+}
+
+.international-admissions-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    min-height: 500px;
+    margin: 0 auto;
+    padding: 64px 0 54px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left content */
+.international-admissions-content {
+    min-width: 0;
+}
+
+.international-admissions-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 11px;
+    background: #e9f7ef;
+    color: #168653;
+}
+
+.international-admissions-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.international-admissions-eyebrow {
+    margin: 22px 0 12px;
+    color: #d0d7e4;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    line-height: 1.5;
+}
+
+.international-admissions-content h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(22px, 3.1vw, 32px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+}
+
+.international-admissions-description {
+    margin: 13px 0 0;
+    color: #e0e4ee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.international-admissions-button {
+    min-height: 46px;
+    margin-top: 22px;
+    padding: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    background: #83ff62;
+    color: #071323;
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.international-admissions-button:hover {
+    background: #a0ff89;
+}
+
+/* Right image and help card */
+.international-admissions-visual {
+    min-width: 0;
+    width: 100%;
+}
+
+.international-admissions-photo {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 14px 14px 0 0;
+    background: #152039;
+}
+
+.international-admissions-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
+.international-admissions-help-card {
+    padding: 24px 25px 22px;
+    border-radius: 15px;
+    background: #ffffff;
+    color: #172033;
+    margin-top: 40px
+}
+
+.international-admissions-help-card h3 {
+    margin: 0;
+    color: #218354;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    line-height: 1.5;
+}
+
+.international-admissions-underline {
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin-top: 10px;
+    background: #83ff62;
+}
+
+.international-admissions-help-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.international-admissions-help-card li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #455064;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.international-admissions-check {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e8f5ed;
+    color: #218354;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .international-admissions-container {
+        gap: 32px;
+    }
+
+    .international-admissions-content h2 {
+        font-size: 24px;
+    }
+
+    .international-admissions-help-card {
+        padding: 22px 19px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .international-admissions-container {
+        width: calc(100% - 36px);
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 44px 0;
+    }
+
+    .international-admissions-content h2 {
+        font-size: 30px;
+    }
+
+    .international-admissions-description {
+        font-size: 15px;
+    }
+
+    .international-admissions-button {
+        min-height: 42px;
+        max-width: 100%;
+        font-size: 10px;
+    }
+
+    .international-admissions-photo {
+        height: 200px;
+    }
+
+    .international-admissions-help-card {
+        padding: 24px 20px;
+    }
+
+    .international-admissions-help-card li {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .international-admissions-content h2 {
+        font-size: 24px;
+    }
+
+    .international-admissions-photo {
+        height: 160px;
+    }
+
+    .international-admissions-button {
+        padding: 0 11px;
+        font-size: 12px;
+    }
+}

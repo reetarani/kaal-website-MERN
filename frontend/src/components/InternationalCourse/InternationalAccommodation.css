@@ -1,0 +1,290 @@
+
+.international-accommodation {
+    width: 100%;
+    padding: 64px 24px;
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #ffffff 8%,
+        #F2F9F5 48%,
+        #F2F9F5 100%
+    );
+    color: #172c22;
+}
+
+.international-accommodation *,
+.international-accommodation *::before,
+.international-accommodation *::after {
+    box-sizing: border-box;
+}
+
+.international-accommodation-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* Heading and introduction */
+.international-accommodation-header {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.international-accommodation-heading {
+    min-width: 0;
+}
+
+.international-accommodation-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 24px;
+    color: #27834c;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.international-accommodation-eyebrow span {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #27834c;
+}
+
+.international-accommodation-heading h2 {
+    margin: 0;
+    color: #172c22;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+}
+
+.international-accommodation-intro {
+    margin: 0;
+    color: #687b70;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.international-accommodation-summary {
+    margin: 24px 0 24px;
+    color: #24372d;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Three cards */
+.international-accommodation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.international-accommodation-card {
+    min-width: 0;
+    min-height: 317px;
+    padding: 30px;
+    border: 1px solid #d1e4d7;
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow: 0 12px 32px rgba(30, 74, 48, 0.035);
+}
+
+.international-accommodation-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 22px;
+    background: #e0f3e4;
+    color: #27834c;
+}
+
+.international-accommodation-icon svg {
+    width: 29px;
+    height: 29px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.international-accommodation-card h3 {
+    margin: 24px 0 16px;
+    color: #172c22;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.international-accommodation-card p {
+    margin: 0;
+    color: #687b70;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Bottom information note */
+.international-accommodation-note {
+    min-height: 94px;
+    margin-top: 20px;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 24px;
+    background: #edf5ef;
+}
+
+.international-accommodation-note > span {
+    width: 5px;
+    min-height: 54px;
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #27834c;
+}
+
+.international-accommodation-note p {
+    margin: 0;
+    color: #24372d;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .international-accommodation {
+        padding: 48px 22px;
+    }
+
+    .international-accommodation-header {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .international-accommodation-eyebrow {
+        margin-bottom: 16px;
+    }
+
+    .international-accommodation-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .international-accommodation-card {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .international-accommodation-card:last-child {
+        grid-column: 1 / -1;
+        min-height: auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .international-accommodation {
+        padding: 38px 18px;
+    }
+
+    .international-accommodation-header {
+        gap: 16px;
+    }
+
+    .international-accommodation-eyebrow {
+        gap: 9px;
+        margin-bottom: 15px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .international-accommodation-eyebrow span {
+        width: 8px;
+        height: 8px;
+    }
+
+    .international-accommodation-heading h2 {
+        font-size: 30px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+
+    .international-accommodation-intro {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .international-accommodation-summary {
+        margin: 20px 0;
+        font-size: 15px;
+    }
+
+    .international-accommodation-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .international-accommodation-card,
+    .international-accommodation-card:last-child {
+        grid-column: auto;
+        min-height: auto;
+        padding: 25px;
+        border-radius: 22px;
+    }
+
+    .international-accommodation-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 18px;
+    }
+
+    .international-accommodation-card h3 {
+        margin: 20px 0 10px;
+        font-size: 22px;
+    }
+
+    .international-accommodation-card p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .international-accommodation-note {
+        min-height: auto;
+        margin-top: 16px;
+        padding: 20px 18px;
+        align-items: stretch;
+        gap: 14px;
+        border-radius: 18px;
+    }
+
+    .international-accommodation-note > span {
+        min-height: 100%;
+    }
+
+    .international-accommodation-note p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 380px) {
+    .international-accommodation {
+        padding: 32px 14px;
+    }
+
+    .international-accommodation-heading h2 {
+        font-size: 27px;
+    }
+
+    .international-accommodation-card {
+        padding: 21px;
+    }
+}

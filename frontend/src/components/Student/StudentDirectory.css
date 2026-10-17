@@ -1,0 +1,529 @@
+/* =========================================
+   STUDENT DIRECTORY
+========================================= */
+
+.student-directory {
+    width: 100%;
+    padding: 55px 24px 70px;
+    background: #f2f5f7;
+    color: #111a2e;
+    font-family: "Source Sans 3", sans-serif;
+    box-sizing: border-box;
+}
+
+.student-directory *,
+.student-directory *::before,
+.student-directory *::after {
+    box-sizing: border-box;
+}
+
+.student-directory-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.student-directory-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 27px;
+}
+
+.student-directory-eyebrow {
+    margin: 0 0 13px;
+    color: #12843d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.student-directory-header h2 {
+    margin: 0;
+    color: #111a2e;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+}
+
+.student-directory-subtitle {
+    margin: 0 0 4px;
+    color: #788397;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* BATCH TABS */
+
+.student-batch-tabs {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    padding: 8px;
+    overflow-x: auto;
+    border: 1px solid #e0e8e1;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(17, 26, 46, 0.04);
+    scrollbar-width: thin;
+}
+
+.student-batch-tab {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid #e0e8e1;
+    border-radius: 9px;
+    background: #fff;
+    color: #253328;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.student-batch-tab.active {
+    border-color: #10182b;
+    background: #10182b;
+    color: #fff;
+    font-weight: 700;
+}
+
+.student-batch-tab:not(.active):hover {
+    border-color: #159447;
+    color: #12843d;
+}
+
+/* BATCH INFORMATION */
+
+.student-directory-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 25px 0 48px;
+}
+
+.student-directory-meta p {
+    margin: 0;
+    color: #788397;
+    font-size: 13px;
+}
+
+.student-directory-meta strong {
+    color: #111a2e;
+}
+
+.student-directory-meta > span {
+    color: #788397;
+    font-size: 11px;
+}
+
+/* STUDENT GRID */
+
+.student-directory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 16px;
+}
+
+/* CARD */
+
+.student-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(17, 26, 46, 0.035);
+}
+
+.student-card-green {
+    background: linear-gradient(
+        180deg,
+        #edf4e9 0,
+        #edf4e9 45%,
+        #fff 45%,
+        #fff 100%
+    );
+}
+
+.student-card-blue {
+    background: linear-gradient(
+        180deg,
+        #eaf0f8 0,
+        #eaf0f8 45%,
+        #fff 45%,
+        #fff 100%
+    );
+}
+
+.student-card-featured {
+    padding: 0 0 16px;
+    border-color: #f0bd39;
+    background: #fffdf4;
+}
+
+/* PHOTO */
+
+/* STUDENT PHOTO — FULL WIDTH */
+.student-card-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background: #f1f4f6;
+}
+
+.student-card-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center top;
+}
+
+/* STUDENT DETAILS */
+
+.student-card-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 16px 17px 14px;
+}
+
+.student-card-info h3 {
+    margin: 0 0 24px;
+    color: #111a2e;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.student-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #edf0f1;
+}
+
+.student-card-footer > span {
+    color: #1c6ba9;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.student-card-footer small {
+    color: #8791a1;
+    font-size: 12px;
+    text-align: right;
+}
+
+/* FEATURED AWARD */
+
+.student-card-featured .student-card-photo {
+    height: 220px;
+}
+
+.student-card-featured .student-card-photo img {
+    width: 72%;
+}
+
+.student-award {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 16px 0;
+    padding: 14px 12px;
+    border: 1px solid #efc65d;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #fff, #fff5cb);
+}
+
+.student-award-icon {
+    display: flex;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f0c34d;
+    border-radius: 50%;
+    background: #fff;
+    font-size: 20px;
+}
+
+.student-award-content {
+    min-width: 0;
+}
+
+.student-award-content h3 {
+    margin: 0 0 3px;
+    color: #111a2e;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.student-award-content p {
+    margin: 0 0 5px;
+    color: #677286;
+    font-size: 12px;
+}
+
+.student-award-content span {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    background: #ffe9a5;
+    color: #765516;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .student-directory {
+        padding: 45px 20px 55px;
+    }
+
+    .student-directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .student-card-photo,
+    .student-card-featured .student-card-photo {
+        height: 220px;
+    }
+
+    .student-directory-meta {
+        margin-bottom: 30px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .student-directory {
+        padding: 35px 16px 45px;
+    }
+
+    .student-directory-header {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .student-directory-eyebrow {
+        margin-bottom: 10px;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .student-directory-header h2 {
+        font-size: 25px;
+        line-height: 1.2;
+    }
+
+    .student-directory-subtitle {
+        margin-top: 10px;
+        font-size: 11px;
+        white-space: normal;
+    }
+
+    .student-batch-tabs {
+        gap: 5px;
+        padding: 6px;
+        border-radius: 11px;
+    }
+
+    .student-batch-tab {
+        min-height: 35px;
+        padding: 0 11px;
+        font-size: 10px;
+    }
+
+    .student-directory-meta {
+        margin: 22px 0;
+    }
+
+    .student-directory-meta p {
+        font-size: 11px;
+    }
+
+    .student-directory-meta > span {
+        font-size: 9px;
+    }
+
+    .student-directory-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .student-card-photo,
+    .student-card-featured .student-card-photo {
+        height: 260px;
+    }
+
+    .student-card-photo img,
+    .student-card-featured .student-card-photo img {
+        width: 72%;
+    }
+
+    .student-card-info {
+        padding: 15px;
+    }
+
+    .student-card-info h3 {
+        margin-bottom: 20px;
+        font-size: 21px;
+    }
+
+    .student-award {
+        margin: 12px 12px 0;
+        padding: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+    .student-directory-header h2 {
+        font-size: 23px;
+    }
+
+    .student-card-photo,
+    .student-card-featured .student-card-photo {
+        height: 230px;
+    }
+}
+/* FEATURED STUDENT CARD */
+.student-card-featured {
+    border: 1px solid #f0bd39;
+    border-radius: 15px;
+    background: #fffdf4;
+    overflow: hidden;
+}
+
+.student-card-featured .student-card-photo {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.student-card-featured .student-card-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* FEATURED AWARD */
+.student-card-featured .student-award {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px;
+    padding: 14px;
+    border: 1px solid #efc65d;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #fff, #fff5cb);
+}
+
+/* Full student photo - desktop and mobile */
+.student-card-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background: #f1f4f6;
+}
+
+.student-card-photo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center top;
+}
+
+/* Featured student card */
+.student-card-featured .student-card-photo {
+    width: 100%;
+    height: auto;
+}
+
+.student-card-featured .student-card-photo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .student-directory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .student-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .student-card-photo,
+    .student-card-featured .student-card-photo {
+        width: 100%;
+        height: auto;
+    }
+
+    .student-card-photo img,
+    .student-card-featured .student-card-photo img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .student-card-info h3,
+    .student-award-content h3 {
+        overflow-wrap: anywhere;
+        font-size: 21px;
+    }
+
+    .student-award {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px;
+        padding: 10px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+    .student-directory-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .student-card-photo img,
+    .student-card-featured .student-card-photo img {
+        width: 100%;
+        height: auto;
+    }
+}

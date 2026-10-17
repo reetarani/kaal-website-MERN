@@ -1,0 +1,263 @@
+
+/* International About section */
+.international-about {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 14px 24px 18px;
+    background: #f5f9f6;
+    color: #123026;
+}
+
+.international-about *,
+.international-about *::before,
+.international-about *::after {
+    box-sizing: border-box;
+}
+
+.international-about-container {
+    width: 100%;
+    max-width: 1132px;
+    min-height: 400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left decorative area */
+.international-about-heading {
+    position: relative;
+    min-width: 0;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 0;
+    isolation: isolate;
+}
+
+.international-about-circle {
+    position: absolute;
+    z-index: -2;
+    top: 50%;
+    left: 42%;
+    width: 335px;
+    height: 335px;
+    border: 1px solid rgba(31, 137, 89, 0.15);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.international-about-heading::before {
+    content: "";
+    position: absolute;
+    z-index: -3;
+    top: -100px;
+    left: -260px;
+    width: 585px;
+    height: 585px;
+    border-radius: 50%;
+    background: rgba(225, 235, 230, 0.3);
+}
+
+.international-about-dot {
+    position: absolute;
+    top: 65px;
+    right: 14%;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #168653;
+}
+
+.international-about-dotted-line {
+    position: absolute;
+    z-index: -1;
+    top: 105px;
+    left: 40%;
+    width: 235px;
+    border-top: 1px dashed rgba(31, 137, 89, 0.28);
+    transform: rotate(12deg);
+    transform-origin: left center;
+}
+
+.international-about-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 17px;
+    color: #218354;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.international-about-eyebrow span {
+    display: inline-block;
+    width: 19px;
+    height: 1px;
+    flex-shrink: 0;
+    background: #218354;
+}
+
+.international-about-heading h2 {
+    margin: 0;
+    color: #123026;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+/* Right content card */
+.international-about-card {
+    width: 100%;
+    max-width: 600px;
+    justify-self: end;
+    padding: 30px 32px;
+    border: 1px solid #dce8e0;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 8px 28px rgba(24, 61, 43, 0.05);
+}
+
+.international-about-intro {
+    margin: 0;
+    color: #30473c;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.international-about-intro strong {
+    color: #16392b;
+    font-weight: 800;
+}
+
+.international-about-description {
+    margin: 16px 0 0;
+    color: #75857d;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.international-about-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.international-about-button {
+    min-height: 50px;
+    padding: 0 17px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-radius: 30px;
+    background: #168653;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.international-about-button:hover {
+    background: #116c42;
+}
+
+.international-about-tagline {
+    color: #75857d;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .international-about-container {
+        gap: 32px;
+    }
+
+    .international-about-card {
+        padding: 24px;
+    }
+
+    .international-about-heading h2 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .international-about {
+        padding: 28px 18px;
+    }
+
+    .international-about-container {
+        max-width: 100%;
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .international-about-heading {
+        min-height: 170px;
+    }
+
+    .international-about-circle {
+        top: 50%;
+        left: 48%;
+        width: 230px;
+        height: 230px;
+    }
+
+    .international-about-heading::before {
+        top: -70px;
+        left: -100px;
+        width: 260px;
+        height: 260px;
+    }
+
+    .international-about-dot {
+        top: 20px;
+        right: 12%;
+    }
+
+    .international-about-dotted-line {
+        top: 80px;
+        left: 32%;
+        width: 180px;
+    }
+
+    .international-about-heading h2 {
+        font-size: 36px;
+    }
+
+    .international-about-card {
+        max-width: none;
+        padding: 22px 19px;
+        border-radius: 15px;
+    }
+
+    .international-about-intro {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    .international-about-description {
+        font-size: 15px;
+    }
+
+    .international-about-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .international-about-button {font-size: 14px; min-height: 40px;}
+}

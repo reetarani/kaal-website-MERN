@@ -1,0 +1,129 @@
+
+.next-chapter {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 54px 24px;
+    background: #0b1426;
+    color: #ffffff;
+}
+
+.next-chapter *,
+.next-chapter *::before,
+.next-chapter *::after {
+    box-sizing: border-box;
+}
+
+.next-chapter-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    align-items: center;
+    gap: 40px;
+}
+
+.next-chapter-eyebrow {
+    margin: 0 0 14px;
+    color: #8cff63;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.next-chapter-content h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1.2px;
+}
+
+.next-chapter-description {
+    margin: 18px 0 0;
+    color: #c1cad8;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.next-chapter-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.next-chapter-button {
+    width: 75%;
+    min-height: 52px;
+    padding: 0 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-radius: 50px;
+    background: #83ff62;
+    color: #071323;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 800;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.next-chapter-button:hover {
+    background: #a0ff88;
+    transform: translateY(-2px);
+}
+
+.next-chapter-link {
+    color: #c1cad8;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.next-chapter-link:hover {
+    color: #83ff62;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    .next-chapter {
+        padding: 38px 18px;
+    }
+
+    .next-chapter-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .next-chapter-eyebrow {
+        margin-bottom: 12px;
+        font-size: 9px;
+    }
+
+    .next-chapter-content h2 {
+        font-size: clamp(28px, 7vw, 36px);
+        line-height: 1.08;
+        letter-spacing: -0.8px;
+    }
+
+    .next-chapter-description {
+        margin-top: 12px;
+        font-size: 13px;
+    }
+
+    .next-chapter-actions {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .next-chapter-button {
+        min-height: 48px;
+        font-size: 12px;
+    }
+
+    .next-chapter-link {
+        font-size: 11px;
+    }
+}

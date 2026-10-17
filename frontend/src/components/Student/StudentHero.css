@@ -1,0 +1,242 @@
+```css
+/* =========================================
+   STUDENT HERO SECTION
+========================================= */
+
+.student-hero {
+    position: relative;
+    width: 100%;
+    padding: 60px 24px 26px;
+    overflow: hidden;
+    background: #ffffff;
+    color: #10182b;
+    font-family: "Source Sans 3", sans-serif;
+    box-sizing: border-box;
+}
+
+.student-hero *,
+.student-hero *::before,
+.student-hero *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.student-hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    max-width: 1132px;
+    min-height: 410px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.student-hero-content {
+    min-width: 0;
+    padding: 0;
+}
+
+.student-hero-eyebrow {
+    margin: 0 0 36px;
+    color: #12843d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3.5px;
+    line-height: 1.4;
+}
+
+.student-hero-content h1 {
+    margin: 0;
+    color: #10182b;
+    font-size: clamp(76px, 6.2vw, 78px);
+    font-weight: 900;
+    line-height: 1.03;
+    letter-spacing: -3.5px;
+}
+
+.student-hero-content h1 span {
+    color: #16a34a;
+}
+
+/* =========================================
+   RIGHT IMAGE
+========================================= */
+
+.student-hero-image {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    align-self: stretch;
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+}
+
+.student-hero-image img {
+    display: block;
+    width: 125%;
+    max-width: none;
+    height: 100%;
+    max-height: 410px;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: scale(1.15);
+    transform-origin: center bottom;
+}
+
+/* =========================================
+   BOTTOM GREY STRIP
+========================================= */
+
+.student-hero::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    height: 27px;
+    background: #f2f5f7;
+    content: "";
+    pointer-events: none;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+    .student-hero-container {
+        max-width: 1650px;
+        min-height: 450px;
+        gap: 45px;
+    }
+
+    .student-hero-content h1 {
+        font-size: 112px;
+    }
+
+    .student-hero-image img {
+        max-height: 470px;
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+    .student-hero {
+        padding: 50px 24px 24px;
+    }
+
+    .student-hero-container {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 24px;
+        min-height: 340px;
+    }
+
+    .student-hero-eyebrow {
+        margin-bottom: 26px;
+        font-size: 13px;
+        letter-spacing: 2.5px;
+    }
+
+    .student-hero-content h1 {
+        font-size: clamp(58px, 6.5vw, 82px);
+        line-height: 1.04;
+        letter-spacing: -2.5px;
+    }
+
+    .student-hero-image img {
+        max-height: 360px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+    .student-hero {
+        padding: 35px 20px 22px;
+    }
+
+    .student-hero-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        min-height: auto;
+    }
+
+    .student-hero-content {
+        width: 100%;
+    }
+
+    .student-hero-eyebrow {
+        margin-bottom: 20px;
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .student-hero-content h1 {
+        font-size: clamp(48px, 10vw, 68px);
+        line-height: 1.03;
+        letter-spacing: -1.8px;
+    }
+
+    .student-hero-image {
+        width: 100%;
+        min-height: 210px;
+        margin-top: 8px;
+    }
+
+    .student-hero-image img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    .student-hero::after {
+        height: 16px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+    .student-hero {
+        padding: 30px 16px 20px;
+    }
+
+    .student-hero-eyebrow {
+        margin-bottom: 17px;
+        font-size: 9px;
+        letter-spacing: 1.7px;
+    }
+
+    .student-hero-content h1 {
+        font-size: 43px;
+        line-height: 1.05;
+        letter-spacing: -1px;
+    }
+
+    .student-hero-image {
+        min-height: 175px;
+    }
+
+    .student-hero-image img {
+        max-height: 240px;
+    }
+}
+```

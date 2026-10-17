@@ -1,0 +1,208 @@
+
+.international-visa-support {
+    width: 100%;
+    padding: 40px 24px 48px;
+    background: #f0f5f9;
+    color: #101a2d;
+}
+
+.international-visa-support *,
+.international-visa-support *::before,
+.international-visa-support *::after {
+    box-sizing: border-box;
+}
+
+.international-visa-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+.international-visa-header {
+    margin-bottom: 27px;
+}
+
+.international-visa-header > p {
+    margin: 0 0 8px;
+    color: #168653;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.international-visa-header h2 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.international-visa-grid {
+    display: grid;
+    grid-template-columns: 0.88fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+}
+
+.international-visa-intro-card,
+.international-visa-help-card,
+.international-visa-notice {
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 10px 24px rgba(24, 44, 65, 0.04);
+}
+
+.international-visa-intro-card {
+    min-height: 296px;
+    padding: 26px 22px;
+}
+
+.international-visa-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #e0f4e2;
+    color: #23a45a;
+}
+
+.international-visa-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.international-visa-eyebrow {
+    margin: 17px 0 9px;
+    color: #168653;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.international-visa-intro-card h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.international-visa-description {
+    margin: 12px 0 0;
+    color: #52677e;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.international-visa-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.international-visa-help-card {
+    padding: 25px 23px 22px;
+}
+
+.international-visa-help-card > h3 {
+    margin: 0;
+    color: #32a965;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.international-visa-help-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 19px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.international-visa-help-card li {
+    display: grid;
+    grid-template-columns: 17px 1fr;
+    align-items: start;
+    gap: 10px;
+}
+
+.international-visa-help-card li > span {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e0f4e2;
+    color: #32a965;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.international-visa-help-card li p {
+    margin: 0;
+    color: #52677e;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.international-visa-notice {
+    padding: 18px 18px;
+    border-radius: 13px;
+    box-shadow: none;
+}
+
+.international-visa-notice p {
+    margin: 0;
+    padding-left: 13px;
+    border-left: 2px solid #4be58a;
+    color: #52677e;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Tablet */
+@media (max-width: 760px) {
+    .international-visa-support {
+        padding: 35px 20px;
+    }
+
+    .international-visa-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .international-visa-intro-card {
+        min-height: auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .international-visa-support {
+        padding: 30px 16px;
+    }
+
+    .international-visa-header h2 {
+        font-size: 28px;
+    }
+
+    .international-visa-intro-card {
+        padding: 24px 20px;
+    }
+
+    .international-visa-help-card {
+        padding: 23px 19px;
+    }
+
+    .international-visa-help-card li p {
+        font-size: 16px;
+    }
+
+    .international-visa-notice {
+        padding: 16px;
+    }
+}

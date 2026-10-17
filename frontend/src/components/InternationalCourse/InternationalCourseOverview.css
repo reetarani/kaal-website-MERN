@@ -1,0 +1,375 @@
+
+.international-overview {
+    width: 100%;
+    padding: 64px 24px;
+    background: #ffffff;
+    color: #101a2d;
+}
+
+.international-overview *,
+.international-overview *::before,
+.international-overview *::after {
+    box-sizing: border-box;
+}
+
+.international-overview-container {
+    width: 100%;
+    max-width: 1132px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.12fr 1fr;
+    align-items: stretch;
+    gap: 64px;
+}
+
+/* Left course card */
+.international-overview-course-card {
+    min-width: 0;
+    padding: 64px 62px;
+    border: 1px solid #dce4ee;
+    border-radius: 17px;
+    background: #ffffff;
+}
+
+.international-overview-eyebrow,
+.international-overview-fees-eyebrow {
+    margin: 0;
+    color: #26783b;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    line-height: 1.5;
+}
+
+.international-overview-course-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    margin-top: 30px;
+    padding: 8px;
+    border-radius: 23px;
+    background: #eff3f8;
+}
+
+.international-overview-tab {
+    min-width: 0;
+    min-height: 62px;
+    padding: 10px 8px;
+    border: 0;
+    border-radius: 16px;
+    background: transparent;
+    color: #63758f;
+    cursor: pointer;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.international-overview-tab.active {
+    background: #2178bb;
+    color: #ffffff;
+}
+
+.international-overview-tab:focus-visible {
+    outline: 3px solid #83ff62;
+    outline-offset: 2px;
+}
+
+/* Course icon */
+.international-overview-icon {
+    width: 64px;
+    height: 64px;
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #eff3f8;
+}
+
+.international-overview-course-icon {
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.international-overview-course-card > h2 {
+    margin: 30px 0 0;
+    color: #101a2d;
+    font-size: clamp(22px, 2vw, 27px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.international-overview-description {
+    margin: 30px 0 0;
+    color: #647994;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.international-overview-points {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 32px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.international-overview-points li {
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 10px;
+    align-items: start;
+    color: #647994;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.international-overview-points strong {
+    color: #101a2d;
+}
+
+.international-overview-check {
+    color: #168a43;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.international-overview-interest-link {
+    display: inline-block;
+    margin-top: 42px;
+    color: #168a43;
+    font-size: 17px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.international-overview-interest-link:hover {
+    text-decoration: underline;
+}
+
+/* Right international fees card */
+.international-overview-fees-card {
+    min-width: 0;
+    padding: 44px 44px 40px;
+    border-left: 10px solid #2178bb;
+    border-radius: 24px;
+    background: #ffffff;
+    box-shadow: 0 12px 40px rgba(16, 26, 45, 0.04);
+}
+
+.international-overview-fee {
+    margin: 28px 0 14px;
+    color: #101a2d;
+    font-size: clamp(36px, 3.4vw, 54px);
+    font-weight: 850;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.international-overview-tax-note {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 30px;
+    background: #eff3f8;
+    color: #253146;
+    font-size: 13px;
+}
+
+.international-overview-currency {
+    min-height: 58px;
+    margin-top: 16px;
+    padding: 8px 12px 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    border-radius: 40px;
+    background: #eff3f8;
+}
+
+.international-overview-currency label {
+    color: #101a2d;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.international-overview-currency select {
+    min-width: 88px;
+    padding: 10px 12px;
+    border: 1px solid #dce4ee;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #101a2d;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.international-overview-fee-detail {
+    padding: 24px 0;
+    border-bottom: 1px solid #e0e6ef;
+}
+
+.international-overview-fee-detail h3 {
+    margin: 0;
+    color: #101a2d;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.international-overview-fee-detail p {
+    margin: 12px 0 0;
+    color: #7a879a;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.international-overview-request-button {
+    width: 100%;
+    min-height: 60px;
+    margin-top: 26px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background: #83ff62;
+    color: #091426;
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.international-overview-request-button:hover {
+    background: #a0ff89;
+}
+
+.international-overview-fee-disclaimer {
+    margin: 18px 0 0;
+    color: #7a879a;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .international-overview {
+        padding: 48px 22px;
+    }
+
+    .international-overview-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 760px;
+    }
+
+    .international-overview-course-card {
+        padding: 42px 36px;
+    }
+
+    .international-overview-fees-card {
+        padding: 36px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .international-overview {
+        padding: 32px 16px;
+    }
+
+    .international-overview-course-card {
+        padding: 28px 20px;
+        border-radius: 14px;
+    }
+
+    .international-overview-eyebrow,
+    .international-overview-fees-eyebrow {
+        font-size: 11px;
+        letter-spacing: 1.2px;
+    }
+
+    .international-overview-course-tabs {
+        gap: 2px;
+        margin-top: 22px;
+        padding: 5px;
+        border-radius: 16px;
+    }
+
+    .international-overview-tab {
+        min-height: 48px;
+        padding: 8px 3px;
+        border-radius: 12px;
+        font-size: 12px;
+    }
+
+    .international-overview-icon {
+        width: 54px;
+        height: 54px;
+        margin-top: 24px;
+        border-radius: 16px;
+    }
+
+    .international-overview-course-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .international-overview-course-card > h2 {
+        margin-top: 22px;
+        font-size: 22px;
+    }
+
+    .international-overview-description {
+        margin-top: 18px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .international-overview-points {
+        gap: 15px;
+        margin-top: 24px;
+    }
+
+    .international-overview-points li {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .international-overview-interest-link {
+        margin-top: 28px;
+        font-size: 14px;
+    }
+
+    .international-overview-fees-card {
+        padding: 28px 22px;
+        border-left-width: 6px;
+        border-radius: 18px;
+    }
+
+    .international-overview-fee {
+        margin-top: 22px;
+        font-size: clamp(34px, 9vw, 44px);
+    }
+
+    .international-overview-fee-detail h3 {
+        font-size: 16px;
+    }
+
+    .international-overview-fee-detail p {
+        font-size: 14px;
+    }
+
+    .international-overview-request-button {
+        min-height: 54px;
+        font-size: 14px;
+    }
+}

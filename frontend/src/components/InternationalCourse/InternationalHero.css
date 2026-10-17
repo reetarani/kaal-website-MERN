@@ -1,0 +1,295 @@
+
+.international-hero {
+    width: 100%;
+    background: #f3f5f8;
+    color: #101a2d;
+}
+
+.international-hero-banner {
+    min-height: 595px;
+    display: flex;
+    align-items: center;
+    background-color: #0b1427;
+    background-image:
+        linear-gradient(
+            90deg,
+            #0b1427 0%,
+            rgba(11, 20, 39, 0.98) 28%,
+            rgba(11, 20, 39, 0.85) 45%,
+            rgba(11, 20, 39, 0.35) 75%,
+            rgba(11, 20, 39, 0.2) 100%
+        ),
+        url("/images/international-hero.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.international-hero-content {
+    width: min(calc(100% - 48px), 1132px);
+    margin: 0 auto;
+    padding: 60px 0 100px;
+    color: #ffffff;
+}
+
+.international-hero-eyebrow {
+    margin: 0 0 12px;
+    color: #83f5ad;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.international-hero-content h1 {
+    max-width: 790px;
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(42px, 3.2vw, 58px);
+    font-weight: 800;
+    line-height: 0.99;
+    letter-spacing: -1.3px;
+}
+
+.international-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.international-hero-primary,
+.international-hero-secondary {
+    min-height: 68px;
+    padding: 0 32px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 750;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.international-hero-primary {
+    background: #83ff62;
+    color: #091426;
+}
+
+.international-hero-primary:hover {
+    background: #a0ff89;
+    transform: translateY(-2px);
+}
+
+.international-hero-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(11, 20, 39, 0.25);
+    color: #ffffff;
+}
+
+.international-hero-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Cards overlap the bottom of the hero banner */
+.international-hero-details {
+    position: relative;
+    width: min(calc(100% - 48px), 1132px);
+    margin: 0px auto 0;
+}
+
+.international-hero-info-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: hidden;
+    border: 1px solid #e0e5ed;
+    border-radius: 19px;
+    background: #ffffff;
+    box-shadow: 0 15px 35px rgba(16, 26, 45, 0.05);
+}
+
+.international-hero-info-card {
+    min-width: 0;
+    min-height: 141px;
+    padding: 32px 39px 26px;
+}
+
+.international-hero-info-card + .international-hero-info-card {
+    border-left: 1px solid #e6eaf0;
+}
+
+.international-hero-info-label {
+    margin: 0 0 17px;
+    color: #27842c;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    line-height: 1.3;
+}
+
+.international-hero-info-card h2 {
+    margin: 0;
+    color: #101a2d;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.international-hero-info-description {
+    margin: 2px 0 0;
+    color: #697b98;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.international-hero-nav {
+    min-height: 91px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 34px;
+    padding: 18px 0;
+}
+
+.international-hero-nav a {
+    color: #172033;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.international-hero-nav a:hover {
+    color: #27842c;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .international-hero-banner {
+        min-height: 540px;
+    }
+
+    .international-hero-content h1 {
+        font-size: clamp(38px, 5vw, 52px);
+    }
+
+    .international-hero-info-card {
+        padding: 27px 24px;
+    }
+
+    .international-hero-info-label {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+
+    .international-hero-info-card h2 {
+        font-size: 20px;
+    }
+
+    .international-hero-info-description {
+        font-size: 15px;
+    }
+
+    .international-hero-nav {
+        gap: 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .international-hero-banner {
+        min-height: 530px;
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(11, 20, 39, 0.94),
+                rgba(11, 20, 39, 0.7)
+            ),
+            url("/images/international-hero.png");
+        background-position: 60% center;
+    }
+
+    .international-hero-content {
+        width: calc(100% - 36px);
+        padding: 65px 0 80px;
+    }
+
+    .international-hero-eyebrow {
+        max-width: 340px;
+        margin-bottom: 16px;
+        font-size: 12px;
+        letter-spacing: 1.4px;
+    }
+
+    .international-hero-content h1 {
+        font-size: clamp(33px, 8vw, 45px);
+        line-height: 1.06;
+        letter-spacing: -0.8px;
+    }
+
+    .international-hero-content h1 br {
+        display: none;
+    }
+
+    .international-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .international-hero-primary,
+    .international-hero-secondary {
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    .international-hero-details {
+        width: calc(100% - 0px);
+        margin-top: 0px;
+    }
+
+    .international-hero-info-cards {
+        grid-template-columns: 1fr;
+        border-radius: 0ch;
+    }
+
+    .international-hero-info-card {
+        min-height: auto;
+        padding: 24px 22px;
+    }
+
+    .international-hero-info-card + .international-hero-info-card {
+        border-left: 0;
+        border-top: 1px solid #e6eaf0;
+    }
+
+    .international-hero-info-label {
+        margin-bottom: 10px;
+        font-size: 12px;
+        letter-spacing: 1.7px;
+    }
+
+    .international-hero-info-card h2 {
+        font-size: 21px;
+    }
+
+    .international-hero-info-description {
+        font-size: 14px;
+    }
+
+    .international-hero-nav {
+        min-height: auto;
+        gap: 0 20px;
+        padding: 12px 20px 20px;
+    }
+
+    .international-hero-nav a {
+        padding: 10px 0;
+        font-size: 13px;
+    }
+}
