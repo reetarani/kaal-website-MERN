@@ -1,0 +1,599 @@
+
+.kaal-blog-page {
+    --journal-ink: #101a2d;
+    --journal-muted: #718096;
+    --journal-green: #159447;
+    --journal-light-green: #e8f5e7;
+    --journal-border: #e2e8ef;
+    --journal-background: #f4f7f9;
+
+    width: 100%;
+    color: var(--journal-ink);
+    background: #fff;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+.kaal-blog-page *,
+.kaal-blog-page *::before,
+.kaal-blog-page *::after {
+    box-sizing: border-box;
+}
+
+.kaal-blog-page .journal-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+.kaal-blog-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.kaal-blog-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.kaal-blog-page .journal-featured-section {
+    padding: 38px 0 48px;
+    background: #fff;
+}
+
+.kaal-blog-page .journal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.kaal-blog-page .journal-eyebrow {
+    margin: 0 0 10px;
+    color: var(--journal-green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    line-height: 1.5;
+}
+
+.kaal-blog-page .journal-logo {
+    margin: 0;
+    color: var(--journal-ink);
+    font-size: 65px;
+    font-weight: 900;
+    letter-spacing: -1.8px;
+    line-height: 1.1;
+}
+
+.kaal-blog-page .journal-logo span {
+    color: var(--journal-green);
+}
+
+.kaal-blog-page .journal-header-description {
+    margin: 0;
+    color: var(--journal-muted);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.kaal-blog-page .journal-featured-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 30px;
+    padding-top: 26px;
+}
+
+.kaal-blog-page .journal-featured-article {
+    min-width: 0;
+}
+
+.kaal-blog-page .journal-featured-image-link {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16 / 7.4;
+    border-radius: 9px;
+    background: #101a2d;
+}
+
+.kaal-blog-page .journal-featured-image,
+.kaal-blog-page .journal-trending-image,
+.kaal-blog-page .journal-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.kaal-blog-page .journal-featured-image-link:hover img,
+.kaal-blog-page .journal-trending-image-link:hover img,
+.kaal-blog-page .journal-card-image-link:hover img {
+    transform: scale(1.04);
+}
+
+.kaal-blog-page .journal-featured-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 7px 10px;
+    border-radius: 3px;
+    background: #fff;
+    color: var(--journal-ink);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.kaal-blog-page .journal-featured-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 15px 0 8px;
+    color: var(--journal-muted);
+    font-size: 14px;
+}
+
+.kaal-blog-page .journal-category-tag,
+.kaal-blog-page .journal-card-category {
+    display: inline-block;
+    width: fit-content;
+    padding: 5px 7px;
+    border-radius: 3px;
+    background: var(--journal-light-green);
+    color: #207b39;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.kaal-blog-page .journal-featured-title {
+    margin: 0 0 9px;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.55px;
+}
+
+.kaal-blog-page .journal-title-arrow {
+    display: inline-block;
+    margin-left: 6px;
+    color: var(--journal-green);
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.kaal-blog-page .journal-featured-description {
+    max-width: 510px;
+    margin: 0 0 14px;
+    color: var(--journal-muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.kaal-blog-page .journal-text-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--journal-ink);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.kaal-blog-page .journal-text-link span {
+    color: var(--journal-green);
+    font-size: 14px;
+}
+
+.kaal-blog-page .journal-trending {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-left: 25px;
+    border-left: 1px solid #edf0f3;
+}
+
+.kaal-blog-page .journal-trending-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 3px 0 13px;
+    border-bottom: 1px solid #edf0f3;
+    color: var(--journal-muted);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.kaal-blog-page .journal-trending-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.kaal-blog-page .journal-trending-item {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 13px;
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.kaal-blog-page .journal-trending-image-link {
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 6px;
+    background: var(--journal-background);
+}
+
+.kaal-blog-page .journal-trending-category {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--journal-green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.kaal-blog-page .journal-trending-content h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.kaal-blog-page .journal-trending-content p {
+    margin: 0;
+    color: var(--journal-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.kaal-blog-page .journal-browse-link {
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+/* Explore journal */
+
+.kaal-blog-page .journal-explore-section {
+    padding: 42px 0 65px;
+    background: var(--journal-background);
+}
+
+.kaal-blog-page .journal-explore-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.kaal-blog-page .journal-explore-heading h2 {
+    margin: 0;
+    color: var(--journal-ink);
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    line-height: 1.35;
+}
+
+.kaal-blog-page .journal-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 260px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid var(--journal-border);
+    border-radius: 7px;
+    background: #fff;
+    color: #8090a5;
+}
+
+.kaal-blog-page .journal-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: var(--journal-ink);
+    font-size: 11px;
+}
+
+.kaal-blog-page .journal-search input::placeholder {
+    color: #8997a9;
+}
+
+.kaal-blog-page .journal-search:focus-within {
+    border-color: var(--journal-green);
+    box-shadow: 0 0 0 3px rgba(21, 148, 71, 0.08);
+}
+
+.kaal-blog-page .journal-filter-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 21px;
+}
+
+.kaal-blog-page .journal-filter-button {
+    min-height: 32px;
+    padding: 0 15px;
+    border: 1px solid #e1e7ed;
+    border-radius: 25px;
+    background: #fff;
+    color: #314158;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.kaal-blog-page .journal-filter-button:hover {
+    border-color: var(--journal-green);
+}
+
+.kaal-blog-page .journal-filter-button.active {
+    border-color: var(--journal-green);
+    background: var(--journal-green);
+    color: #fff;
+}
+
+.kaal-blog-page .journal-results-count {
+    margin: 15px 0 19px;
+    color: #8995a5;
+    font-size: 14px;
+}
+
+/* Article cards */
+
+.kaal-blog-page .journal-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.kaal-blog-page .journal-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    background: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.kaal-blog-page .journal-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(16, 26, 45, 0.07);
+}
+
+.kaal-blog-page .journal-card-image-link {
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #dce5ed;
+}
+
+.kaal-blog-page .journal-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+}
+
+.kaal-blog-page .journal-card-title {
+    margin: 10px 0 8px;
+    color: var(--journal-ink);
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.kaal-blog-page .journal-card-description {
+    margin: 0 0 18px;
+    color: var(--journal-muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.kaal-blog-page .journal-card-read-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    margin-top: auto;
+    padding-top: 13px;
+    border-top: 1px solid #edf0f3;
+    color: var(--journal-ink);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.kaal-blog-page .journal-card-read-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: var(--journal-light-green);
+    color: var(--journal-green);
+}
+
+/* Empty results */
+
+.kaal-blog-page .journal-empty-state {
+    padding: 55px 20px;
+    border: 1px solid var(--journal-border);
+    border-radius: 12px;
+    background: #fff;
+    text-align: center;
+}
+
+.kaal-blog-page .journal-empty-state h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.kaal-blog-page .journal-empty-state p {
+    color: var(--journal-muted);
+    font-size: 13px;
+}
+
+.kaal-blog-page .journal-empty-state button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 25px;
+    background: var(--journal-green);
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .kaal-blog-page .journal-container {
+        width: calc(100% - 40px);
+    }
+
+    .kaal-blog-page .journal-featured-grid {
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .kaal-blog-page .journal-trending {
+        padding-left: 18px;
+    }
+
+    .kaal-blog-page .journal-trending-item {
+        grid-template-columns: 70px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .kaal-blog-page .journal-featured-title {
+        font-size: 21px;
+    }
+
+    .kaal-blog-page .journal-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .kaal-blog-page .journal-container {
+        width: calc(100% - 32px);
+    }
+
+    .kaal-blog-page .journal-featured-section {
+        padding: 28px 0 35px;
+    }
+
+    .kaal-blog-page .journal-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding-bottom: 22px;
+    }
+
+    .kaal-blog-page .journal-logo {
+        font-size: 33px;
+    }
+
+    .kaal-blog-page .journal-header-description {
+        font-size: 11px;
+    }
+
+    .kaal-blog-page .journal-desktop-break {
+        display: none;
+    }
+
+    .kaal-blog-page .journal-featured-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+        padding-top: 22px;
+    }
+
+    .kaal-blog-page .journal-featured-image-link {
+        aspect-ratio: 16 / 10;
+    }
+
+    .kaal-blog-page .journal-featured-title {
+        font-size: 22px;
+    }
+
+    .kaal-blog-page .journal-trending {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .kaal-blog-page .journal-trending-item {
+        grid-template-columns: 85px minmax(0, 1fr);
+    }
+
+    .kaal-blog-page .journal-trending-content h3 {
+        font-size: 21px;
+    }
+
+    .kaal-blog-page .journal-explore-section {
+        padding: 35px 0 45px;
+    }
+
+    .kaal-blog-page .journal-explore-header {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .kaal-blog-page .journal-explore-heading h2 {
+        font-size: 23px;
+    }
+
+    .kaal-blog-page .journal-search {
+        width: 100%;
+        min-height: 42px;
+    }
+
+    .kaal-blog-page .journal-filter-list {
+        gap: 7px;
+        margin-top: 18px;
+    }
+
+    .kaal-blog-page .journal-filter-button {
+        min-height: 34px;
+        padding: 0 12px;
+    }
+
+    .kaal-blog-page .journal-card-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 17px;
+    }
+
+    .kaal-blog-page .journal-card-content {
+        padding: 15px;
+    }
+
+    .kaal-blog-page .journal-card-title {
+        font-size: 25px;
+    }
+
+    .kaal-blog-page .journal-card-description {
+        font-size: 16px;
+    }
+}

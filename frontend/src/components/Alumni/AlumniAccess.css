@@ -1,0 +1,487 @@
+
+/* ========================================
+   ALUMNI ACCESS SECTION
+======================================== */
+
+.alumni-access-section {
+    width: 100%;
+    padding: 65px 0 80px;
+    background: #f2f6f8;
+    color: #142239;
+}
+
+.alumni-access-section,
+.alumni-access-section * {
+    box-sizing: border-box;
+}
+
+.alumni-access-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.alumni-access-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 43px;
+}
+
+.alumni-access-eyebrow {
+    margin: 0 0 14px;
+    color: #168342;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.alumni-access-header h2 {
+    margin: 0;
+    color: #142239;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1.4px;
+    line-height: 1.08;
+}
+
+.alumni-access-intro {
+    margin: 0 0 4px;
+    color: #687991;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* FEATURED ROW */
+
+.alumni-access-featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 1px solid #e7eee7;
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+/* ACCESS CARDS */
+
+.alumni-access-card {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 34% minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid #e5eee6;
+    border-radius: 17px;
+    background: #ffffff;
+}
+
+.alumni-access-featured > .alumni-access-card {
+    min-height: 240px;
+}
+
+.alumni-access-image-wrap {
+    min-width: 0;
+    min-height: 100%;
+    padding: 17px;
+    background: #f5f8f3;
+}
+
+.alumni-access-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.alumni-access-card-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 20px;
+}
+
+/* CATEGORY PILL */
+
+.alumni-access-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
+    margin-bottom: 11px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #e8f5ed;
+    color: #148044;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+.alumni-access-category svg,
+.alumni-access-benefit svg {
+    width: 13px;
+    height: 13px;
+    flex: 0 0 13px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* CARD TEXT */
+
+.alumni-access-card-content h3 {
+    margin: 0 0 12px;
+    color: #142239;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    line-height: 1.25;
+}
+
+.alumni-access-description {
+    margin: 0 0 16px;
+    color: #687991;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* BENEFITS */
+
+.alumni-access-benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.alumni-access-benefit {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 29px;
+    padding: 6px 9px;
+    border: 1px solid #e8efe7;
+    border-radius: 20px;
+    background: #f7faf6;
+    color: #167c42;
+    font-size: 9px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* ALUMNI FOCUS */
+
+.alumni-access-focus {
+    min-width: 0;
+}
+
+.alumni-access-focus > img {
+    display: block;
+    width: 100%;
+    height: 174px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.alumni-access-focus-content {
+    margin-top: 11px;
+    padding: 15px;
+    border-radius: 15px;
+    background: #f1f5eb;
+}
+
+.alumni-access-focus-content > span {
+    display: block;
+    margin-bottom: 8px;
+    color: #168342;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.alumni-access-focus-content p {
+    margin: 0;
+    color: #687991;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* SECOND ROW */
+
+.alumni-access-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.alumni-access-grid > .alumni-access-card {
+    min-height: 240px;
+}
+
+/* EQUIPMENT ACCESS - WIDE CARD */
+
+.alumni-access-wide {
+    grid-template-columns: 26% minmax(0, 1fr);
+    min-height: 235px;
+}
+
+.alumni-access-wide .alumni-access-image-wrap {
+    padding: 17px;
+}
+
+.alumni-access-wide .alumni-access-image {
+    min-height: 190px;
+}
+
+.alumni-access-wide .alumni-access-card-content {
+    padding: 18px 22px;
+}
+
+.alumni-access-wide .alumni-access-card-content h3 {
+    font-size: 22px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .alumni-access-section {
+        padding: 52px 0 60px;
+    }
+
+    .alumni-access-container {
+        width: calc(100% - 40px);
+    }
+
+    .alumni-access-header {
+        margin-bottom: 30px;
+    }
+
+    .alumni-access-header h2 {
+        font-size: 34px;
+    }
+
+    .alumni-access-featured {
+        gap: 18px;
+        padding: 12px;
+    }
+
+    .alumni-access-card {
+        grid-template-columns: 32% minmax(0, 1fr);
+    }
+
+    .alumni-access-image-wrap {
+        padding: 12px;
+    }
+
+    .alumni-access-card-content {
+        padding: 15px;
+    }
+
+    .alumni-access-card-content h3 {
+        font-size: 18px;
+    }
+
+    .alumni-access-description,
+    .alumni-access-focus-content p {
+        font-size: 10px;
+    }
+
+    .alumni-access-benefit {
+        font-size: 8px;
+    }
+
+    .alumni-access-focus > img {
+        height: 155px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+    .alumni-access-section {
+        padding: 42px 0 50px;
+    }
+
+    .alumni-access-container {
+        width: calc(100% - 32px);
+    }
+
+    .alumni-access-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 25px;
+    }
+
+    .alumni-access-eyebrow {
+        margin-bottom: 12px;
+    }
+
+    .alumni-access-header h2 {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .alumni-access-intro {
+        font-size: 12px;
+    }
+
+    .alumni-access-desktop-break {
+        display: none;
+    }
+
+    .alumni-access-featured {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 16px;
+    }
+
+    .alumni-access-featured > .alumni-access-card {
+        min-height: 220px;
+    }
+
+    .alumni-access-card {
+        grid-template-columns: 34% minmax(0, 1fr);
+        border-radius: 14px;
+    }
+
+    .alumni-access-image-wrap {
+        padding: 10px;
+    }
+
+    .alumni-access-image {
+        min-height: 160px;
+        border-radius: 10px;
+    }
+
+    .alumni-access-card-content {
+        padding: 14px 12px;
+    }
+
+    .alumni-access-category {
+        gap: 5px;
+        margin-bottom: 9px;
+        padding: 5px 7px;
+        font-size: 7px;
+        letter-spacing: 0.6px;
+    }
+
+    .alumni-access-card-content h3 {
+        margin-bottom: 9px;
+        font-size: 17px;
+    }
+
+    .alumni-access-description {
+        margin-bottom: 12px;
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    .alumni-access-benefits {
+        gap: 6px;
+    }
+
+    .alumni-access-benefit {
+        min-height: 25px;
+        padding: 5px 7px;
+        font-size: 8px;
+    }
+
+    .alumni-access-focus > img {
+        height: 200px;
+    }
+
+    .alumni-access-focus-content {
+        padding: 13px;
+    }
+
+    .alumni-access-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .alumni-access-grid > .alumni-access-card {
+        min-height: 220px;
+    }
+
+    .alumni-access-wide {
+        grid-template-columns: 34% minmax(0, 1fr);
+        min-height: 220px;
+    }
+
+    .alumni-access-wide .alumni-access-image-wrap {
+        padding: 10px;
+    }
+
+    .alumni-access-wide .alumni-access-image {
+        min-height: 180px;
+    }
+
+    .alumni-access-wide .alumni-access-card-content {
+        padding: 14px 12px;
+    }
+
+    .alumni-access-wide .alumni-access-card-content h3 {
+        font-size: 18px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .alumni-access-container {
+        width: calc(100% - 24px);
+    }
+
+    .alumni-access-header h2 {
+        font-size: 29px;
+    }
+
+    .alumni-access-card {
+        grid-template-columns: 31% minmax(0, 1fr);
+    }
+
+    .alumni-access-image-wrap {
+        padding: 8px;
+    }
+
+    .alumni-access-card-content {
+        padding: 12px 9px;
+    }
+
+    .alumni-access-card-content h3 {
+        font-size: 15px;
+    }
+
+    .alumni-access-description {
+        font-size: 9px;
+    }
+
+    .alumni-access-benefit {
+        font-size: 7px;
+    }
+
+    .alumni-access-wide {
+        grid-template-columns: 31% minmax(0, 1fr);
+    }
+}

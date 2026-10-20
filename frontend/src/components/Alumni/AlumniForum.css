@@ -1,0 +1,287 @@
+
+/* ========================================
+   ALUMNI DISCUSSION FORUM
+======================================== */
+
+.alumni-forum-section {
+    width: 100%;
+    padding: 72px 0 78px;
+    background: #f2f6f8;
+    color: #101a2d;
+}
+
+.alumni-forum-section,
+.alumni-forum-section * {
+    box-sizing: border-box;
+}
+
+.alumni-forum-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    gap: 58px;
+    align-items: start;
+}
+
+/* LEFT CONTENT */
+
+.alumni-forum-intro {
+    min-width: 0;
+}
+
+.alumni-forum-eyebrow {
+    margin: 0 0 15px;
+    color: #15863b;
+    font-size: font12px-size: 14px;;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.alumni-forum-title {
+    margin: 0;
+    color: #101a2d;
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -1.1px;
+    line-height: 1.1;
+}
+
+.alumni-forum-description {
+    margin: 20px 0 21px;
+    color: #64748b;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.alumni-forum-all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #101a2d;
+    color: #101a2d;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.alumni-forum-all-link span {
+    font-size: 13px;
+}
+
+.alumni-forum-all-link:hover {
+    color: #15863b;
+    border-color: #15863b;
+}
+
+/* RIGHT DISCUSSION CARD */
+
+.alumni-forum-list {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 13px;
+    background: #ffffff;
+}
+
+.alumni-forum-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 91px;
+    padding: 18px 21px;
+    border-bottom: 1px solid #edf0f3;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.alumni-forum-item:last-child {
+    border-bottom: none;
+}
+
+.alumni-forum-item:hover {
+    background: #fbfdfb;
+}
+
+/* Icon */
+
+.alumni-forum-icon {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #edf6e9;
+    color: #398b48;
+}
+
+/* Discussion text */
+
+.alumni-forum-item-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.alumni-forum-category {
+    margin-bottom: 5px;
+    color: #15863b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    line-height: 1.4;
+}
+
+.alumni-forum-item-title {
+    color: #101a2d;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.alumni-forum-item-description {
+    margin-top: 5px;
+    color: #718096;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.alumni-forum-item-arrow {
+    flex: 0 0 auto;
+    align-self: center;
+    margin-left: 5px;
+    color: #101a2d;
+    font-size: 12px;
+    transition: transform 0.2s ease;
+}
+
+.alumni-forum-item:hover .alumni-forum-item-arrow {
+    color: #15863b;
+    transform: translate(2px, -2px);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .alumni-forum-section {
+        padding: 55px 0 60px;
+    }
+
+    .alumni-forum-container {
+        width: calc(100% - 40px);
+        gap: 35px;
+    }
+
+    .alumni-forum-title {
+        font-size: 30px;
+    }
+
+    .alumni-forum-description {
+        font-size: 12px;
+    }
+
+    .alumni-forum-item {
+        gap: 11px;
+        padding: 16px;
+    }
+
+    .alumni-forum-item-title {
+        font-size: 12px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+    .alumni-forum-section {
+        padding: 42px 0 48px;
+    }
+
+    .alumni-forum-container {
+        width: calc(100% - 36px);
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .alumni-forum-eyebrow {
+        margin-bottom: 13px;
+        font-size: 12px;
+    }
+
+    .alumni-forum-title {
+        font-size: 34px;
+        line-height: 1.12;
+        letter-spacing: -0.8px;
+    }
+
+    .alumni-forum-description {
+        margin: 17px 0;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .alumni-forum-desktop-break {
+        display: none;
+    }
+
+    .alumni-forum-all-link {
+        font-size: 12px;
+    }
+
+    .alumni-forum-item {
+        min-height: 82px;
+        padding: 16px;
+    }
+
+    .alumni-forum-icon {
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
+    }
+
+    .alumni-forum-item-title {
+        font-size: 13px;
+    }
+
+    .alumni-forum-item-description {
+        font-size: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .alumni-forum-container {
+        width: calc(100% - 28px);
+    }
+
+    .alumni-forum-title {
+        font-size: 30px;
+    }
+
+    .alumni-forum-item {
+        gap: 9px;
+        padding: 14px 11px;
+    }
+
+    .alumni-forum-item-title {
+        font-size: 12px;
+    }
+
+    .alumni-forum-item-description {
+        font-size: 9px;
+    }
+}

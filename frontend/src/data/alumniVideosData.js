@@ -1,0 +1,48 @@
+
+export const alumniVideosData = [
+    {
+        id: 1,
+        title: "How This Course Changed My Career",
+        subtitle: "A Student's Journey from Mumbai",
+        category: "STUDENT TESTIMONIAL",
+        videoUrl: "https://www.youtube.com/shorts/xAEeesGDr-w",
+        channelName: "@arjun_sharma",
+        views: "1.2M views",
+    },
+    {
+        id: 2,
+        title: "EQ Hacks Every Live Lighting Tech Needs to Know",
+        subtitle: "",
+        category: "LIGHTING",
+        videoUrl: "https://www.youtube.com/shorts/1xSgeqMoWfE",
+        channelName: "@kaal_academy",
+        views: "180K views",
+    },
+    {
+        id: 3,
+        title: "Avoiding the Top 3 Audio Phase Cancellation Pitfalls",
+        subtitle: "",
+        category: "AUDIO",
+        videoUrl: "https://www.youtube.com/shorts/IAGtArH9WrQ",
+        channelName: "@kaal_academy",
+        views: "95K views",
+    },
+    {
+        id: 4,
+        title: "Unboxing Monitor Systems",
+        subtitle: "",
+        category: "PRODUCTION",
+        videoUrl: "https://www.youtube.com/shorts/2t7RKi1QJEU",
+        channelName: "@kaal_academy",
+        views: "310K views",
+    },
+    {
+        id: 5,
+        title: "Unboxing Monitor Systems",
+        subtitle: "",
+        category: "PRODUCTION",
+        videoUrl: "https://www.youtube.com/shorts/Yc9V4qsPgPQ",
+        channelName: "@kaal_academy",
+        views: "310K views",
+    },
+];

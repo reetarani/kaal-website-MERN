@@ -1,0 +1,270 @@
+
+/* ========================================
+   ALUMNI HERO SECTION
+======================================== */
+
+.alumni-hero {
+    width: 100%;
+    padding: 56px 0 80px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.alumni-hero,
+.alumni-hero * {
+    box-sizing: border-box;
+}
+
+/* Main container */
+
+.alumni-hero-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.alumni-hero-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.alumni-hero-eyebrow {
+    margin: 0 0 25px;
+    color: #15863b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.alumni-hero-title {
+    margin: 0;
+    color: #10172b;
+    font-size: clamp(64px, 6vw, 76px);
+    font-weight: 900;
+    line-height: 0.98;
+    letter-spacing: -4px;
+}
+
+.alumni-hero-title span {
+    color: #16a34a;
+}
+
+.alumni-hero-description {
+    margin: 26px 0 24px;
+    color: #64748b;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+/* Explore forum button */
+
+.alumni-hero-button {
+    width: fit-content;
+    min-height: 50px;
+    padding: 0 19px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    border: none;
+    border-radius: 30px;
+    background: #78fa5b;
+    color: #10172b;
+
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.alumni-hero-button:hover {
+    background: #62ed46;
+    color: #10172b;
+    transform: translateY(-2px);
+}
+
+.alumni-hero-button-arrow {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* ========================================
+   RIGHT SIDE - SINGLE COMBINED IMAGE
+======================================== */
+
+.alumni-hero-visual {
+    width: 100%;
+    min-width: 0;
+}
+
+.alumni-hero-combined-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+.alumni-hero-caption {
+    margin: 16px 0 0;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .alumni-hero {
+        padding: 45px 0 60px;
+    }
+
+    .alumni-hero-container {
+        width: calc(100% - 40px);
+        gap: 30px;
+    }
+
+    .alumni-hero-eyebrow {
+        margin-bottom: 20px;
+        font-size: 9px;
+        letter-spacing: 1.6px;
+    }
+
+    .alumni-hero-title {
+        font-size: 62px;
+        letter-spacing: -3px;
+    }
+
+    .alumni-hero-description {
+        margin: 22px 0;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .alumni-hero-visual {
+        width: 100%;
+    }
+
+    .alumni-hero-caption {
+        margin-top: 12px;
+        font-size: 10px;
+    }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+    .alumni-hero {
+        padding: 38px 0 48px;
+    }
+
+    .alumni-hero-container {
+        width: calc(100% - 36px);
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .alumni-hero-content {
+        width: 100%;
+    }
+
+    .alumni-hero-eyebrow {
+        margin-bottom: 20px;
+        font-size: 9px;
+        letter-spacing: 1.6px;
+    }
+
+    .alumni-hero-title {
+        font-size: clamp(58px, 14vw, 76px);
+        line-height: 0.98;
+        letter-spacing: -3px;
+    }
+
+    .alumni-hero-description {
+        margin: 22px 0;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .alumni-hero-desktop-break {
+        display: none;
+    }
+
+    .alumni-hero-button {
+        min-height: 50px;
+        padding: 0 18px;
+        font-size: 16px;
+    }
+
+    .alumni-hero-visual {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+    }
+
+    .alumni-hero-combined-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .alumni-hero-caption {
+        margin-top: 12px;
+        font-size: 10px;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+    .alumni-hero {
+        padding: 32px 0 40px;
+    }
+
+    .alumni-hero-container {
+        width: calc(100% - 28px);
+        gap: 30px;
+    }
+
+    .alumni-hero-title {
+        font-size: 56px;
+        letter-spacing: -2.5px;
+    }
+
+    .alumni-hero-description {
+        font-size: 14px;
+    }
+
+    .alumni-hero-combined-image {
+        width: 100%;
+    }
+
+    .alumni-hero-caption {
+        font-size: 9px;
+    }
+}

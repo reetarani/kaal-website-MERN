@@ -204,7 +204,7 @@ function Header() {
                         Students
                     </a>
 
-                    <a href="#">
+                    <a href="/alumni">
                         Alumni
                     </a>
 
@@ -420,7 +420,7 @@ function Header() {
                     </a>
 
                     <a
-                        href="#"
+                        href="/alumni"
                         onClick={closeMenu}
                     >
                         Alumni

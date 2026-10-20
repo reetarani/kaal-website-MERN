@@ -1,0 +1,326 @@
+
+/* ========================================
+   STUDENTS IN ACTION VIDEO SECTION
+======================================== */
+
+.alumni-videos-section {
+    width: 100%;
+    padding: 56px 0 70px;
+    overflow: hidden;
+    background: #0d1629;
+    color: #ffffff;
+}
+
+.alumni-videos-section,
+.alumni-videos-section * {
+    box-sizing: border-box;
+}
+
+.alumni-videos-container {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.alumni-videos-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.alumni-videos-eyebrow {
+    margin: 0 0 15px;
+    color: #79ff61;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.alumni-videos-heading h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.alumni-videos-description {
+    margin: 19px 0 0;
+    color: #c1cad7;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* NAVIGATION ARROWS */
+
+.alumni-videos-controls {
+    display: flex;
+    flex-shrink: 0;
+    gap: 10px;
+    padding-bottom: 3px;
+}
+
+.alumni-videos-arrow {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #354056;
+    border-radius: 50%;
+    background: transparent;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.alumni-videos-arrow:hover {
+    border-color: #79ff61;
+    background: #18263a;
+}
+
+/* HORIZONTAL SLIDER */
+
+.alumni-videos-slider {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.alumni-videos-slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* VIDEO CARD */
+
+.alumni-video-card {
+    flex: 0 0 calc((100% - 54px) / 3.2);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.alumni-video-thumbnail {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 0.78;
+    overflow: hidden;
+    border: 1px solid #28344a;
+    border-radius: 12px;
+    background: #172136;
+    text-decoration: none;
+}
+
+.alumni-video-thumbnail > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.alumni-video-thumbnail:hover > img {
+    transform: scale(1.04);
+}
+
+/* SHORTS BADGE */
+
+.alumni-video-shorts {
+    position: absolute;
+    top: 10px;
+    left: 9px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: #ff1010;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.alumni-video-shorts-icon {
+    display: inline-flex;
+    width: 11px;
+    height: 11px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ffffff;
+    border-radius: 3px;
+    font-size: 6px;
+}
+
+/* PLAY BUTTON */
+
+.alumni-video-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 54px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #ff0000;
+    color: #ffffff;
+    transform: translate(-50%, -50%);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.alumni-video-thumbnail:hover .alumni-video-play {
+    background: #e60000;
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+/* VIDEO METADATA */
+
+.alumni-video-meta {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 10px;
+}
+
+.alumni-video-avatar {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    border: 1px solid #526078;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.alumni-video-meta-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.alumni-video-meta-content h3 {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    color: #c5cedb;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.5;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.alumni-video-meta-content > p {
+    margin: 3px 0;
+    color: #aeb8c8;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.alumni-video-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 5px;
+    color: #aeb8c8;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+    .alumni-videos-container {
+        width: calc(100% - 40px);
+    }
+
+    .alumni-video-card {
+        flex-basis: calc((100% - 36px) / 2.5);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    .alumni-videos-section {
+        padding: 42px 0 50px;
+    }
+
+    .alumni-videos-container {
+        width: calc(100% - 32px);
+    }
+
+    .alumni-videos-header {
+        align-items: flex-end;
+        gap: 12px;
+        margin-bottom: 23px;
+    }
+
+    .alumni-videos-eyebrow {
+        margin-bottom: 12px;
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .alumni-videos-heading h2 {
+        font-size: 29px;
+    }
+
+    .alumni-videos-description {
+        max-width: 250px;
+        margin-top: 14px;
+        font-size: 11px;
+    }
+
+    .alumni-videos-controls {
+        gap: 6px;
+    }
+
+    .alumni-videos-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .alumni-videos-slider {
+        gap: 13px;
+    }
+
+    .alumni-video-card {
+        flex-basis: 72%;
+    }
+
+    .alumni-video-thumbnail {
+        aspect-ratio: 0.78;
+    }
+}
+
+@media (max-width: 360px) {
+    .alumni-videos-header {
+        align-items: flex-start;
+    }
+
+    .alumni-videos-controls {
+        padding-top: 10px;
+    }
+
+    .alumni-videos-heading h2 {
+        font-size: 26px;
+    }
+
+    .alumni-video-card {
+        flex-basis: 82%;
+    }
+}

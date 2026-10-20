@@ -1,0 +1,171 @@
+
+/* =================================
+   JOURNAL CTA
+================================= */
+
+.journal-cta-section {
+    width: 100%;
+        border-bottom: 2px solid #e5e5e5;
+    padding: 108px 0px;
+    background: #ffffff;
+}
+
+.journal-cta-section,
+.journal-cta-section * {
+    box-sizing: border-box;
+}
+
+.journal-cta-card {
+    width: calc(100% - 48px);
+    max-width: 1132px;
+    min-height: 250px;
+    margin: 0 auto;
+    padding: 22px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border: 1px solid #e3eddf;
+    border-radius: 9px;
+    background: linear-gradient(
+        105deg,
+        #edf7e8 0%,
+        #f7fbf4 65%,
+        #ffffff 100%
+    );
+}
+
+.journal-cta-content {
+    min-width: 0;
+}
+
+.journal-cta-eyebrow {
+    margin: 0 0 7px;
+    color: #607967;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    line-height: 1.4;
+}
+
+.journal-cta-content h2 {
+    margin: 0;
+    color: #101a2d;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.35px;
+}
+
+.journal-cta-description {
+    margin: 8px 0 0;
+    color: #718096;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.journal-cta-actions {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.journal-cta-button {
+    min-height: 45px;
+    padding: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.journal-cta-button-primary {
+    background: #78fa5b;
+    color: #102138;
+
+}
+
+.journal-cta-button-primary:hover {
+    background: #62ec45;
+}
+
+.journal-cta-button-secondary {
+    border-color: #101a2d;
+    background: #ffffff;
+    color: #101a2d;
+}
+
+.journal-cta-button-secondary:hover {
+    background: #101a2d;
+    color: #ffffff;
+}
+
+.journal-cta-button span {
+    font-size: 12px;
+    line-height: 1;
+}
+
+/* Tablet */
+
+@media (max-width: 700px) {
+    .journal-cta-section {
+        padding: 20px 0 25px;
+    }
+
+    .journal-cta-card {
+        width: calc(100% - 36px);
+        padding: 22px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .journal-cta-content h2 {
+        font-size: 21px;
+    }
+
+    .journal-cta-actions {
+        flex-wrap: wrap;
+    }
+    .journal-cta-button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .journal-cta-card {
+        width: calc(100% - 28px);
+        padding: 18px;
+    }
+
+    .journal-cta-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.2px;
+    }
+
+    .journal-cta-content h2 {
+        font-size: 19px;
+    }
+
+    .journal-cta-actions {
+        gap: 7px;
+    }
+
+    .journal-cta-button {
+        padding: 0 12px;
+        font-size: 9px;
+    }
+}
